@@ -105,3 +105,7 @@
 23. **`people/wit-dan-shapiro.webp`** - דן שפירו
     - Source: https://commons.wikimedia.org/wiki/File:Dan-Shapiro_2023.jpeg
     - Author: U.S. Department of State | License: Public Domain
+
+## Case card illustrations
+
+ImageGen created the four editorial illustrations in `case-illustrations.webp` for the archive homepage. The panels depict telecommunications, recorded conversations, gifts, and sentencing.

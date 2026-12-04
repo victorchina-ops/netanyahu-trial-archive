@@ -223,17 +223,46 @@ button[aria-expanded="true"] .nav-chevron { transform: translateY(2px) rotate(13
 
 .simulation-heading p { margin: .35rem 0 0; max-width: 53em; line-height: 1.6; }
 .simulation-heading > a { white-space: nowrap; font-weight: 600; color: var(--editorial-ink); }
-.simulation-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.simulation-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .simulation-card {
   min-width: 0;
-  display: flex;
-  flex-direction: column;
-  padding: 1.1rem 1.1rem .85rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(6rem, 11vw, 9.5rem);
+  align-items: center;
+  gap: clamp(.65rem, 2vw, 1.4rem);
+  padding: 1.1rem;
   border: 1px solid var(--editorial-rule);
   border-block-start: 2px solid var(--editorial-gold);
   background: var(--editorial-page);
   color: var(--editorial-ink);
   text-decoration: none;
+}
+
+.simulation-copy {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  min-width: 0;
+}
+
+.simulation-art {
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: #f8f5ec;
+  background-image: url("../assets/images/case-illustrations.webp");
+  background-size: 200% 200%;
+  background-repeat: no-repeat;
+  border-radius: 2px;
+}
+
+.simulation-card[data-open-case="case_4000"] .simulation-art { background-position: left top; }
+.simulation-card[data-open-case="case_2000"] .simulation-art { background-position: right top; }
+.simulation-card[data-open-case="case_1000"] .simulation-art { background-position: left bottom; }
+.simulation-card[data-open-case="case_preliminary"] .simulation-art { background-position: right bottom; }
+
+[data-theme="dark"] .simulation-art {
+  background-color: #d8cfb9;
+  background-blend-mode: multiply;
 }
 
 .simulation-card:hover { color: var(--editorial-ink); background: var(--editorial-paper); border-color: var(--editorial-gold); }
@@ -266,7 +295,6 @@ button[aria-expanded="true"] .nav-chevron { transform: translateY(2px) rotate(13
   .editorial-nav:has(.nav-more[aria-expanded="true"]) .nav-extra { display: grid; }
   .editorial-nav .nav-extra .nav-tab { justify-content: flex-start; }
   .editorial-nav .nav-tab, .editorial-nav .nav-more { font-size: .96rem; min-height: 46px; }
-  .simulation-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 700px) {
@@ -287,11 +315,11 @@ button[aria-expanded="true"] .nav-chevron { transform: translateY(2px) rotate(13
   .editorial-photo figcaption { font-size: .77rem; }
   .simulation-heading { display: block; }
   .simulation-heading > a { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; }
-  .simulation-cards { gap: .7rem; }
+  .simulation-cards { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
+  .simulation-card { grid-template-columns: minmax(0, 1fr) clamp(4.65rem, 22vw, 7rem); }
 }
 
 @media (max-width: 480px) {
-  .simulation-cards { grid-template-columns: minmax(0, 1fr); }
   .simulation-card { padding: .85rem 1rem; }
   .simulation-card h3 { margin: .12rem 0 .35rem; }
   .simulation-estimate { margin-bottom: .65rem; }
