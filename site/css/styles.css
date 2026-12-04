@@ -750,6 +750,22 @@ a:hover {
   color: var(--chamber-muted);
 }
 
+.hero-precedent-shift {
+  margin-top: 0.55rem;
+  padding: 0.5rem 0.72rem;
+  background: rgba(212, 175, 106, 0.09);
+  border: 1px solid rgba(212, 175, 106, 0.3);
+  border-inline-start: 3px solid var(--seal-gold);
+  border-radius: var(--radius-sharp);
+  font-size: 0.75rem;
+  line-height: 1.44;
+  color: #DCE5F2;
+}
+
+.hero-precedent-shift strong {
+  color: var(--seal-gold);
+}
+
 /* AI Platform & Corpus Production Callout inside Hero */
 .hero-ai-origin {
   margin-bottom: 0.82rem;
@@ -1319,6 +1335,18 @@ a:hover {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.65rem;
   margin-bottom: 1rem;
+}
+
+.precedent-impact-banner {
+  margin: 0 0 0.9rem;
+  padding: 0.62rem 0.85rem;
+  background: var(--seal-bronze-soft);
+  border: 1px solid color-mix(in srgb, var(--seal-bronze) 30%, transparent);
+  border-inline-start: 3px solid var(--seal-bronze);
+  border-radius: var(--radius-sharp);
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: var(--ink-chamber);
 }
 
 .verdict-prob-strip {
@@ -2807,10 +2835,11 @@ a:hover {
   margin-top: 0.7rem;
   padding: 0.55rem 0.78rem;
   background: var(--seal-bronze-soft);
-  border: 1px solid rgba(148, 109, 54, 0.28);
+  border: 1px solid color-mix(in srgb, var(--seal-bronze) 30%, transparent);
   border-inline-start: 3px solid var(--seal-bronze);
   border-radius: var(--radius-chip);
   font-size: 0.82rem;
+  line-height: 1.5;
   font-weight: 600;
   color: var(--ink-chamber);
 }

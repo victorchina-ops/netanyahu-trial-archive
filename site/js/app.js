@@ -601,31 +601,31 @@
         title: "תיק 4000 · שוחד (סע׳ 290)",
         benchNote: "זיכוי מלא 3:0",
         tone: "acquittal",
-        probs: { acqPct: 95, convPct: 5, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 88% זיכוי / 12% הרשעה" }
+        probs: { acqPct: 95, convPct: 5, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 91% זיכוי / 9% הרשעה (מבוצר לפי קריאף)" }
       },
       {
         title: "תיק 4000 · הפרת אמונים (284)",
         benchNote: "זיכוי מלא 3:0",
         tone: "acquittal",
-        probs: { acqPct: 85, convPct: 15, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 55% זיכוי / 45% הרשעה" }
+        probs: { acqPct: 80, convPct: 20, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 55% זיכוי / 45% הרשעה (כיול דנ״פ שבס מול נ/2336)" }
       },
       {
         title: "תיק 2000 · הפרת אמונים (284)",
         benchNote: "זיכוי מלא 3:0",
         tone: "acquittal",
-        probs: { acqPct: 82, convPct: 18, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 72% זיכוי / 28% הרשעה" }
+        probs: { acqPct: 88, convPct: 12, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 80% זיכוי / 20% הרשעה (עלה מכוח אסד וסע׳ 34כא)" }
       },
       {
         title: "תיק 1000 · הפרת אמונים (284)",
         benchNote: "הרשעה מצומצמת 2:1 (תלוי חיקור דין)",
         tone: "split",
-        probs: { acqPct: 35, convPct: 65, acqLabel: "זיכוי מלא", convLabel: "הרשעה מצומצמת", subNote: "אובייקטיבי: 40% זיכוי / 60% הרשעה" }
+        probs: { acqPct: 27, convPct: 73, acqLabel: "זיכוי מלא", convLabel: "הרשעה מצומצמת", subNote: "אובייקטיבי: 31% זיכוי / 69% הרשעה (עלה בשל תנובה/טגר וטלנסקי)" }
       }
     ];
     els.verdictProbStrip.innerHTML = `
       <div class="verdict-prob-head">
         <strong>הערכת סיכויים אנליטית להכרעות באישומים (%)</strong>
-        <span>אומדן פרשני המשוקלל מתוך חומר 784 המסמכים עד 03.12.2026 ואינו תחזית פסק דין רשמית</span>
+        <span>אומדן פרשני מכויל לפי תקדימי בית המשפט העליון וחומר 784 המסמכים עד 03.12.2026 (אינו תחזית פסק דין רשמית)</span>
       </div>
       <div class="verdict-prob-cards">
         ${items
@@ -710,6 +710,12 @@
                   ${c.benchProbs ? renderProbMeter(c.benchProbs) : ""}
                   ${c.objProbs ? renderProbMeter(c.objProbs) : ""}
                 </div>`
+              : ""
+          }
+
+          ${
+            c.precedentImpact
+              ? `<div class="precedent-impact-banner">${escapeHtml(c.precedentImpact)}</div>`
               : ""
           }
 
@@ -821,7 +827,7 @@
     els.casePrecedentsContainer.innerHTML = `
       <div class="case-cast-header">
         <strong class="heading-with-icon" style="gap:0.45rem;">
-          <img class="heading-inline-icon" src="./assets/images/icons/icon-scales-seal.webp?v=prec1" alt="" width="24" height="24" loading="lazy" />
+          <img class="heading-inline-icon" src="./assets/images/icons/icon-scales-seal.webp?v=prec2" alt="" width="24" height="24" loading="lazy" />
           <span>אדני הפסיקה והתקדימים המנחים בתיק זה (<span class="mono-num">${precs.length}</span>)</span>
         </strong>
         <span>הלכות בית המשפט העליון והערכאות הקודמות והיישום הדו-צדדי שלהן על הראיות בתיק.</span>
