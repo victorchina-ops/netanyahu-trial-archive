@@ -2,24 +2,28 @@
 <html lang="he" dir="rtl">
 <head>
   <meta charset="UTF-8" />
+  <meta name="theme-color" content="#101c2b" />
+  <link rel="icon" href="./assets/images/icons/icon-scales-seal.webp" type="image/webp" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>סימולציית פסק דין לתיקי נתניהו (ת"פ 67104-01-20) - השורה התחתונה, העמקה בתיקים ו-784 המסמכים</title>
+  <title>ארכיון משפט נתניהו — מסמכי מקור וסימולציה משפטית</title>
   <meta name="description" content="סימולציית פסק דין לתיקי נתניהו (ת&quot;פ 67104-01-20) - ההליך המשפטי טרם הסתיים והסימולציה מבוססת אך ורק על 784 המסמכים הפומביים הזמינים עד 03.12.2026." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/styles.css?v=prec2" />
+  <link rel="stylesheet" href="./assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="./css/styles.css?v=5f3d630ff9" />
+  <link rel="stylesheet" href="./css/archive-preview.css" />
+  <link rel="stylesheet" href="./css/editorial.css" />
+  <link rel="stylesheet" href="./css/case-reading.css" />
+  <link rel="stylesheet" href="./css/reader-preview.css" />
 </head>
 <body>
-  <!-- Persistent Two-Tier Judicial Masthead with Full-Visibility Top TABS -->
+  <a class="editorial-skip" href="#app-main">דילוג לתוכן הראשי</a>
   <header class="masthead">
     <div class="masthead-top">
       <div class="container masthead-inner">
         <a href="#home" class="brand-lockup" data-nav-view="home">
           <img class="brand-seal-img" src="./assets/images/icons/icon-scales-seal.webp?v=prec2" alt="" width="34" height="34" />
           <span class="brand-text">
-            <span class="brand-case">ת"פ 67104-01-20 · בית המשפט המחוזי בירושלים</span>
-            <span class="brand-title">סימולציית פסק דין לתיקי נתניהו</span>
+            <span class="brand-title">ארכיון משפט נתניהו</span>
+            <span class="brand-case">מסמכי מקור וניתוח עצמאי</span>
           </span>
         </a>
 
@@ -30,10 +34,11 @@
               id="quick-jump-input"
               class="quick-jump-input"
               type="text"
-              placeholder="עמוד (60985) או tg_8667"
+              placeholder="עמוד או מזהה מסמך…"
+              name="document" spellcheck="false"
               autocomplete="off"
             />
-            <button type="submit" class="quick-jump-btn">אתר</button>
+            <button type="submit" class="quick-jump-btn">איתור</button>
           </form>
 
           <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" title="החלפת מצב תצוגה">
@@ -44,209 +49,102 @@
     </div>
   </header>
 
-  <div class="top-tabs-shell">
-      <div class="container top-tabs-container">
-        <nav id="primary-nav" class="primary-nav top-tabs-nav" aria-label="ניווט ראשי בכל אפשרויות האתר">
-          <div class="top-tabs-list" role="tablist" aria-label="לשוניות האתר">
-            <button type="button" role="tab" aria-selected="true" class="nav-tab top-tab is-active" data-nav-view="home">
-              <span class="top-tab-head">
-                <span class="top-tab-title">שער ושורה תחתונה</span>
-              </span>
-              <span class="top-tab-sub">רקע · 4 הכרעות · נתונים</span>
-            </button>
-
-            <button type="button" role="tab" aria-selected="false" class="nav-tab top-tab" data-nav-view="cases">
-              <span class="top-tab-head">
-                <span class="top-tab-title">העמקה בתיקים (4)</span>
-              </span>
-              <span class="top-tab-sub">4000 · 2000 · 1000</span>
-            </button>
-
-            <button type="button" role="tab" aria-selected="false" class="nav-tab top-tab" data-nav-view="timelines">
-              <span class="top-tab-head">
-                <span class="top-tab-title">צירי הזמן (26)</span>
-              </span>
-              <span class="top-tab-sub">מאורעות ופגישות · משפט</span>
-            </button>
-
-            <button type="button" role="tab" aria-selected="false" class="nav-tab top-tab" data-nav-view="figures">
-              <span class="top-tab-head">
-                <span class="top-tab-title">אנשי המפתח (26)</span>
-              </span>
-              <span class="top-tab-sub">שופטים · צדדים · עדים</span>
-            </button>
-
-            <button type="button" role="tab" aria-selected="false" class="nav-tab top-tab" data-nav-view="dual-lens">
-              <span class="top-tab-head">
-                <span class="top-tab-title">המבט הכפול</span>
-              </span>
-              <span class="top-tab-sub">מותב מול בוחן אובייקטיבי</span>
-            </button>
-
-            <button type="button" role="tab" aria-selected="false" class="nav-tab top-tab" data-nav-view="verdict">
-              <span class="top-tab-head">
-                <span class="top-tab-title">פסק הדין המדומה</span>
-              </span>
-              <span class="top-tab-sub">הכרעת דין · גזר דין</span>
-            </button>
-
-            <button type="button" role="tab" aria-selected="false" class="nav-tab top-tab" data-nav-view="archive">
-              <span class="top-tab-head">
-                <span class="top-tab-title">מאגר המסמכים</span>
-              </span>
-              <span class="top-tab-sub">784 פריטים · חיפוש מלא</span>
-            </button>
-
-            <button type="button" role="tab" aria-selected="false" class="nav-tab top-tab" data-nav-view="transparency">
-              <span class="top-tab-head">
-                <span class="top-tab-title">שקיפות והורדות</span>
-              </span>
-              <span class="top-tab-sub">6 חבילות PDF וחוסרים</span>
-            </button>
-          </div>
-        </nav>
+  <div class="editorial-nav-shell">
+    <nav id="primary-nav" class="container primary-nav editorial-nav" aria-label="ניווט ראשי">
+      <a href="#home" class="nav-tab is-active" data-nav-view="home" aria-current="page">בית</a>
+      <a href="#cases" class="nav-tab" data-nav-view="cases">תיקים</a>
+      <a href="#archive" class="nav-tab" data-nav-view="archive">מסמכים</a>
+      <button id="nav-more" class="nav-more" type="button" aria-expanded="false" aria-controls="nav-extra">עוד<span class="nav-chevron" aria-hidden="true"></span></button>
+      <div id="nav-extra" class="nav-extra">
+        <a href="#timelines" class="nav-tab" data-nav-view="timelines">צירי זמן</a>
+        <a href="#figures" class="nav-tab" data-nav-view="figures">אנשי מפתח</a>
+        <a href="#dual-lens" class="nav-tab" data-nav-view="dual-lens">השוואת המודלים</a>
+        <a href="#verdict" class="nav-tab" data-nav-view="verdict">פסק הדין המדומה</a>
+        <a href="#transparency" class="nav-tab" data-nav-view="transparency">שקיפות והורדות</a>
       </div>
-    </div>
+    </nav>
+  </div>
 
-  <main id="app-main">
+  <main id="app-main" tabindex="-1">
     <!-- ====================================================================
          VIEW 1: HOME - פתיחה, רקע, שורה תחתונה, אינפוגרפיקה וציר זמן
          ==================================================================== -->
     <section id="view-home" class="view-panel is-active" data-view="home" aria-labelledby="home-heading">
-      <div class="hero-chamber">
-        <div class="container hero-grid">
-          <div class="hero-main-col">
-            <div class="hero-kicker">
-              <span>בית המשפט המחוזי בירושלים (ת"פ 67104-01-20 · כרוך 8489-05-26)</span>
-              <span>עדכון אחרון: <span class="mono-num">03.12.2026</span></span>
+      <div class="editorial-hero">
+        <div class="container editorial-hero-grid">
+          <div class="editorial-intro">
+            <p class="editorial-docket">בית המשפט המחוזי בירושלים <span aria-hidden="true">/</span> ת״פ <bdi>67104-01-20</bdi></p>
+            <h1 id="home-heading" class="view-heading-focus" tabindex="-1">משפט נתניהו<br />דרך מסמכי המקור</h1>
+            <p class="editorial-lead">784 מסמכים פומביים מההליך המשפטי, ולצדם ניתוח עצמאי של הראיות בסיוע בינה מלאכותית.</p>
+            <p class="editorial-status"><strong>ההליך עדיין מתנהל.</strong> פסק הדין המדומה משקף את הערכת המודל.</p>
+            <div class="editorial-actions">
+              <a href="#archive" data-nav-view="archive" class="editorial-action primary">חיפוש במסמכי המקור <span aria-hidden="true">←</span></a>
+              <a href="#verdict" data-nav-view="verdict" class="editorial-action secondary">קריאת הסימולציה</a>
             </div>
-
-            <h1 id="home-heading" class="hero-title view-heading-focus" tabindex="-1">
-              סימולציית פסק דין לתיקי נתניהו: השורה התחתונה, העמקה בתיקים וארכיון המקורות המלא
-            </h1>
-
-            <p class="hero-lead">
-              סימולציה שיפוטית כפולה (מותב שלושת השופטים מול בוחן פלילי אובייקטיבי בניכוי הערותיהם), פירוק ראייתי לכל אישום וקריאה מלאה של כל <strong>784 המסמכים הרשמיים</strong> בתיק.
-              <span class="hero-disclaimer"><strong>הבהרה:</strong> ההליך המשפטי טרם הסתיים וטרם ניתנה בו הכרעת דין - הסימולציה והניתוח מתבססים אך ורק על חומר הראיות והפרוטוקולים הפומביים הזמינים עד כה (<span class="mono-num">03.12.2026</span>).</span>
-            </p>
-
-            <section class="hero-verdict-box" aria-label="השורה התחתונה בסימולציה לכל תיק">
-              <div class="hero-verdict-head">
-                <span class="hero-verdict-heading">השורה התחתונה בסימולציה לכל תיק</span>
-                <span class="hero-verdict-hint">לחיצה על כל תיק פותחת את פירוק הראיות</span>
-              </div>
-              <div class="hero-verdict-grid">
-                <button type="button" class="hero-verdict-item" data-open-case="case_4000">
-                  <div class="hv-top">
-                    <span class="hv-case">תיק 4000 · בזק-וואלה</span>
-                    <span class="hv-badge is-acq">זיכוי מלא 3:0</span>
-                  </div>
-                  <div class="hv-odds">
-                    <span class="mono-num">81%</span> זיכוי · <span class="mono-num">19%</span> הרשעה (שוחד: <span class="mono-num">95%</span> זיכוי · סע׳ 284: <span class="mono-num">80%</span> זיכוי)
-                  </div>
-                  <div class="hv-desc">קריאף מבצר זיכוי משוחד; מבחן המעמד הרם בדנ״פ שבס מול נ/2336 מותיר 20% סיכון בסע׳ 284.</div>
-                </button>
-
-                <button type="button" class="hero-verdict-item" data-open-case="case_2000">
-                  <div class="hv-top">
-                    <span class="hv-case">תיק 2000 · שיחות מוזס</span>
-                    <span class="hv-badge is-acq">זיכוי מלא 3:0</span>
-                  </div>
-                  <div class="hv-odds">
-                    <span class="mono-num">88%</span> זיכוי · <span class="mono-num">12%</span> הרשעה (אובייקטיבי: <span class="mono-num">80%</span> זיכוי)
-                  </div>
-                  <div class="hv-desc">דנ״פ אסד, גרוסמן וסע׳ 34כא (פרשנות מקלה) מעלים את סיכוי הזיכוי על שיח מוקלט ללא מימוש.</div>
-                </button>
-
-                <button type="button" class="hero-verdict-item" data-open-case="case_1000">
-                  <div class="hv-top">
-                    <span class="hv-case">תיק 1000 · המתנות</span>
-                    <span class="hv-badge is-split">הרשעה מצומצמת 2:1</span>
-                  </div>
-                  <div class="hv-odds">
-                    <span class="mono-num">27%</span> זיכוי מלא · <span class="mono-num">73%</span> הרשעה מצומצמת
-                  </div>
-                  <div class="hv-desc">הלכות תנובה/טגר (שחיקת הגנת וינרוט), מרקדו וטלנסקי מעלות את סיכוי ההרשעה בליבת מילצ׳ן.</div>
-                </button>
-
-                <button type="button" class="hero-verdict-item" data-open-case="case_preliminary">
-                  <div class="hv-top">
-                    <span class="hv-case">גזר הדין והציר החוקתי</span>
-                    <span class="hv-badge is-split">ללא מאסר בפועל (92%)</span>
-                  </div>
-                  <div class="hv-odds">
-                    <span class="mono-num">6</span> חודשי תנאי + קנס <span class="mono-num">150,000</span> ש״ח · <span class="mono-num">66%</span> קלון / <span class="mono-num">34%</span> ללא קלון
-                  </div>
-                  <div class="hv-desc">יששכרוב ובורוביץ מצמצמים ביטול גורף (18%) לטובת פסילת חריגות אוריך והקלה בעונש; קלון לפי הנגבי ופייגלין.</div>
-                </button>
-              </div>
-              <div class="hero-precedent-shift">
-                <strong>השפעת תקדימי העליון על האחוזים:</strong> שקלול מבחני הפסיקה העלה את סיכוי ההרשעה המצומצמת בתיק 1000 (מ-<span class="mono-num">65%</span> ל-<span class="mono-num">73%</span> בשל שחיקת הגנת ההסתמכות בהלכות תנובה/טגר, מרקדו וטלנסקי), חידד בתיק 4000 את הפער בין זיכוי משוחד (<span class="mono-num">95%</span> לפי קריאף) לסיכון בסע׳ 284 (משוקלל מ-<span class="mono-num">12%</span> ל-<span class="mono-num">19%</span> בשל מבחן המעמד הרם בדנ״פ שבס מול נ/2336), והעלה את סיכוי הזיכוי בתיק 2000 (מ-<span class="mono-num">82%</span> ל-<span class="mono-num">88%</span> מכוח דנ״פ אסד וסע׳ 34כא).
-              </div>
-            </section>
-
-            <section class="hero-ai-origin" aria-label="איך הופקו המאגר ופסק הדין המדומה">
-              <div class="hero-ai-title">
-                איך הופקו המאגר ופסק הדין המדומה (<bdi class="mono-num" dir="ltr">Google Antigravity</bdi>)
-              </div>
-              <p class="hero-ai-text">
-                הפרויקט נבנה מקצה לקצה באמצעות פלטפורמת סוכני ה-<bdi dir="ltr">AI</bdi> <strong><bdi dir="ltr">Google Antigravity</bdi></strong>: <strong>באיסוף הקורפוס</strong> רוכזו אוטומטית, נוקו מכפילויות ואומתו בחתימות <bdi dir="ltr">SHA-256</bdi> כל <span class="mono-num">784</span> מסמכי בית המשפט הפומביים (<span class="mono-num">63,307</span> עמודי <bdi dir="ltr">PDF</bdi> רשמיים עד <span class="mono-num">03.12.2026</span>) וחולץ מהם טקסט מלא ללא מקורות פרשנות או עיתונות; <strong>בהפקת פסק הדין</strong> קראו סוכני מחקר ב-<bdi dir="ltr">Antigravity</bdi> את כלל הפרוטוקולים, כתבי הטענות וההחלטות, גיבשו סינתזה ראייתית ממוסמכת לכל אישום וערכו סימולציה כפולה - של מותב שלושת השופטים מול בוחן פלילי אובייקטיבי בניכוי הערותיהם.
-              </p>
-            </section>
-
-            <div class="hero-actions">
-              <button type="button" class="btn btn-gold" data-nav-view="cases">העמקה בתיקים ומרכיביהם</button>
-              <button type="button" class="btn btn-outline-light" data-nav-view="verdict">קריאת פסק הדין המדומה</button>
-              <button type="button" class="btn btn-outline-light" data-nav-view="timelines">צירי הזמן (26)</button>
-              <button type="button" class="btn btn-outline-light" data-nav-view="archive">חיפוש ב-784 המסמכים</button>
-            </div>
+            <p class="editorial-date">המאגר מעודכן ל־<time datetime="2026-12-03">3 בדצמבר 2026</time></p>
           </div>
+          <figure class="editorial-photo">
+            <img src="./assets/images/netanyahu-courtroom.webp" alt="בנימין נתניהו ועורך דינו עמית חדד באולם בית המשפט" width="1600" height="900" />
+            <figcaption>
+              <span>נתניהו עם עו״ד עמית חדד בבית המשפט, <time datetime="2024-12-16">16.12.2024</time></span>
+              <a href="https://commons.wikimedia.org/wiki/File:Binyamin_Netanyahu_in_court.jpg" target="_blank" rel="noopener noreferrer">צילום: אורן פרסיקו, העין השביעית · <bdi>CC BY-SA 4.0</bdi></a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
 
-          <div class="hero-side-col">
-            <figure class="hero-media-frame">
-              <img
-                src="./assets/images/netanyahu-courtroom.webp"
-                alt="בנימין נתניהו באולם בית המשפט במהלך דיוני עדותו בתיקי האלפים (16.12.2024), לצד סנגורו עו״ד עמית חדד"
-                width="1600"
-                height="900"
-              />
-              <figcaption class="hero-media-caption">
-                <span>בנימין נתניהו בדיון הוכחות במשפטו (16.12.2024) - צילום: אורן פרסיקו, העין השביעית</span>
-                <a href="https://commons.wikimedia.org/wiki/File:Binyamin_Netanyahu_in_court.jpg" target="_blank" rel="noopener noreferrer" class="hero-credit-link">Wikimedia Commons · CC BY-SA 4.0</a>
-              </figcaption>
-            </figure>
-
-            <div class="hero-kpi-strip" aria-label="נתוני הקורפוס">
-              <div class="kpi-cell">
-                <span class="kpi-val mono-num">784</span>
-                <span class="kpi-lbl">מסמכים רשמיים מאומתים</span>
-              </div>
-              <div class="kpi-cell">
-                <span class="kpi-val mono-num">63,307</span>
-                <span class="kpi-lbl">עמודי PDF במקור</span>
-              </div>
-              <div class="kpi-cell">
-                <span class="kpi-val mono-num">61,118</span>
-                <span class="kpi-lbl">רצף עמודי פרוטוקול</span>
-              </div>
-              <div class="kpi-cell">
-                <span class="kpi-val mono-num">4</span>
-                <span class="kpi-lbl">תיקים וצירים מנותחים</span>
-              </div>
+      <section class="editorial-simulation" aria-labelledby="simulation-heading">
+        <div class="container">
+          <div class="simulation-heading">
+            <div>
+              <h2 id="simulation-heading">התיקים במבט אחד</h2>
+              <p>תוצאות הסימולציה בשלושת התיקים ובשאלת הענישה. האחוזים משקפים את הערכת המודל.</p>
             </div>
-
-            <div class="hero-creator-card" aria-label="יוצר האתר ויצירת קשר">
-              <div class="creator-title">
-                יוצר האתר והמחקר: <strong>ויקטור רינה בן דוד</strong>
-              </div>
-              <div class="creator-links">
-                <a href="mailto:victor.china@gmail.com" class="creator-chip">דוא״ל: <span class="mono-num">victor.china@gmail.com</span></a>
-                <a href="tel:+972526651257" class="creator-chip">טל׳: <span class="mono-num">052-665-1257</span></a>
-                <a href="https://wa.me/972526651257" target="_blank" rel="noopener noreferrer" class="creator-chip is-wa">וואטסאפ ישיר</a>
-              </div>
-            </div>
+            <a href="#verdict" data-nav-view="verdict">לפסק הדין המדומה <span aria-hidden="true">←</span></a>
+          </div>
+          <div class="simulation-cards">
+            <a class="simulation-card" href="#cases/case_4000" data-open-case="case_4000">
+              <span class="simulation-case">תיק 4000</span>
+              <h3>בזק–וואלה</h3>
+              <p>בסימולציה: <strong>זיכוי מלא</strong></p>
+              <span class="simulation-estimate"><bdi>81%</bdi> סיכוי לזיכוי לפי המודל</span>
+              <span class="simulation-link">לניתוח המלא <span aria-hidden="true">←</span></span>
+            </a>
+            <a class="simulation-card" href="#cases/case_2000" data-open-case="case_2000">
+              <span class="simulation-case">תיק 2000</span>
+              <h3>שיחות מוזס</h3>
+              <p>בסימולציה: <strong>זיכוי מלא</strong></p>
+              <span class="simulation-estimate"><bdi>88%</bdi> סיכוי לזיכוי לפי המודל</span>
+              <span class="simulation-link">לניתוח המלא <span aria-hidden="true">←</span></span>
+            </a>
+            <a class="simulation-card" href="#cases/case_1000" data-open-case="case_1000">
+              <span class="simulation-case">תיק 1000</span>
+              <h3>פרשת המתנות</h3>
+              <p>בסימולציה: <strong>הרשעה מצומצמת</strong></p>
+              <span class="simulation-estimate"><bdi>73%</bdi> סיכוי להרשעה מצומצמת לפי המודל</span>
+              <span class="simulation-link">לניתוח המלא <span aria-hidden="true">←</span></span>
+            </a>
+            <a class="simulation-card" href="#cases/case_preliminary" data-open-case="case_preliminary">
+              <span class="simulation-case">סוגיה משותפת לתיקים</span>
+              <h3>ענישה והשלכות חוקתיות</h3>
+              <p>בסימולציה: <strong>ללא מאסר בפועל</strong></p>
+              <span class="simulation-estimate"><bdi>92%</bdi> סיכוי להימנעות ממאסר בפועל לפי המודל</span>
+              <span class="simulation-link">לניתוח המלא <span aria-hidden="true">←</span></span>
+            </a>
           </div>
         </div>
+      </section>
+
+      <div class="container editorial-details">
+        <details>
+          <summary>על שיטת הניתוח והמקורות</summary>
+          <div class="editorial-method">
+            <p>הפרויקט נבנה מקצה לקצה באמצעות פלטפורמת סוכני ה-<bdi dir="ltr">AI</bdi> <strong><bdi dir="ltr">Google Antigravity</bdi></strong>: <strong>באיסוף הקורפוס</strong> רוכזו אוטומטית, נוקו מכפילויות ואומתו בחתימות <bdi dir="ltr">SHA-256</bdi> כל <span class="mono-num">784</span> מסמכי בית המשפט הפומביים (<span class="mono-num">63,307</span> עמודי <bdi dir="ltr">PDF</bdi> רשמיים עד <span class="mono-num">03.12.2026</span>) וחולץ מהם טקסט מלא ללא מקורות פרשנות או עיתונות; <strong>בהפקת פסק הדין</strong> קראו סוכני מחקר ב-<bdi dir="ltr">Antigravity</bdi> את כלל הפרוטוקולים, כתבי הטענות וההחלטות, גיבשו סינתזה ראייתית ממוסמכת לכל אישום וערכו סימולציה כפולה - של מותב שלושת השופטים מול בוחן פלילי אובייקטיבי בניכוי הערותיהם.</p>
+            <p><strong>השפעת תקדימי העליון על האחוזים:</strong> שקלול מבחני הפסיקה העלה את סיכוי ההרשעה המצומצמת בתיק 1000 (מ-<span class="mono-num">65%</span> ל-<span class="mono-num">73%</span> בשל שחיקת הגנת ההסתמכות בהלכות תנובה/טגר, מרקדו וטלנסקי), חידד בתיק 4000 את הפער בין זיכוי משוחד (<span class="mono-num">95%</span> לפי קריאף) לסיכון בסע׳ 284 (משוקלל מ-<span class="mono-num">12%</span> ל-<span class="mono-num">19%</span> בשל מבחן המעמד הרם בדנ״פ שבס מול נ/2336), והעלה את סיכוי הזיכוי בתיק 2000 (מ-<span class="mono-num">82%</span> ל-<span class="mono-num">88%</span> מכוח דנ״פ אסד וסע׳ 34כא).</p>
+            <p>המאגר מכסה <bdi>61,118</bdi> עמודי פרוטוקול. להורדת המסמכים ולבדיקת הכיסוי, עברו אל <a href="#transparency" data-nav-view="transparency">שקיפות והורדות</a>.</p>
+            <p>יוצר האתר והמחקר: <strong>ויקטור רינה בן דוד</strong> · <a href="mailto:victor.china@gmail.com">דוא״ל</a> · <a href="tel:+972526651257">טלפון</a> · <a href="https://wa.me/972526651257" target="_blank" rel="noopener noreferrer">וואטסאפ</a></p>
+          </div>
+        </details>
       </div>
 
       <div class="container">
@@ -256,7 +154,7 @@
             <div>
               <h2 id="intro-block-title" class="block-title heading-with-icon">
                 <img class="heading-inline-icon" src="./assets/images/icons/icon-dossiers.webp?v=prec2" alt="" width="30" height="30" loading="lazy" />
-                <span>פתיחה ורקע: מה יש במשפט ומה תמצאו באתר</span>
+                <span>רקע להליך המשפטי</span>
               </h2>
               <p class="block-subtitle">היכרות ברורה עם גדר המחלוקת, מצב ההליך בפועל ושיטת הבחינה הכפולה של החומרים.</p>
             </div>
@@ -318,7 +216,7 @@
             <div>
               <h2 id="bottomline-title" class="block-title heading-with-icon">
                 <img class="heading-inline-icon" src="./assets/images/icons/icon-scales-seal.webp?v=prec2" alt="" width="30" height="30" loading="lazy" />
-                <span>השורה התחתונה במבט אחד - 4 כרטיסי תוצאה ופירוק ראייתי</span>
+                <span>השוואת ההערכות בסימולציה</span>
               </h2>
               <p class="block-subtitle">סיכום הכרעת הסימולציה בכל תיק, הרכב הדעות בין שלושת השופטים, השוואה לבוחן האובייקטיבי וכניסה ישירה לפירוט המרכיבים.</p>
             </div>
@@ -350,7 +248,7 @@
           </div>
           <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
             <button type="button" class="btn btn-primary" data-nav-view="cases">מעבר להעמקה בתיקים</button>
-            <button type="button" class="btn btn-secondary" data-nav-view="timelines">לצירי הזמן (26)</button>
+            <button type="button" class="btn btn-secondary" data-nav-view="timelines">לצירי הזמן</button>
             <button type="button" class="btn btn-secondary" data-nav-view="figures">לאנשי המפתח (26)</button>
           </div>
         </div>
@@ -437,41 +335,32 @@
          VIEW 2: CASE-BY-CASE EXPLORER (#cases)
          ==================================================================== -->
     <section id="view-cases" class="view-panel" data-view="cases" aria-labelledby="cases-heading" hidden>
-      <div class="view-banner">
-        <div class="container view-banner-grid">
-          <div>
-            <h1 id="cases-heading" class="view-banner-title view-heading-focus" tabindex="-1">העמקה בתיקים: ניתוח שיטתי של כל פרשה ומרכיביה</h1>
-            <p class="view-banner-desc">
-              בחרו את אחד מארבעת התיקים והצירים כדי לעבור באופן שיטתי על כל מרכיב ראייתי בתוכו - כולל תקציר מיידי, עמדות הצדדים, הרחבה פנימית והפניה מדויקת לסעיפים המקבילים בסינתזה, בפסק הדין ובמסמכי המקור.
-            </p>
-          </div>
-          <div class="view-banner-art">
-            <img src="./assets/images/archive-vault-dossiers.webp" alt="ארכיון כרכי משפט וקלסרים קשורים בסרט כחול-זהב" width="960" height="540" loading="lazy" />
-          </div>
-        </div>
-      </div>
+      <header class="reading-head container">
+        <h1 id="cases-heading" class="view-heading-focus" tabindex="-1">ניתוח התיקים</h1>
+        <p>בחרו תיק כדי לקרוא את עמדות התביעה וההגנה, לעיין בראיות ולפתוח את מסמכי המקור.</p>
+      </header>
 
       <div class="container">
-        <div id="case-switcher-bar" class="case-switcher-bar" role="tablist" aria-label="בחירת תיק לסקירה"></div>
+        <nav id="case-switcher-bar" class="case-switcher-bar" aria-label="בחירת תיק"></nav>
 
         <div id="case-hero-container"></div>
 
-        <div id="case-cast-container" class="case-cast-section"></div>
-
-        <div id="case-precedents-container" class="case-precedents-section" hidden></div>
-
         <div class="components-toolbar">
           <div>
-            <h2 class="heading-with-icon" style="margin:0; font-family:var(--font-serif); font-size:1.45rem; color:var(--ink-chamber);">
+            <h2 id="case-evidence-heading" tabindex="-1" class="heading-with-icon" style="margin:0; font-family:var(--font-serif); font-size:1.45rem; color:var(--ink-chamber);">
               <img class="heading-inline-icon" src="./assets/images/icons/icon-dossiers.webp?v=prec2" alt="" width="28" height="28" loading="lazy" />
-              <span>מרכיבי התיק ותמציתם (<span id="case-components-count" class="mono-num">0</span>)</span>
+              <span>הראיות בתיק (<span id="case-components-count" class="mono-num">0</span>)</span>
             </h2>
-            <p style="margin:0.2rem 0 0; font-size:0.88rem; color:var(--ink-muted);">כל מרכיב מציג שורה תחתונה מיידית וכולל הפניה להרחבה מלאה בסינתזה, בפסק הדין ובפרוטוקול המקורי.</p>
+            <p style="margin:0.2rem 0 0; font-size:0.88rem; color:var(--ink-muted);">לכל סוגיה מובאים טיעוני הצדדים, ניתוח הסימולציה וקישורים למקורות.</p>
           </div>
           <button type="button" id="toggle-all-components-btn" class="btn btn-secondary btn-sm" aria-expanded="false">הרחבת כל הפירוטים בתוך התיק</button>
         </div>
 
         <div id="case-components-stack" class="components-stack"></div>
+
+        <div id="case-cast-container" class="case-cast-section"></div>
+
+        <div id="case-precedents-container" class="case-precedents-section" hidden></div>
 
         <!-- Integrated Full Case Synthesis Panel -->
         <article id="case-full-synthesis-panel" class="synthesis-panel">
@@ -528,30 +417,24 @@
          VIEW 4: SIMULATED VERDICT READER (#verdict)
          ==================================================================== -->
     <section id="view-verdict" class="view-panel" data-view="verdict" aria-labelledby="verdict-heading" hidden>
-      <div class="view-banner">
-        <div class="container view-banner-grid">
-          <div>
-            <h1 id="verdict-heading" class="view-banner-title view-heading-focus" tabindex="-1">פסק הדין המדומה (הכרעת דין וגזר דין - נאשם 1)</h1>
-            <p class="view-banner-desc">
-              מסמך סימולציה מלא על דעת שלושת השופטים (פרידמן-פלדמן, בר-עם ושחם), נכון לחתך 03.12.2026. כל קישור כחול בתוך הטקסט פותח ישירות את התמליל או ההחלטה הרשמית.
-            </p>
-          </div>
-          <div class="view-banner-art">
-            <img src="./assets/images/verdict-bench-scales.webp" alt="כרכי דין, פטיש שיפוט ומאזני צדק מארד על אבן ירושלמית" width="960" height="540" loading="lazy" />
-          </div>
-        </div>
-      </div>
+      <header class="reading-head container">
+        <h1 id="verdict-heading" class="view-heading-focus" tabindex="-1">פסק הדין המדומה</h1>
+        <p>הכרעת הדין וגזר הדין המוצגים כאן נוצרו באמצעות בינה מלאכותית על סמך המסמכים הפומביים עד 03.12.2026. בעת עריכת הסימולציה ההליך המשפטי עדיין התנהל.</p>
+      </header>
 
       <div class="container">
-        <div id="verdict-bench-strip" class="verdict-bench-strip" aria-label="הרכב השופטים בסימולציה"></div>
-        <div id="verdict-prob-strip" class="verdict-prob-strip" aria-label="הערכת סיכויי הכרעה באחוזים"></div>
+        <details class="reading-background">
+          <summary>הרכב השופטים והערכות המודל</summary>
+          <div id="verdict-bench-strip" class="verdict-bench-strip" aria-label="הרכב השופטים בסימולציה"></div>
+          <div id="verdict-prob-strip" class="verdict-prob-strip" aria-label="הערכות המודל באחוזים"></div>
+        </details>
 
         <div class="verdict-toolbar">
-          <div class="subtabs" role="tablist" aria-label="חלקי פסק הדין המדומה">
-            <button type="button" class="subtab-btn is-active" role="tab" aria-selected="true" data-verdict-key="verdict_hakraa">הכרעת הדין המנומקת</button>
-            <button type="button" class="subtab-btn" role="tab" aria-selected="false" data-verdict-key="verdict_gezer">גזר הדין ושאלת הקלון (תיקון 113)</button>
-            <button type="button" class="subtab-btn" role="tab" aria-selected="false" data-verdict-key="verdict_complete">הנוסח המאוחד השלם</button>
-          </div>
+          <nav class="subtabs" aria-label="חלקי פסק הדין המדומה">
+            <a href="#verdict/hakraa" class="subtab-btn is-active" aria-current="page" data-verdict-key="verdict_hakraa">הכרעת הדין</a>
+            <a href="#verdict/gezer" class="subtab-btn" data-verdict-key="verdict_gezer">גזר הדין ושאלת הקלון</a>
+            <a href="#verdict/complete" class="subtab-btn" data-verdict-key="verdict_complete">הנוסח המאוחד</a>
+          </nav>
 
           <div class="reader-tools">
             <button type="button" class="icon-btn" id="font-dec-btn" title="הקטנת גופן קריאה">א-</button>
@@ -584,75 +467,56 @@
          VIEW 5: 784-DOCUMENT ARCHIVAL EXPLORER (#archive)
          ==================================================================== -->
     <section id="view-archive" class="view-panel" data-view="archive" aria-labelledby="archive-heading" hidden>
-      <div class="view-banner">
-        <div class="container view-banner-grid">
-          <div>
-            <h1 id="archive-heading" class="view-banner-title view-heading-focus" tabindex="-1">מאגר המסמכים הרשמיים (<span class="mono-num">784</span> פריטים)</h1>
-            <p class="view-banner-desc">
-              חיפוש מיידי לפי כותרת, שם עד (מילצ׳ן, פילבר, מנדלבליט), מזהה (<span class="mono-num">tg_</span> / <span class="mono-num">sb_dec_</span>) או <strong>מספר עמוד פרוטוקול מדויק</strong> (למשל <span class="mono-num">60985</span>). קריאת הטקסט המלא מתבצעת ישירות באתר, וה-PDF הרשמי יורד מחבילות Releases.
-            </p>
+      <div class="catalog-search-band">
+        <div class="catalog-wrap">
+          <h1 id="archive-heading" class="view-heading-focus" tabindex="-1">חיפוש במאגר המסמכים</h1>
+          <label for="archive-search-input" class="catalog-search-label">חיפוש בכותרות ובתקצירים</label>
+          <div class="catalog-input-wrap">
+            <span class="catalog-search-icon" aria-hidden="true"></span>
+            <input id="archive-search-input" type="search" name="q" autocomplete="off" spellcheck="false"
+              placeholder="לדוגמה, פילבר או 60985…" aria-describedby="archive-search-hint" />
           </div>
-          <div class="view-banner-art">
-            <img src="./assets/images/archive-vault-dossiers.webp" alt="מדפי ארכיון משפטי מוארים עם תיקיות מסודרות" width="960" height="540" loading="lazy" />
+          <p id="archive-search-hint">אפשר לחפש גם לפי שם עד, מזהה מסמך או מספר עמוד בפרוטוקול.</p>
+          <div class="catalog-tools">
+            <button class="catalog-filter-toggle" type="button" aria-expanded="false" aria-controls="archive-filter-fields" id="archive-filter-toggle">
+              <span id="archive-filter-label">סינון תוצאות</span><span aria-hidden="true" class="catalog-caret"></span>
+            </button>
+            <div class="catalog-filter-fields" id="archive-filter-fields">
+              <label for="archive-category-select">סוג המסמך
+                <select id="archive-category-select" name="category"><option value="all">כל הסוגים</option></select>
+              </label>
+              <label for="archive-year-select">שנת המסמך
+                <select id="archive-year-select" name="year"><option value="all">כל השנים</option></select>
+              </label>
+            </div>
+            <label class="catalog-sort" for="archive-sort-select"><span>מיון התוצאות</span>
+              <select id="archive-sort-select" name="sort">
+                <option value="date_desc">מהחדש לישן</option>
+                <option value="date_asc">מהישן לחדש</option>
+                <option value="proto_asc">לפי עמוד פרוטוקול</option>
+                <option value="pages_desc">לפי אורך המסמך</option>
+              </select>
+            </label>
+            <button id="archive-reset-btn" type="button" class="catalog-reset" hidden>ניקוי החיפוש והסינון</button>
           </div>
         </div>
       </div>
-
-      <div class="container">
-        <div class="archive-controls">
-          <div class="archive-search-row">
-            <label for="archive-search-input" class="sr-only">חיפוש במאגר המסמכים</label>
-            <input
-              id="archive-search-input"
-              class="input-field"
-              type="search"
-              placeholder="חפש כותרת, עד, מזהה מסמך או מספר עמוד פרוטוקול (למשל 60985)…"
-            />
-
-            <label for="archive-year-select" class="sr-only">סינון לפי שנה</label>
-            <select id="archive-year-select" class="select-field">
-              <option value="all">כל השנים</option>
-            </select>
-
-            <label for="archive-sort-select" class="sr-only">מיון תוצאות</label>
-            <select id="archive-sort-select" class="select-field">
-              <option value="date_desc">תאריך: מהחדש לישן</option>
-              <option value="date_asc">תאריך: מהישן לחדש</option>
-              <option value="proto_asc">רצף עמודי פרוטוקול</option>
-              <option value="pages_desc">אורך מסמך (עמודים)</option>
-            </select>
-
-            <button id="archive-reset-btn" type="button" class="btn btn-secondary btn-sm">ניקוי סינון</button>
+      <div class="catalog-results-band">
+        <div class="catalog-wrap">
+          <div id="proto-match-banner" class="proto-match-banner" hidden></div>
+          <div class="catalog-results-head">
+            <h2 id="archive-count-label" tabindex="-1" aria-describedby="archive-page-label" aria-live="polite" aria-atomic="true">טוען את הקטלוג…</h2>
+            <span id="archive-page-label"></span>
           </div>
-
-          <div id="archive-category-pills" class="category-pills" role="group" aria-label="סינון לפי קטגוריית מסמך"></div>
-        </div>
-
-        <div id="proto-match-banner" class="proto-match-banner" hidden></div>
-
-        <div class="archive-status-bar">
-          <span id="archive-count-label">טוען קטלוג…</span>
-          <span id="archive-page-label" class="mono-num"></span>
-        </div>
-
-        <div class="archive-ledger" role="region" aria-label="רשימת מסמכי הארכיון">
-          <div class="archive-row archive-row-header" aria-hidden="true">
-            <span>תאריך</span>
-            <span>קטגוריה</span>
-            <span>כותרת המסמך ותקציר פתיחה</span>
-            <span>עמודים / רצף פרוטוקול</span>
-            <span>פעולות</span>
-          </div>
-          <div id="archive-rows-container"></div>
-        </div>
-
-        <div class="pagination-bar">
-          <span id="archive-range-footer" class="mono-num"></span>
-          <div class="pagination-btns">
-            <button id="page-prev-btn" type="button" class="btn btn-secondary btn-sm">הקודם</button>
-            <span id="page-indicator" class="mono-num"></span>
-            <button id="page-next-btn" type="button" class="btn btn-secondary btn-sm">הבא</button>
-          </div>
+          <div id="archive-rows-container" class="catalog-list"></div>
+          <nav class="pagination-bar" aria-label="עמודי תוצאות החיפוש">
+            <span id="archive-range-footer"></span>
+            <div class="pagination-btns">
+              <button id="page-prev-btn" type="button" class="btn btn-secondary">העמוד הקודם</button>
+              <span id="page-indicator"></span>
+              <button id="page-next-btn" type="button" class="btn btn-secondary">העמוד הבא</button>
+            </div>
+          </nav>
         </div>
       </div>
     </section>
@@ -730,41 +594,53 @@
   </footer>
 
   <!-- Native Modal Document Reader (<dialog closedby="any"> per Modern Web Guidance) -->
-  <dialog id="doc-dialog" closedby="any" aria-labelledby="drawer-doc-title">
-    <div class="drawer-header">
-      <div class="drawer-top-row">
+  <dialog id="doc-dialog" closedby="any" aria-labelledby="drawer-doc-title" lang="he" dir="rtl">
+    <header class="reader-heading">
+      <div class="reader-title-row">
         <div>
-          <h2 id="drawer-doc-title" class="drawer-title">טוען מסמך…</h2>
-          <div id="drawer-meta-strip" class="drawer-meta-strip"></div>
+          <p id="reader-context" class="reader-context"></p>
+          <h2 id="drawer-doc-title" tabindex="-1" autofocus>טוען מסמך…</h2>
         </div>
-        <button id="drawer-close-btn" type="button" class="btn btn-secondary btn-sm">סגירה</button>
+        <button id="drawer-close-btn" class="reader-control reader-close" type="button" aria-label="סגירת המסמך">סגירה <span aria-hidden="true">×</span></button>
       </div>
-
-      <div class="drawer-toolbar">
-        <div class="drawer-search-box">
-          <label for="drawer-search-input" class="sr-only">חיפוש בתוך המסמך</label>
-          <input id="drawer-search-input" type="search" placeholder="חיפוש מילה בתוך המסמך…" autocomplete="off" autofocus />
-          <button id="drawer-prev-match" type="button" class="btn btn-secondary btn-sm" title="התאמה קודמת">הקודם</button>
-          <button id="drawer-next-match" type="button" class="btn btn-secondary btn-sm" title="התאמה הבאה">הבא</button>
-          <span id="drawer-match-info" class="drawer-match-info"></span>
-        </div>
-
-        <div class="drawer-toolbar-actions">
-          <button id="drawer-raw-toggle" type="button" class="btn btn-secondary btn-sm" aria-pressed="false" title="מעבר בין תצוגה מתוקנת לטקסט החילוץ הגולמי">חילוץ גולמי</button>
-          <a id="drawer-pdf-link" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener">הורדת PDF מקורי</a>
-        </div>
+      <div class="reader-actions">
+        <button id="reader-find" class="reader-control" type="button" aria-controls="reader-search-panel" aria-expanded="false">חיפוש במסמך</button>
+        <button id="reader-details" class="reader-control" type="button" aria-controls="reader-details-panel" aria-expanded="false">פרטי המסמך</button>
+        <a id="drawer-pdf-link" class="reader-control reader-pdf" href="#" target="_blank" rel="noopener">PDF מקורי <small>(באינטרנט)</small><span aria-hidden="true">↗</span></a>
       </div>
-    </div>
-
-    <div id="drawer-body" class="drawer-body" tabindex="0"></div>
+      <div id="reader-details-panel" class="reader-panel" hidden>
+        <dl id="drawer-meta-strip"></dl>
+        <button id="drawer-raw-toggle" class="reader-control" type="button" aria-pressed="false">הצגת טקסט גולמי</button>
+      </div>
+      <div id="reader-search-panel" class="reader-panel" role="search" hidden>
+        <label for="drawer-search-input">חיפוש בכל עמודי המסמך</label>
+        <div class="reader-search-row">
+          <input id="drawer-search-input" type="search" autocomplete="off" name="document-query" placeholder="מילה או ביטוי…" />
+          <button id="drawer-prev-match" class="reader-control" type="button" aria-label="ההתאמה הקודמת" disabled>הקודמת</button>
+          <button id="drawer-next-match" class="reader-control" type="button" aria-label="ההתאמה הבאה" disabled>הבאה</button>
+        </div>
+        <span id="drawer-match-info" role="status"></span>
+      </div>
+    </header>
+    <div id="drawer-body" class="reader-body" tabindex="0" role="region" aria-label="טקסט המסמך"></div>
+    <footer class="reader-footer">
+      <div class="reader-pagination" aria-label="דפדוף בעמודי המסמך">
+        <button id="reader-prev-page" class="reader-control" type="button" aria-label="העמוד הקודם" disabled>‹ הקודם</button>
+        <span id="reader-page-position" role="status" dir="rtl"></span>
+        <button id="reader-next-page" class="reader-control" type="button" aria-label="העמוד הבא" disabled>הבא ›</button>
+      </div>
+      <button id="reader-copy" type="button" class="reader-control" aria-label="העתקת קישור לעמוד" disabled>העתקת קישור</button>
+      <span id="reader-copy-status" role="status" class="sr-only"></span>
+    </footer>
   </dialog>
 
-  <script src="./js/config.js?v=prec2"></script>
+  <script src="./js/config.js?v=f75f05086d"></script>
   <script src="./js/dual_lens_data.js?v=prec2"></script>
   <script src="./js/cases_explorer_data.js?v=prec2"></script>
   <script src="./js/key_figures_data.js?v=prec2"></script>
   <script src="./js/timelines_data.js?v=prec2"></script>
   <script src="./js/text_normalizer.js?v=prec2"></script>
-  <script src="./js/app.js?v=prec2"></script>
+  <script src="./js/app.js?v=1ef79cbdf8"></script>
+  <script src="./js/navigation.js"></script>
 </body>
 </html>

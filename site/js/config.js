@@ -6,7 +6,8 @@
     // Optional explicit override (updated automatically by scripts/publish_to_github.ps1).
     // Leave empty for auto-detection on <owner>.github.io/<repo>/ or localhost preview.
     githubRepo: "victorchina-ops/netanyahu-trial-archive",
-    releaseBaseFallback: "",
+    // The local PDF server opts in when its mirror is present.
+    localPdfBase: "",
   };
 
   function detectGithubRepo() {
@@ -28,14 +29,13 @@
   }
 
   function isLocalHost() {
-    const host = (window.location.hostname || "").toLowerCase();
-    return host === "localhost" || host === "127.0.0.1" || host === "::1" || window.location.protocol === "file:";
+    return Boolean(SITE_CONFIG.localPdfBase);
   }
 
   function getPdfUrl(doc) {
     if (!doc || !doc.release_tag || !doc.asset_name) return "#";
     if (isLocalHost()) {
-      return `/local-releases/${encodeURIComponent(doc.release_tag)}/${encodeURIComponent(doc.asset_name)}`;
+      return `${SITE_CONFIG.localPdfBase}/${encodeURIComponent(doc.release_tag)}/${encodeURIComponent(doc.asset_name)}`;
     }
     const repo = detectGithubRepo();
     if (repo) {

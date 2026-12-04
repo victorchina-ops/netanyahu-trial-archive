@@ -20,6 +20,7 @@
   --ink-muted: #475569;
 
   --docket-cobalt: #1B4D89;
+  --on-cobalt: #FFFFFF;
   --docket-cobalt-hover: #133968;
   --docket-cobalt-soft: #E7F0FB;
 
@@ -59,7 +60,9 @@
   --ink-body: #D5E0EE;
   --ink-muted: #9DB0C8;
 
+  color-scheme: dark;
   --docket-cobalt: #71AEF5;
+  --on-cobalt: #101A2B;
   --docket-cobalt-hover: #96C5FA;
   --docket-cobalt-soft: #1B2F4A;
 
@@ -77,6 +80,14 @@
   --mark-bg: #6B4E10;
   --mark-active-bg: #D97706;
   --mark-active-ink: #FFFFFF;
+}
+
+.data-error {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-block: 1rem;
+  color: var(--ink-chamber);
 }
 
 /* Base Reset */
@@ -430,12 +441,12 @@ a:hover {
 
 .btn-primary {
   background: var(--docket-cobalt);
-  color: #FFFFFF;
+  color: var(--on-cobalt);
 }
 
 .btn-primary:hover {
   background: var(--docket-cobalt-hover);
-  color: #FFFFFF;
+  color: var(--on-cobalt);
 }
 
 .btn-gold {
@@ -553,7 +564,7 @@ a:hover {
 
 .cite-chip:hover {
   background: var(--docket-cobalt);
-  color: #FFFFFF;
+  color: var(--on-cobalt);
   border-color: var(--docket-cobalt);
 }
 
@@ -3026,7 +3037,7 @@ a:hover {
 
 .subtab-btn.is-active {
   background: var(--docket-cobalt);
-  color: #FFFFFF;
+  color: var(--on-cobalt);
   border-color: var(--docket-cobalt);
 }
 
@@ -3283,7 +3294,7 @@ a:hover {
 .pill-btn.is-active {
   background: var(--docket-cobalt);
   border-color: var(--docket-cobalt);
-  color: #FFFFFF;
+  color: var(--on-cobalt);
 }
 
 .pill-count {

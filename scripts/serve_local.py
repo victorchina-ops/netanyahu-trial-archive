@@ -3,13 +3,14 @@
 import argparse
 import functools
 import http.server
+import io
 import os
 import posixpath
 import socketserver
 import sys
 import urllib.parse
 
-ROOT = r"d:\netanyahu_trails"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_DIR = os.path.join(ROOT, "site")
 RELEASES_DIR = os.path.join(ROOT, "releases_staging")
 
@@ -27,6 +28,18 @@ class ArchiveHandler(http.server.SimpleHTTPRequestHandler):
         ".pdf": "application/pdf",
         ".md": "text/markdown; charset=utf-8",
     }
+
+    def send_head(self):
+        # Only this server knows whether it is serving a PDF mirror.
+        if urllib.parse.urlsplit(self.path).path == "/js/config.js" and os.path.isdir(RELEASES_DIR):
+            with open(os.path.join(SITE_DIR, "js", "config.js"), "rb") as config:
+                body = config.read() + b'\nwindow.ARCHIVE_CONFIG.config.localPdfBase = "/local-releases";\n'
+            self.send_response(200)
+            self.send_header("Content-Type", self.extensions_map[".js"])
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            return io.BytesIO(body)
+        return super().send_head()
 
     def translate_path(self, path: str) -> str:
         parsed = urllib.parse.urlsplit(path)

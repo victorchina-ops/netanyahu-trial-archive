@@ -37,8 +37,6 @@
     activeDocId: null,
     lastNonDocHash: "#home",
     drawerRawMode: false,
-    drawerMatches: [],
-    drawerMatchIdx: -1,
   };
 
   const els = {};
@@ -69,12 +67,13 @@
      Theme (Light / Dark)
      ======================================================================== */
   function initTheme() {
-    const saved = localStorage.getItem("archive_theme") || "light";
+    let saved = "light";
+    try { saved = localStorage.getItem("archive_theme") || "light"; } catch {}
     applyTheme(saved);
     els.themeToggle.addEventListener("click", () => {
       const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
       applyTheme(next);
-      localStorage.setItem("archive_theme", next);
+      try { localStorage.setItem("archive_theme", next); } catch {}
     });
   }
 
@@ -103,10 +102,19 @@
       sec.hidden = !match;
     });
 
+    if (viewId === "home" && !els.homeIntroGrid.hasChildNodes()) renderHomeOverview();
+    if (viewId === "dual-lens" && !els.dualLensContainer.hasChildNodes()) renderDualLens();
+    if (viewId === "verdict" && !els.verdictBenchStrip.hasChildNodes()) {
+      renderVerdictBenchStrip();
+      renderVerdictProbStrip();
+    }
+    if (viewId === "transparency") renderMissingAndReleases();
+
     document.querySelectorAll(".primary-nav .nav-tab").forEach((btn) => {
       const match = btn.getAttribute("data-nav-view") === viewId;
       btn.classList.toggle("is-active", match);
-      btn.setAttribute("aria-selected", match ? "true" : "false");
+      if (match) btn.setAttribute("aria-current", "page");
+      else btn.removeAttribute("aria-current");
     });
   }
 
@@ -133,7 +141,7 @@
       if (typeof onTransitionDone === "function") onTransitionDone();
     };
 
-    const nextHash = hashOverride || `#${viewId}`;
+    const nextHash = hashOverride || (viewId === "archive" ? buildArchiveHash() : `#${viewId}`);
     state.lastNonDocHash = nextHash;
     if (updateHash && window.location.hash !== nextHash) {
       history.pushState(null, "", nextHash);
@@ -286,8 +294,6 @@
       </article>
     `;
 
-    renderHomeTimeline();
-    renderHomeFigures();
   }
 
   function normalizePersonKey(name) {
@@ -657,13 +663,10 @@
         const c = cases[cid];
         if (!c) return "";
         const active = cid === state.activeCaseId;
-        const probChip = c.tabProbText ? `<span class="case-tab-prob mono-num">${escapeHtml(c.tabProbText)}</span>` : "";
         return `
-          <button type="button" class="case-tab-btn ${active ? "is-active" : ""}" role="tab" aria-selected="${active ? "true" : "false"}" data-select-case="${escapeHtml(cid)}">
+          <a href="#cases/${escapeHtml(cid)}" class="case-tab-btn${active ? " is-active" : ""}" data-select-case="${escapeHtml(cid)}"${active ? ' aria-current="page"' : ""}>
             <span class="case-tab-title">${escapeHtml(c.tabLabel)}</span>
-            <span class="case-tab-sub">${escapeHtml(c.benchOutcome)}</span>
-            ${probChip}
-          </button>
+          </a>
         `;
       })
       .join("");
@@ -693,61 +696,68 @@
       .join("");
 
     els.caseHeroContainer.innerHTML = `
-      <div class="case-hero-panel">
+      <section class="case-summary">
         <div>
           <div class="case-statute-line">${escapeHtml(c.statute)}</div>
-          <h2 class="case-hero-title">${escapeHtml(c.title)}</h2>
-          <p style="margin:0 0 0.85rem; color:var(--ink-muted); font-size:0.94rem;">${escapeHtml(c.subtitle)}</p>
-
-          <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
-            <span class="status-badge ${toneCls}">סימולציית ההרכב: ${escapeHtml(c.benchOutcome)}</span>
-            <span class="status-badge badge-split">בוחן אובייקטיבי: ${escapeHtml(c.objectiveOutcome)}</span>
+          <div class="case-summary-head">
+            <h2 class="case-hero-title">${escapeHtml(c.title)}</h2>
+            <a class="btn btn-primary case-evidence-link" href="#cases/${escapeHtml(state.activeCaseId)}/evidence">לראיות בתיק <span aria-hidden="true">↓</span></a>
           </div>
-
-          ${
-            c.benchProbs || c.objProbs
-              ? `<div class="case-probs-grid">
-                  ${c.benchProbs ? renderProbMeter(c.benchProbs) : ""}
-                  ${c.objProbs ? renderProbMeter(c.objProbs) : ""}
-                </div>`
-              : ""
-          }
-
-          ${
-            c.precedentImpact
-              ? `<div class="precedent-impact-banner">${escapeHtml(c.precedentImpact)}</div>`
-              : ""
-          }
-
-          <p class="case-overview-text">${escapeHtml(c.overviewText)}</p>
-
-          <div class="case-positions-grid">
-            <div class="pos-box">
-              <strong>עמדת התביעה</strong>
-              <span>${escapeHtml(c.prosecutionSummary)}</span>
-            </div>
-            <div class="pos-box">
-              <strong>עמדת ההגנה</strong>
-              <span>${escapeHtml(c.defenseSummary)}</span>
-            </div>
-          </div>
-
-          <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-            <button type="button" class="btn btn-primary btn-sm" data-jump-verdict="${escapeHtml(c.verdictKey)}|${escapeHtml(c.verdictTargetSec)}">לפרק המלא בפסק הדין המדומה</button>
-            <button type="button" class="btn btn-secondary btn-sm" data-jump-synthesis="${escapeHtml(c.synthesisKey)}|${escapeHtml(c.synthesisTargetSec)}">לסינתזה המלאה של התיק בהמשך העמוד</button>
-          </div>
+          <p class="case-summary-question">${escapeHtml(c.subtitle)}</p>
+          <span class="status-badge ${toneCls}">תוצאת הסימולציה · הרכב השופטים: ${escapeHtml(c.benchOutcome)}</span>
         </div>
+        <details class="case-background">
+          <summary>רקע, עמדות הצדדים והערכות המודל</summary>
+          <div class="case-hero-panel">
+            <div>
+              <span class="status-badge badge-split">תוצאת הסימולציה · הבוחן הפלילי: ${escapeHtml(c.objectiveOutcome)}</span>
+              ${c.tabProbText ? `<p>הערכת המודל: ${escapeHtml(c.tabProbText)}</p>` : ""}
+              ${
+                c.benchProbs || c.objProbs
+                  ? `<div class="case-probs-grid">
+                      ${c.benchProbs ? renderProbMeter(c.benchProbs) : ""}
+                      ${c.objProbs ? renderProbMeter(c.objProbs) : ""}
+                    </div>`
+                  : ""
+              }
 
-        <div class="case-hero-aside">
-          <div class="case-art-box">
-            <img src="${escapeHtml(c.image)}" alt="${escapeHtml(c.title)}" width="960" height="540" />
+              ${
+                c.precedentImpact
+                  ? `<div class="precedent-impact-banner">${escapeHtml(c.precedentImpact)}</div>`
+                  : ""
+              }
+
+              <p class="case-overview-text">${escapeHtml(c.overviewText)}</p>
+
+              <div class="case-positions-grid">
+                <div class="pos-box">
+                  <strong>עמדת התביעה</strong>
+                  <span>${escapeHtml(c.prosecutionSummary)}</span>
+                </div>
+                <div class="pos-box">
+                  <strong>עמדת ההגנה</strong>
+                  <span>${escapeHtml(c.defenseSummary)}</span>
+                </div>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+                <a class="btn btn-primary btn-sm" href="${escapeHtml(verdictHash(c.verdictKey, c.verdictTargetSec))}">לפרק המלא בפסק הדין המדומה</a>
+                <button type="button" class="btn btn-secondary btn-sm" data-jump-synthesis="${escapeHtml(c.synthesisKey)}|${escapeHtml(c.synthesisTargetSec)}">לסינתזה המלאה של התיק בהמשך העמוד</button>
+              </div>
+            </div>
+
+            <div class="case-hero-aside">
+              <div class="case-art-box">
+                <img src="${escapeHtml(c.image)}" alt="${escapeHtml(c.title)}" width="960" height="540" />
+              </div>
+              <div class="chart-card" style="padding:1rem 1.1rem;">
+                <h3 style="font-size:1rem; margin-bottom:0.75rem;">${escapeHtml(c.infographic?.title || "")}</h3>
+                ${infoBars}
+              </div>
+            </div>
           </div>
-          <div class="chart-card" style="padding:1rem 1.1rem;">
-            <h3 style="font-size:1rem; margin-bottom:0.75rem;">${escapeHtml(c.infographic?.title || "")}</h3>
-            ${infoBars}
-          </div>
-        </div>
-      </div>
+        </details>
+      </section>
     `;
 
     renderCaseCastStrip(state.activeCaseId);
@@ -776,7 +786,7 @@
                 <span class="comp-num">${escapeHtml(comp.num)}</span>
                 <h3 class="comp-title">${escapeHtml(comp.title)}</h3>
               </div>
-              <span class="status-badge ${badgeCls}">${escapeHtml(comp.statusLabel)}</span>
+              <span class="status-badge ${badgeCls}">הערכת המודל: ${escapeHtml(comp.statusLabel)}</span>
             </div>
 
             <p class="comp-tldr">${escapeHtml(comp.tldr)}</p>
@@ -798,7 +808,7 @@
             <div class="comp-expansions">
               <span class="exp-label">הרחבות ומקורות:</span>
               <button type="button" class="btn btn-secondary btn-sm" data-jump-synthesis="${escapeHtml(comp.synthesisTarget.key)}|${escapeHtml(comp.synthesisTarget.sec)}">הרחבה בסינתזה המלאה</button>
-              <button type="button" class="btn btn-quiet btn-sm" data-jump-verdict="${escapeHtml(comp.verdictTarget.key)}|${escapeHtml(comp.verdictTarget.sec)}">הרחבה בפסק הדין המדומה</button>
+              <a class="btn btn-quiet btn-sm" href="${escapeHtml(verdictHash(comp.verdictTarget.key, comp.verdictTarget.sec))}">הרחבה בפסק הדין המדומה</a>
               ${cites}
             </div>
           </article>
@@ -932,12 +942,17 @@
   /* ========================================================================
      Verdict Reader (#verdict)
      ======================================================================== */
-  function buildTocMarkup(tocItems) {
+  function verdictHash(key, section = "") {
+    const sub = key.replace("verdict_", "");
+    return `#verdict/${sub}${section ? "/" + encodeURIComponent(section) : ""}`;
+  }
+
+  function buildTocMarkup(tocItems, key) {
     if (!tocItems || !tocItems.length) return "<li>אין כותרות משנה</li>";
     return tocItems
       .map(
         (t) =>
-          `<li><a href="#${escapeHtml(t.id)}" class="toc-link level-${t.level}" data-toc-target="${escapeHtml(t.id)}">${escapeHtml(t.text)}</a></li>`
+          `<li><a href="${escapeHtml(verdictHash(key, t.id))}" class="toc-link level-${t.level}" data-toc-target="${escapeHtml(t.id)}">${escapeHtml(t.text)}</a></li>`
       )
       .join("");
   }
@@ -947,13 +962,14 @@
     document.querySelectorAll("[data-verdict-key]").forEach((btn) => {
       const active = btn.getAttribute("data-verdict-key") === key;
       btn.classList.toggle("is-active", active);
-      btn.setAttribute("aria-selected", active ? "true" : "false");
+      if (active) btn.setAttribute("aria-current", "page");
+      else btn.removeAttribute("aria-current");
     });
 
     if (!state.legalContent || !state.legalContent[key]) return;
     const entry = state.legalContent[key];
     els.verdictProse.innerHTML = entry.html;
-    const tocHtml = buildTocMarkup(entry.toc);
+    const tocHtml = buildTocMarkup(entry.toc, key);
     els.verdictTocList.innerHTML = tocHtml;
     els.verdictTocMobile.innerHTML = tocHtml;
     attachVerdictTocSpy();
@@ -978,6 +994,13 @@
       { rootMargin: "-90px 0px -75% 0px" }
     );
     headings.forEach((h) => verdictSpyObserver.observe(h));
+  }
+
+  function focusReadingHeading(heading) {
+    if (!heading) return;
+    heading.tabIndex = -1;
+    heading.focus({ preventScroll: true });
+    heading.scrollIntoView({ behavior: "instant", block: "start" });
   }
 
   function jumpToSectionInElement(containerEl, secId) {
@@ -1037,9 +1060,79 @@
   /* ========================================================================
      784-Document Archival Explorer (#archive)
      ======================================================================== */
+  function normalizeCatalogQuery(text) {
+    return text.normalize("NFKC").toLowerCase()
+      .replace(/[\u05f3'’‘`´]/g, "")
+      .replace(/[\u05f4"“”]/g, "")
+      .replace(/[\u0591-\u05c7]/g, "")
+      .trim();
+  }
+
+  function buildArchiveHash() {
+    const params = new URLSearchParams();
+    if (state.filterText) params.set("q", state.filterText);
+    if (state.filterYear !== "all") params.set("year", state.filterYear);
+    if (state.filterCat !== "all") params.set("category", state.filterCat);
+    if (state.sortMode !== "date_desc") params.set("sort", state.sortMode);
+    if (state.currentPage > 1) params.set("page", state.currentPage);
+    const query = params.toString();
+    return query ? `#archive?${query}` : "#archive";
+  }
+
+  function readArchiveHash(hash) {
+    const [route, query] = hash.split("?");
+    const params = new URLSearchParams(query);
+    const legacyCategory = route.startsWith("#archive/cat/") ? route.slice("#archive/cat/".length) : "";
+    function selectValue(select, key, fallback) {
+      const value = params.get(key) || fallback;
+      return Array.from(select.options).some(option => option.value === value) ? value : select.options[0].value;
+    }
+    state.filterText = (params.get("q") || "").trim();
+    state.filterYear = selectValue(els.yearSelect, "year", "all");
+    state.filterCat = selectValue(els.categorySelect, "category", legacyCategory || "all");
+    state.sortMode = selectValue(els.sortSelect, "sort", "date_desc");
+    const page = Number(params.get("page"));
+    state.currentPage = Number.isSafeInteger(page) && page > 0 ? page : 1;
+    els.searchInput.value = state.filterText;
+    els.yearSelect.value = state.filterYear;
+    els.categorySelect.value = state.filterCat;
+    els.sortSelect.value = state.sortMode;
+    applyArchiveFilters();
+  }
+
+  function writeArchiveHash(pushEntry = false) {
+    const hash = buildArchiveHash();
+    if (window.location.hash !== hash) {
+      if (pushEntry) history.pushState(null, "", hash);
+      else history.replaceState(null, "", hash);
+    }
+    state.lastNonDocHash = hash;
+  }
+
+  function rememberArchiveOrigin(docId) {
+    if (state.activeView !== "archive") return;
+    history.replaceState({ ...history.state, archiveOrigin: { docId, scrollY: window.scrollY } }, "");
+  }
+
+  function showArchiveRoute(hash) {
+    readArchiveHash(hash);
+    const origin = history.state?.archiveOrigin;
+    navigateToView("archive", {
+      updateHash: false,
+      hashOverride: hash,
+      scrollTop: !origin,
+      focusHeading: !origin,
+      onTransitionDone: () => {
+        if (!origin) return;
+        const link = els.archiveRowsContainer.querySelector(`[data-open-doc="${CSS.escape(origin.docId)}"]`);
+        if (link) link.focus({ preventScroll: true });
+        window.scrollTo({ top: origin.scrollY, behavior: "instant" });
+      },
+    });
+  }
+
   function initArchiveControls() {
-    const catOrder = [
-      ["all", "הכול"],
+    const categories = [
       ["05_protocols_verbatim", "תמלילי פרוטוקול"],
       ["01_pleadings", "כתבי טענות ובקשות"],
       ["02_district_decisions", "החלטות מחוזי"],
@@ -1047,104 +1140,52 @@
       ["04_protocols_summary", "פרוטוקולים מסכמים"],
       ["06_official_exhibits", "מוצגים ונספחים"],
     ];
+    for (const [key, label] of categories) els.categorySelect.add(new Option(label, key));
+    const years = [...new Set(state.catalog.map(doc => doc.year))].sort().reverse();
+    for (const year of years) els.yearSelect.add(new Option(year === "0000" ? "ללא תאריך" : year, year));
 
-    const counts = { all: state.catalog.length };
-    const years = new Set();
-    state.catalog.forEach((d) => {
-      counts[d.category] = (counts[d.category] || 0) + 1;
-      years.add(d.year);
-    });
+    // Keep quoted Hebrew names searchable across different keyboards and PDF extractions.
+    for (const doc of state.catalog) {
+      doc.catalogSearchText = normalizeCatalogQuery([
+        doc.display_title, doc.raw_title, doc.witness_hint, doc.doc_id, ...(doc.sources || []), doc.snippet,
+      ].join(" "));
+    }
 
-    els.categoryPills.innerHTML = catOrder
-      .map(
-        ([key, label]) => `
-        <button type="button" class="pill-btn ${key === "all" ? "is-active" : ""}" data-cat-filter="${key}">
-          <span>${label}</span>
-          <span class="pill-count">(${formatNumber(counts[key] || 0)})</span>
-        </button>`
-      )
-      .join("");
-
-    const sortedYears = Array.from(years)
-      .filter((y) => y !== "0000")
-      .sort((a, b) => b.localeCompare(a));
-    if (years.has("0000")) sortedYears.push("0000");
-
-    sortedYears.forEach((y) => {
-      const opt = document.createElement("option");
-      opt.value = y;
-      opt.textContent = y === "0000" ? "ללא תאריך בקובץ" : y;
-      els.yearSelect.appendChild(opt);
-    });
-
-    let debounceTimer = null;
     els.searchInput.addEventListener("input", () => {
-      clearTimeout(debounceTimer);
-      debounceTimer = setTimeout(() => {
-        state.filterText = els.searchInput.value.trim();
+      state.filterText = els.searchInput.value.trim();
+      state.currentPage = 1;
+      applyArchiveFilters();
+      writeArchiveHash();
+    });
+    for (const [select, key] of [[els.yearSelect, "filterYear"], [els.categorySelect, "filterCat"], [els.sortSelect, "sortMode"]]) {
+      select.addEventListener("change", () => {
+        state[key] = select.value;
         state.currentPage = 1;
         applyArchiveFilters();
-      }, 120);
+        writeArchiveHash(true);
+      });
+    }
+    els.filterToggle.addEventListener("click", () => {
+      els.filterToggle.setAttribute("aria-expanded", String(els.filterToggle.getAttribute("aria-expanded") !== "true"));
     });
-
-    els.yearSelect.addEventListener("change", () => {
-      state.filterYear = els.yearSelect.value;
-      state.currentPage = 1;
-      applyArchiveFilters();
-    });
-
-    els.sortSelect.addEventListener("change", () => {
-      state.sortMode = els.sortSelect.value;
-      state.currentPage = 1;
-      applyArchiveFilters();
-    });
-
-    els.categoryPills.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-cat-filter]");
-      if (!btn) return;
-      state.filterCat = btn.getAttribute("data-cat-filter");
-      state.currentPage = 1;
-      updateCategoryPillStates();
-      applyArchiveFilters();
-    });
-
     els.resetBtn.addEventListener("click", () => {
-      state.filterText = "";
-      state.filterCat = "all";
-      state.filterYear = "all";
-      state.sortMode = "date_desc";
-      state.currentPage = 1;
-      els.searchInput.value = "";
-      els.yearSelect.value = "all";
-      els.sortSelect.value = "date_desc";
-      updateCategoryPillStates();
-      applyArchiveFilters();
+      readArchiveHash("#archive");
+      writeArchiveHash(true);
+      els.searchInput.focus();
     });
-
-    els.pagePrevBtn.addEventListener("click", () => {
-      if (state.currentPage > 1) {
-        state.currentPage--;
-        renderArchivePage();
-      }
-    });
-
-    els.pageNextBtn.addEventListener("click", () => {
-      const totalPages = Math.max(1, Math.ceil(state.filteredDocs.length / PAGE_SIZE));
-      if (state.currentPage < totalPages) {
-        state.currentPage++;
-        renderArchivePage();
-      }
-    });
-  }
-
-  function updateCategoryPillStates() {
-    document.querySelectorAll("[data-cat-filter]").forEach((btn) => {
-      btn.classList.toggle("is-active", btn.getAttribute("data-cat-filter") === state.filterCat);
-    });
+    function turnPage(delta) {
+      state.currentPage += delta;
+      renderArchivePage();
+      writeArchiveHash(true);
+      els.archiveCountLabel.focus({ preventScroll: true });
+      els.archiveCountLabel.scrollIntoView({ block: "start", behavior: "instant" });
+    }
+    els.pagePrevBtn.addEventListener("click", () => turnPage(-1));
+    els.pageNextBtn.addEventListener("click", () => turnPage(1));
   }
 
   function applyArchiveFilters() {
-    const q = state.filterText.toLowerCase();
+    const q = normalizeCatalogQuery(state.filterText);
     const isPureNum = /^\d{1,5}$/.test(q);
     const targetPageNum = isPureNum ? parseInt(q, 10) : null;
     let protoMatchesCount = 0;
@@ -1166,18 +1207,18 @@
         }
       }
 
-      const hay = `${d.display_title} ${d.raw_title} ${d.witness_hint} ${d.doc_id} ${(d.sources || []).join(" ")} ${d.snippet}`.toLowerCase();
-      return hay.includes(q);
+      return d.catalogSearchText.includes(q);
     });
 
     if (targetPageNum !== null && protoMatchesCount > 0) {
       els.protoMatchBanner.hidden = false;
-      els.protoMatchBanner.textContent = `החיפוש התאים לעמוד פרוטוקול ${formatNumber(targetPageNum)} - נמצאו ${protoMatchesCount} תמלילים בטווח זה.`;
+      els.protoMatchBanner.textContent = protoMatchesCount === 1
+        ? `עמוד ${formatNumber(targetPageNum)} נמצא בתמליל הבא.`
+        : `עמוד ${formatNumber(targetPageNum)} נמצא ב־${formatNumber(protoMatchesCount)} תמלילים.`;
     } else {
       els.protoMatchBanner.hidden = true;
     }
 
-    list = list.slice();
     list.sort((a, b) => {
       if (state.sortMode === "date_asc") {
         return a.date.localeCompare(b.date) || a.doc_id.localeCompare(b.doc_id);
@@ -1208,59 +1249,56 @@
     const endIdx = Math.min(startIdx + PAGE_SIZE, total);
     const slice = state.filteredDocs.slice(startIdx, endIdx);
 
-    els.archiveCountLabel.textContent = `מציג ${formatNumber(total)} מסמכים מתוך ${formatNumber(state.catalog.length)}`;
-    els.archivePageLabel.textContent = `עמוד ${state.currentPage} / ${totalPages}`;
+    els.archiveCountLabel.textContent = total === 1 ? "מסמך אחד" : `${formatNumber(total)} מסמכים`;
+    els.archivePageLabel.textContent = totalPages > 1 ? `עמוד ${state.currentPage} מתוך ${totalPages}` : "";
     els.pageIndicator.textContent = `${state.currentPage} / ${totalPages}`;
-    els.archiveRangeFooter.textContent = total ? `רשומות ${startIdx + 1}–${endIdx} מתוך ${total}` : "0 תוצאות";
+    els.archiveRangeFooter.textContent = total ? `מסמכים ${startIdx + 1}–${endIdx} מתוך ${formatNumber(total)}` : "";
     els.pagePrevBtn.disabled = state.currentPage <= 1;
     els.pageNextBtn.disabled = state.currentPage >= totalPages;
+    els.pageNextBtn.closest("nav").hidden = totalPages <= 1;
+
+    const filterCount = Number(state.filterYear !== "all") + Number(state.filterCat !== "all");
+    $("archive-filter-label").textContent = filterCount ? `סינון תוצאות (${filterCount})` : "סינון תוצאות";
+    els.resetBtn.hidden = !filterCount && !state.filterText && state.sortMode === "date_desc";
 
     if (!slice.length) {
       els.archiveRowsContainer.innerHTML = `
-        <div class="archive-row" style="grid-template-columns: 1fr; text-align: center; padding: 2rem;">
-          <div>
-            <strong>לא נמצאו מסמכים התואמים לחיפוש הנוכחי.</strong>
-            <div style="margin-top: 0.4rem; color: var(--ink-muted);">נסה לנקות את הסינון או לחפש לפי תאריך, שם עד או מספר עמוד פרוטוקול.</div>
-          </div>
-        </div>
-      `;
+        <div class="catalog-empty">
+          <h3>לא נמצאו מסמכים</h3>
+          <p>אפשר לנסות שם אחר או מספר עמוד, או לנקות את החיפוש והסינון.</p>
+        </div>`;
       return;
     }
 
-    els.archiveRowsContainer.innerHTML = slice
-      .map((d) => {
-        const protoRange =
-          d.proto_page_start !== null && d.proto_page_end !== null
-            ? `<div>פרוטוקול: <span class="mono-num">${formatNumber(d.proto_page_start)}–${formatNumber(d.proto_page_end)}</span></div>`
-            : "";
-        const closedBadge = d.closed_doors_notice
-          ? `<span class="status-badge badge-split" style="font-size:0.72rem; margin-inline-start:0.35rem;">איזכור דלתיים סגורות</span>`
-          : "";
-        const pdfUrl = window.ARCHIVE_CONFIG.getPdfUrl(d);
-
-        return `
-          <div class="archive-row">
-            <div class="mono-num" style="font-size:0.84rem; color: var(--ink-muted);">${escapeHtml(formatHeDate(d.date))}</div>
-            <div><span class="cat-tag">${escapeHtml(d.category_label)}</span></div>
-            <div>
-              <div class="doc-title-main">${escapeHtml(d.display_title)}${closedBadge}</div>
-              ${d.snippet ? `<div class="doc-snippet">${escapeHtml(d.snippet)}</div>` : ""}
-              <div style="margin-top:0.2rem; font-size:0.76rem; color:var(--ink-muted);">
-                <span class="mono-num">${escapeHtml(d.doc_id)}</span>
-              </div>
-            </div>
-            <div class="doc-meta-cell">
-              <div><span class="mono-num">${formatNumber(d.pages)}</span> עמ׳ PDF (<span class="mono-num">${d.size_mb} MB</span>)</div>
-              ${protoRange}
-            </div>
-            <div class="doc-actions-cell">
-              <button type="button" class="btn btn-primary btn-sm" data-open-doc="${escapeHtml(d.doc_id)}">קריאת טקסט מלא</button>
-              <a href="${pdfUrl}" class="btn btn-secondary btn-sm" target="_blank" rel="noopener">הורדת PDF</a>
-            </div>
+    const pageQuery = /^\d{1,5}$/.test(state.filterText) ? Number(state.filterText) : null;
+    els.archiveRowsContainer.innerHTML = slice.map((doc) => {
+      const title = escapeHtml(doc.display_title || doc.raw_title || doc.doc_id);
+      const id = escapeHtml(doc.doc_id);
+      const pageMatch = pageQuery !== null && doc.proto_page_start != null && doc.proto_page_end != null
+        && doc.proto_page_start <= pageQuery && pageQuery <= doc.proto_page_end;
+      const target = `#doc/${encodeURIComponent(doc.doc_id)}${pageMatch ? `/page/${pageQuery}` : ""}`;
+      const pageLabel = pageMatch ? `פתיחה בעמוד ${formatNumber(pageQuery)}` : "פתיחת המסמך";
+      const pdfUrl = escapeHtml(window.ARCHIVE_CONFIG.getPdfUrl(doc));
+      const date = formatHeDate(doc.date);
+      const protocol = doc.proto_page_start != null && doc.proto_page_end != null
+        ? `<span>עמ׳ פרוטוקול <bdi>${formatNumber(doc.proto_page_start)}–${formatNumber(doc.proto_page_end)}</bdi></span>` : "";
+      return `
+        <article class="catalog-result">
+          <div class="catalog-result-meta">
+            <span><bdi>${escapeHtml(date)}</bdi></span>
+            <span>${escapeHtml(doc.category_label)}</span>
+            <span>${formatNumber(doc.pages)} עמ׳</span>
+            ${protocol}
           </div>
-        `;
-      })
-      .join("");
+          <h3>${title}</h3>
+          ${doc.snippet ? `<p>${escapeHtml(doc.snippet)}</p>` : ""}
+          ${doc.closed_doors_notice ? '<span class="catalog-closed-note">אזכור דיון בדלתיים סגורות</span>' : ""}
+          <div class="catalog-result-actions">
+            <a href="${target}" data-open-doc="${id}" ${pageMatch ? `data-proto-page="${pageQuery}"` : ""} aria-label="${pageLabel} — ${title}">${pageLabel}</a>
+            <a href="${pdfUrl}" target="_blank" rel="noopener" title="פתיחת קובץ המקור באינטרנט" aria-label="PDF מקורי באינטרנט — ${title}">PDF מקורי${window.location.protocol === "file:" ? " (באינטרנט)" : ""}</a>
+          </div>
+        </article>`;
+    }).join("");
   }
 
   /* ========================================================================
@@ -1281,139 +1319,242 @@
     });
   }
 
-  async function openDocument(docId, updateHash = true) {
+  const reader = {
+    pages: [], index: 0, query: "", counts: [], total: 0, match: -1,
+    generation: 0, searchGeneration: 0, timer: null, copyTimer: null,
+  };
+
+  function parseReaderPages(text) {
+    const markers = Array.from(text.matchAll(/^===\s*PDF_PAGE=(\d+)\s+PROTO_PAGE=(\S+)\s*===[^\S\n]*$/gm));
+    if (!markers.length) return [{ pdf: 1, proto: null, raw: text }];
+    return markers.map((m, i) => ({
+      pdf: Number(m[1]),
+      proto: /^\d+$/.test(m[2]) ? Number(m[2]) : null,
+      raw: text.slice(m.index, markers[i + 1]?.index ?? text.length),
+    }));
+  }
+
+  function currentReaderHash() {
+    const id = encodeURIComponent(state.activeDocId);
+    const page = reader.pages[reader.index];
+    if (!page) return `#doc/${id}`;
+    const useProtocol = page.proto !== null && reader.pages.findIndex(p => p.proto === page.proto) === reader.index;
+    return useProtocol ? `#doc/${id}/page/${page.proto}` : `#doc/${id}/pdf/${page.pdf}`;
+  }
+
+  function pageItems(page) {
+    const mode = state.drawerRawMode ? "rawItems" : "normalizedItems";
+    if (!page[mode]) {
+      page[mode] = window.COURT_TEXT_NORMALIZER.formatDocumentItems(page.raw, state.drawerRawMode)
+        .filter(item => item.type === "line");
+    }
+    return page[mode];
+  }
+
+  function searchableText(text) {
+    return text.toLowerCase().replace(/[׳’]/g, "'").replace(/[״“”]/g, '"');
+  }
+
+  function renderReaderPage(updateAddress = true) {
+    const page = reader.pages[reader.index];
+    if (!page) return;
+    const title = page.proto === null ? `עמוד PDF ${page.pdf}` : `עמוד פרוטוקול ${page.proto}`;
+    let pageMatch = 0;
+    const firstMatch = reader.counts.slice(0, reader.index).reduce((a, b) => a + b, 0);
+    const lines = pageItems(page).map(item => {
+      const source = item.text;
+      let html = "";
+      let start = 0;
+      if (reader.query) {
+        const value = searchableText(source);
+        let pos = value.indexOf(reader.query);
+        while (pos !== -1) {
+          const end = pos + reader.query.length;
+          const current = firstMatch + pageMatch === reader.match;
+          html += escapeHtml(source.slice(start, pos)) + `<mark${current ? ' class="is-current"' : ""}>${escapeHtml(source.slice(pos, end))}</mark>`;
+          pageMatch++;
+          start = end;
+          pos = value.indexOf(reader.query, end);
+        }
+      }
+      html += escapeHtml(source.slice(start));
+      return `<div class="reader-line${item.isPara ? " is-para" : ""}"><span class="reader-line-num" dir="ltr" aria-hidden="true">${escapeHtml(item.num)}</span><p>${html}</p></div>`;
+    }).join("");
+    els.drawerBody.innerHTML = `<article class="reader-sheet"><h3>${title}</h3>${lines || "<p>בעמוד זה אין טקסט שחולץ. אפשר לעיין בעמוד ב־PDF המקורי.</p>"}</article>`;
+    els.drawerBody.scrollTop = 0;
+    $("reader-prev-page").disabled = reader.index === 0;
+    $("reader-next-page").disabled = reader.index === reader.pages.length - 1;
+    $("reader-page-position").textContent = `עמוד ${reader.index + 1} מתוך ${reader.pages.length}`;
+    $("reader-copy").disabled = false;
+    if (updateAddress) history.replaceState(history.state, "", currentReaderHash());
+  }
+
+  function pageForMatch(index) {
+    let remaining = index;
+    for (let i = 0; i < reader.counts.length; i++) {
+      if (remaining < reader.counts[i]) return i;
+      remaining -= reader.counts[i];
+    }
+    return reader.index;
+  }
+
+  function jumpReaderMatch(offset) {
+    if (!reader.total) return;
+    if (reader.match < 0) {
+      const preceding = reader.counts.slice(0, reader.index).reduce((a, b) => a + b, 0);
+      reader.match = (preceding + (offset < 0 ? -1 : 0) + reader.total) % reader.total;
+    } else {
+      reader.match = (reader.match + offset + reader.total) % reader.total;
+    }
+    reader.index = pageForMatch(reader.match);
+    renderReaderPage();
+    els.drawerBody.querySelector("mark.is-current")?.scrollIntoView({ block: "center", behavior: "instant" });
+    els.drawerMatchInfo.textContent = `התאמה ${reader.match + 1} מתוך ${reader.total}`;
+  }
+
+  async function searchReader() {
+    const token = ++reader.searchGeneration;
+    reader.query = searchableText(els.drawerSearchInput.value.trim());
+    reader.total = 0;
+    reader.match = -1;
+    reader.counts = [];
+    els.drawerPrevMatch.disabled = els.drawerNextMatch.disabled = true;
+    els.drawerMatchInfo.textContent = "";
+    if (!reader.query) {
+      renderReaderPage(false);
+      return;
+    }
+    els.drawerMatchInfo.textContent = "מחפש בכל העמודים…";
+    const counts = [];
+    let chunkStart = performance.now();
+    for (const page of reader.pages) {
+      let count = 0;
+      for (const item of pageItems(page)) {
+        const value = searchableText(item.text);
+        let pos = value.indexOf(reader.query);
+        while (pos !== -1) {
+          count++;
+          pos = value.indexOf(reader.query, pos + reader.query.length);
+        }
+      }
+      counts.push(count);
+      if (performance.now() - chunkStart > 18) {
+        await new Promise(resolve => setTimeout(resolve, 0));
+        if (token !== reader.searchGeneration) return;
+        chunkStart = performance.now();
+      }
+    }
+    reader.counts = counts;
+    reader.total = counts.reduce((a, b) => a + b, 0);
+    if (!reader.total) {
+      els.drawerMatchInfo.textContent = "לא נמצאו התאמות במסמך";
+      renderReaderPage(false);
+      return;
+    }
+    const preceding = counts.slice(0, reader.index).reduce((a, b) => a + b, 0);
+    reader.match = preceding < reader.total ? preceding : 0;
+    els.drawerPrevMatch.disabled = els.drawerNextMatch.disabled = reader.total < 2;
+    jumpReaderMatch(0);
+  }
+
+  function showReaderPanel(panel, show) {
+    const isFind = panel === "reader-find";
+    const control = $(panel);
+    const otherControl = $(isFind ? "reader-details" : "reader-find");
+    $(control.getAttribute("aria-controls")).hidden = !show;
+    control.setAttribute("aria-expanded", String(show));
+    if (show) {
+      $(otherControl.getAttribute("aria-controls")).hidden = true;
+      otherControl.setAttribute("aria-expanded", "false");
+      if (isFind) els.drawerSearchInput.focus();
+    }
+  }
+
+  async function openDocument(docId, updateHash = true, pageTarget = null, kind = "page") {
     const doc = state.byId.get(docId);
     if (!doc) return;
-
-    if (!window.location.hash.startsWith("#doc/")) {
-      state.lastNonDocHash = window.location.hash || `#${state.activeView}`;
-    }
+    const token = ++reader.generation;
+    reader.searchGeneration++;
+    clearTimeout(reader.timer);
+    clearTimeout(reader.copyTimer);
+    if (!window.location.hash.startsWith("#doc/")) state.lastNonDocHash = window.location.hash || `#${state.activeView}`;
     state.activeDocId = docId;
-
     if (updateHash) {
-      history.pushState(null, "", `#doc/${encodeURIComponent(docId)}`);
+      const suffix = pageTarget ? `/${kind}/${Number(pageTarget)}` : "";
+      history.pushState({ openedDocument: true }, "", `#doc/${encodeURIComponent(docId)}${suffix}`);
     }
-
+    reader.pages = [];
+    reader.index = 0;
+    reader.query = "";
+    reader.counts = [];
+    reader.total = 0;
+    reader.match = -1;
+    state.drawerRawMode = false;
+    els.drawerRawToggle.setAttribute("aria-pressed", "false");
     els.drawerTitle.textContent = doc.display_title;
-    const protoText =
-      doc.proto_page_start !== null ? `עמודי פרוטוקול: ${formatNumber(doc.proto_page_start)}–${formatNumber(doc.proto_page_end)}` : "";
-    els.drawerMetaStrip.innerHTML = `
-      <span>קטגוריה: <strong>${escapeHtml(doc.category_label)}</strong></span>
-      <span>תאריך: <strong class="mono-num">${escapeHtml(formatHeDate(doc.date))}</strong></span>
-      <span>עמודי PDF: <strong class="mono-num">${formatNumber(doc.pages)}</strong> (<span class="mono-num">${doc.size_mb} MB</span>)</span>
-      ${protoText ? `<span>${protoText}</span>` : ""}
-      <span>מקור: <span class="mono-num">${escapeHtml((doc.sources || []).join(", "))}</span></span>
-      <span title="${escapeHtml(doc.sha256)}">SHA-256: <span class="mono-num">${escapeHtml((doc.sha256 || "").slice(0, 12))}…</span></span>
-    `;
-
+    $("reader-context").textContent = `${doc.category_label} · ${formatHeDate(doc.date)}`;
+    const facts = [
+      ["מזהה", docId], ["עמודי PDF", doc.pages],
+      ["עמודי פרוטוקול", doc.proto_page_start != null && `${doc.proto_page_start}–${doc.proto_page_end}`],
+      ["מקורות", (doc.sources || []).join(", ")], ["SHA-256", doc.sha256],
+    ];
+    els.drawerMetaStrip.innerHTML = facts.filter(([, v]) => v).map(([k, v]) =>
+      `<div><dt>${k}</dt><dd><bdi>${escapeHtml(v)}</bdi></dd></div>`
+    ).join("");
     els.drawerPdfLink.href = window.ARCHIVE_CONFIG.getPdfUrl(doc);
-    els.drawerSearchInput.value = "";
-    els.drawerMatchInfo.textContent = "";
-    state.drawerMatches = [];
-    state.drawerMatchIdx = -1;
-    els.drawerBody.innerHTML = `<p style="padding:1rem; color:var(--ink-muted);">טוען את הטקסט המלא של ${escapeHtml(doc.doc_id)}…</p>`;
-
-    if (!els.docDialog.open) {
-      els.docDialog.showModal();
-    }
-
+    els.drawerSearchInput.value = els.drawerMatchInfo.textContent = "";
+    $("reader-page-position").textContent = "";
+    $("reader-copy").textContent = "העתקת קישור";
+    $("reader-copy-status").textContent = "";
+    $("reader-copy-fallback")?.remove();
+    $("reader-copy").disabled = $("reader-prev-page").disabled = $("reader-next-page").disabled = true;
+    els.drawerPrevMatch.disabled = els.drawerNextMatch.disabled = true;
+    showReaderPanel("reader-find", false);
+    showReaderPanel("reader-details", false);
+    els.drawerBody.textContent = "טוען את טקסט המסמך…";
+    if (!els.docDialog.open) els.docDialog.showModal();
+    els.drawerTitle.focus({ preventScroll: true });
     try {
       let text = state.textCache.get(docId);
-      if (!text) {
-        const resp = await fetch(`./data/texts/${encodeURIComponent(docId)}.txt`);
-        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-        text = await resp.text();
+      if (text === undefined) {
+        if (window.ARCHIVE_LOCAL_DATA) {
+          text = await window.ARCHIVE_LOCAL_DATA.text(docId);
+        } else {
+          const response = await fetch(`./data/texts/${encodeURIComponent(docId)}.txt`);
+          if (!response.ok) throw new Error(String(response.status));
+          text = await response.text();
+        }
         state.textCache.set(docId, text);
       }
-      if (state.activeDocId !== docId) return;
-      renderDrawerText(text, "");
-      els.drawerBody.scrollTop = 0;
-    } catch (err) {
-      els.drawerBody.innerHTML = `<p style="padding:1rem; color:var(--split-ink);">שגיאה בטעינת הטקסט (${escapeHtml(err.message)}).</p>`;
-    }
-  }
-
-  function highlightMatches(escapedLine, queryLower, queryLen) {
-    if (!queryLower) return escapedLine;
-    const lower = escapedLine.toLowerCase();
-    let idx = lower.indexOf(queryLower);
-    if (idx === -1) return escapedLine;
-    let out = "";
-    let last = 0;
-    while (idx !== -1) {
-      out += escapedLine.slice(last, idx);
-      out += `<mark>${escapedLine.slice(idx, idx + queryLen)}</mark>`;
-      last = idx + queryLen;
-      idx = lower.indexOf(queryLower, last);
-    }
-    out += escapedLine.slice(last);
-    return out;
-  }
-
-  function renderDrawerText(rawText, searchQuery) {
-    const qEsc = searchQuery ? escapeHtml(searchQuery) : "";
-    const qLower = qEsc.toLowerCase();
-    const qLen = qEsc.length;
-
-    const normalizer = window.COURT_TEXT_NORMALIZER;
-    const items = normalizer
-      ? normalizer.formatDocumentItems(rawText, state.drawerRawMode)
-      : String(rawText || "")
-          .split(/\r?\n/)
-          .filter((l) => l && !l.startsWith("=== DOC_ID:"))
-          .map((l) => ({ type: "line", num: "", text: l, isPara: false }));
-
-    const chunks = [];
-    for (let i = 0; i < items.length; i++) {
-      const it = items[i];
-      if (it.type === "divider") {
-        chunks.push(`<div class="doc-page-divider">${escapeHtml(it.text)}</div>`);
-      } else {
-        const escapedBody = escapeHtml(it.text);
-        const renderedBody = qLower ? highlightMatches(escapedBody, qLower, qLen) : escapedBody;
-        const rowCls = it.isPara ? "doc-line-row is-para" : "doc-line-row";
-        chunks.push(
-          `<div class="${rowCls}"><span class="doc-line-num">${escapeHtml(it.num)}</span><span class="doc-line-text">${renderedBody || "&nbsp;"}</span></div>`
-        );
+      if (token !== reader.generation || !els.docDialog.open) return;
+      reader.pages = parseReaderPages(text);
+      const key = kind === "pdf" ? "pdf" : "proto";
+      const requested = pageTarget === null ? 0 : reader.pages.findIndex(page => page[key] === Number(pageTarget));
+      if (requested >= 0) reader.index = requested;
+      renderReaderPage(requested < 0);
+      if (requested < 0) {
+        const notice = document.createElement("p");
+        notice.setAttribute("role", "status");
+        notice.textContent = `עמוד ${pageTarget} לא אותר בטקסט שחולץ. מוצג העמוד הראשון במסמך.`;
+        els.drawerBody.prepend(notice);
       }
+      if (els.drawerSearchInput.value.trim()) searchReader();
+    } catch {
+      if (token !== reader.generation || !els.docDialog.open) return;
+      els.drawerBody.textContent = "טעינת הטקסט נכשלה. אפשר לפתוח את ה־PDF המקורי או לסגור את המסמך ולנסות שוב.";
     }
-
-    els.drawerBody.innerHTML = chunks.join("");
-    state.drawerMatches = Array.from(els.drawerBody.querySelectorAll("mark"));
-    if (searchQuery) {
-      if (state.drawerMatches.length) {
-        state.drawerMatchIdx = 0;
-        focusDrawerMatch(0);
-      } else {
-        state.drawerMatchIdx = -1;
-        els.drawerMatchInfo.textContent = "0 התאמות";
-      }
-    } else {
-      state.drawerMatchIdx = -1;
-      els.drawerMatchInfo.textContent = "";
-    }
-  }
-
-  function focusDrawerMatch(idx) {
-    if (!state.drawerMatches.length) return;
-    state.drawerMatches.forEach((m) => m.classList.remove("is-current"));
-    const wrapped = (idx + state.drawerMatches.length) % state.drawerMatches.length;
-    state.drawerMatchIdx = wrapped;
-    const target = state.drawerMatches[wrapped];
-    target.classList.add("is-current");
-    target.scrollIntoView({ block: "center", behavior: "smooth" });
-    els.drawerMatchInfo.textContent = `${wrapped + 1} / ${state.drawerMatches.length}`;
   }
 
   /* ========================================================================
      Routing & Global Events
      ======================================================================== */
   function handleHash() {
-    const rawHash = decodeURIComponent(window.location.hash || "#home");
+    const locationHash = window.location.hash || "#home";
+    const rawHash = locationHash.startsWith("#archive") ? locationHash : decodeURIComponent(locationHash);
     if (rawHash.startsWith("#doc/")) {
-      const docId = rawHash.slice("#doc/".length);
+      const [, docId, kind, page] = rawHash.split("/");
       if (state.byId.has(docId)) {
-        openDocument(docId, false);
+        openDocument(docId, false, /^(page|pdf)$/.test(kind) && /^\d+$/.test(page) ? Number(page) : null, kind);
         return;
       }
     } else if (els.docDialog && els.docDialog.open) {
@@ -1426,14 +1567,16 @@
     }
 
     if (rawHash === "#cases" || rawHash.startsWith("#cases/")) {
-      const cid = rawHash.split("/")[1];
-      if (cid && window.CASES_EXPLORER?.[cid]) {
-        state.activeCaseId = cid;
-      }
+      const [, cid, section] = rawHash.split("/");
+      if (cid && window.CASES_EXPLORER?.[cid]) state.activeCaseId = cid;
+      const showEvidence = section === "evidence";
       navigateToView("cases", {
         updateHash: false,
-        hashOverride: `#cases/${state.activeCaseId}`,
-        onAfterUpdate: () => renderActiveCase(),
+        hashOverride: rawHash,
+        scrollTop: !showEvidence,
+        focusHeading: !showEvidence,
+        onAfterUpdate: renderActiveCase,
+        onTransitionDone: showEvidence ? () => focusReadingHeading(document.getElementById("case-evidence-heading")) : null,
       });
       return;
     }
@@ -1465,13 +1608,26 @@
     }
 
     if (rawHash === "#verdict" || rawHash.startsWith("#verdict/")) {
-      const sub = rawHash.split("/")[1];
-      const map = { hakraa: "verdict_hakraa", gezer: "verdict_gezer", complete: "verdict_complete" };
-      const key = map[sub] || state.verdictKey;
+      const [, sub, section] = rawHash.split("/");
+      const key = ["gezer", "complete"].includes(sub) ? `verdict_${sub}` : "verdict_hakraa";
+      const chapter = state.legalContent?.[key]?.toc.find((item) => item.id === section);
       navigateToView("verdict", {
         updateHash: false,
-        hashOverride: sub ? `#verdict/${sub}` : "#verdict",
-        onAfterUpdate: () => renderVerdict(key),
+        hashOverride: rawHash,
+        scrollTop: !chapter,
+        focusHeading: !chapter,
+        onAfterUpdate: () => {
+          document.querySelector("#view-verdict .toc-mobile-details").open = false;
+          renderVerdict(key);
+        },
+        onTransitionDone: chapter ? () => {
+          const heading = els.verdictProse.querySelector(`#${CSS.escape(chapter.id)}`);
+          if (heading) {
+            heading.classList.add("linked-verdict-chapter");
+            heading.setAttribute("aria-describedby", "verdict-heading");
+            focusReadingHeading(heading);
+          }
+        } : null,
       });
       return;
     }
@@ -1495,14 +1651,8 @@
       return;
     }
 
-    if (rawHash === "#archive" || rawHash.startsWith("#archive/cat/")) {
-      if (rawHash.startsWith("#archive/cat/")) {
-        state.filterCat = rawHash.slice("#archive/cat/".length);
-        state.currentPage = 1;
-        updateCategoryPillStates();
-        applyArchiveFilters();
-      }
-      navigateToView("archive", { updateHash: false });
+    if (rawHash === "#archive" || rawHash.startsWith("#archive?") || rawHash.startsWith("#archive/cat/")) {
+      showArchiveRoute(rawHash);
       return;
     }
 
@@ -1514,15 +1664,25 @@
   function setupEventListeners() {
     // View navigation buttons
     document.addEventListener("click", (e) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       const navBtn = e.target.closest("[data-nav-view]");
       if (navBtn) {
         e.preventDefault();
         const target = navBtn.getAttribute("data-nav-view");
-        if (target === "cases") {
+        if (target === "archive") {
+          applyArchiveFilters();
+          navigateToView("archive");
+        } else if (target === "cases") {
           navigateToView("cases", {
             hashOverride: `#cases/${state.activeCaseId}`,
             onAfterUpdate: () => renderActiveCase(),
           });
+        } else if (target === "verdict") {
+          navigateToView(target, { onAfterUpdate: () => renderVerdict("verdict_hakraa") });
+        } else if (target === "timelines") {
+          navigateToView(target, { onAfterUpdate: renderHomeTimeline });
+        } else if (target === "figures") {
+          navigateToView(target, { onAfterUpdate: renderHomeFigures });
         } else {
           navigateToView(target);
         }
@@ -1584,19 +1744,6 @@
         return;
       }
 
-      const selectCaseBtn = e.target.closest("[data-select-case]");
-      if (selectCaseBtn) {
-        e.preventDefault();
-        const cid = selectCaseBtn.getAttribute("data-select-case");
-        if (window.CASES_EXPLORER?.[cid]) {
-          state.activeCaseId = cid;
-          history.replaceState(null, "", `#cases/${cid}`);
-          state.lastNonDocHash = `#cases/${cid}`;
-          renderActiveCase();
-        }
-        return;
-      }
-
       const jumpSyn = e.target.closest("[data-jump-synthesis]");
       if (jumpSyn) {
         e.preventDefault();
@@ -1611,26 +1758,23 @@
       if (jumpVer) {
         e.preventDefault();
         const [vKey, secId] = jumpVer.getAttribute("data-jump-verdict").split("|");
-        const vSub = vKey === "verdict_gezer" ? "gezer" : vKey === "verdict_complete" ? "complete" : "hakraa";
-        navigateToView("verdict", {
-          scrollTop: false,
-          focusHeading: false,
-          hashOverride: `#verdict/${vSub}`,
-          onAfterUpdate: () => renderVerdict(vKey),
-          onTransitionDone: () => jumpToSectionInElement(els.verdictProse, secId),
-        });
+        window.location.hash = verdictHash(vKey, secId);
         return;
       }
 
       const openBtn = e.target.closest("[data-open-doc]");
       if (openBtn) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
         e.preventDefault();
-        openDocument(openBtn.getAttribute("data-open-doc"), true);
+        const docId = openBtn.getAttribute("data-open-doc");
+        if (typeof rememberArchiveOrigin === "function") rememberArchiveOrigin(docId);
+        openDocument(docId, true, openBtn.getAttribute("data-proto-page"));
         return;
       }
 
       const citeLink = e.target.closest("a.cite-chip[data-doc-id]");
       if (citeLink) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
         e.preventDefault();
         openDocument(citeLink.getAttribute("data-doc-id"), true);
         return;
@@ -1643,21 +1787,10 @@
         return;
       }
 
-      const tocLink = e.target.closest("a.toc-link[data-toc-target]");
-      if (tocLink) {
-        e.preventDefault();
-        jumpToSectionInElement(els.verdictProse, tocLink.getAttribute("data-toc-target"));
-        return;
-      }
-
       const relCat = e.target.closest("[data-release-cat]");
       if (relCat && relCat.getAttribute("href").startsWith("#archive/cat/")) {
         e.preventDefault();
-        state.filterCat = relCat.getAttribute("data-release-cat");
-        state.currentPage = 1;
-        updateCategoryPillStates();
-        applyArchiveFilters();
-        navigateToView("archive", { hashOverride: `#archive/cat/${state.filterCat}` });
+        window.location.hash = relCat.getAttribute("href");
       }
     });
 
@@ -1718,9 +1851,6 @@
     });
 
     // Verdict subtabs & tools
-    document.querySelectorAll("[data-verdict-key]").forEach((btn) => {
-      btn.addEventListener("click", () => renderVerdict(btn.getAttribute("data-verdict-key")));
-    });
     els.fontDecBtn.addEventListener("click", () => {
       state.proseScale = Math.max(0.85, +(state.proseScale - 0.08).toFixed(2));
       document.documentElement.style.setProperty("--prose-scale", state.proseScale);
@@ -1744,75 +1874,114 @@
         openDocument(state.srcToId.get(q), true);
         return;
       }
-      els.searchInput.value = q;
-      state.filterText = q;
-      state.filterCat = "all";
-      state.filterYear = "all";
-      els.yearSelect.value = "all";
-      updateCategoryPillStates();
-      applyArchiveFilters();
-      navigateToView("archive");
+      const hash = `#archive?q=${encodeURIComponent(q)}`;
+      if (window.location.hash === hash) showArchiveRoute(hash);
+      else window.location.hash = hash;
     });
 
-    // RTL keyboard navigation across top navigation tabs
-    if (els.primaryNav) {
-      els.primaryNav.addEventListener("keydown", (e) => {
-        const current = e.target.closest('.nav-tab[role="tab"]');
-        if (!current) return;
-        const tabs = Array.from(els.primaryNav.querySelectorAll('.nav-tab[role="tab"]'));
-        const idx = tabs.indexOf(current);
-        if (idx === -1) return;
-        let nextIdx = -1;
-        if (e.key === "ArrowLeft") nextIdx = (idx + 1) % tabs.length;
-        else if (e.key === "ArrowRight") nextIdx = (idx - 1 + tabs.length) % tabs.length;
-        else if (e.key === "Home") nextIdx = 0;
-        else if (e.key === "End") nextIdx = tabs.length - 1;
-        if (nextIdx !== -1) {
-          e.preventDefault();
-          tabs[nextIdx].focus();
-          tabs[nextIdx].click();
-        }
-      });
-    }
-
-    // Native <dialog> close & light-dismiss handling
     installDialogLightDismissFallback(els.docDialog);
     els.drawerCloseBtn.addEventListener("click", () => els.docDialog.close());
     els.docDialog.addEventListener("close", () => {
+      if (els.docDialog.open) return;
+      reader.generation++;
+      reader.searchGeneration++;
+      clearTimeout(reader.timer);
+      clearTimeout(reader.copyTimer);
       state.activeDocId = null;
-      if (window.location.hash.startsWith("#doc/")) {
-        history.replaceState(null, "", state.lastNonDocHash || `#${state.activeView}`);
+      reader.pages = [];
+      if (!window.location.hash.startsWith("#doc/")) return;
+      if (history.state?.openedDocument) {
+        history.back();
+      } else {
+        history.replaceState(null, "", state.lastNonDocHash || "#home");
+        handleHash();
       }
     });
-
-    let drawerSearchTimer = null;
+    ["reader-find", "reader-details"].forEach(id => {
+      $(id).addEventListener("click", () => showReaderPanel(id, $(id).getAttribute("aria-expanded") !== "true"));
+    });
     els.drawerSearchInput.addEventListener("input", () => {
-      clearTimeout(drawerSearchTimer);
-      drawerSearchTimer = setTimeout(() => {
-        if (!state.activeDocId) return;
-        const txt = state.textCache.get(state.activeDocId);
-        if (txt) renderDrawerText(txt, els.drawerSearchInput.value.trim());
-      }, 140);
+      clearTimeout(reader.timer);
+      reader.searchGeneration++;
+      reader.timer = setTimeout(searchReader, 140);
     });
-    els.drawerSearchInput.addEventListener("keydown", (e) => {
-      if (e.key === "Enter") {
-        e.preventDefault();
-        focusDrawerMatch(state.drawerMatchIdx + (e.shiftKey ? -1 : 1));
+    els.drawerSearchInput.addEventListener("keydown", e => {
+      if (e.key !== "Enter") return;
+      e.preventDefault();
+      if (searchableText(els.drawerSearchInput.value.trim()) !== reader.query) {
+        clearTimeout(reader.timer);
+        searchReader();
+      } else {
+        jumpReaderMatch(e.shiftKey ? -1 : 1);
       }
     });
-    els.drawerNextMatch.addEventListener("click", () => focusDrawerMatch(state.drawerMatchIdx + 1));
-    els.drawerPrevMatch.addEventListener("click", () => focusDrawerMatch(state.drawerMatchIdx - 1));
-    if (els.drawerRawToggle) {
-      els.drawerRawToggle.addEventListener("click", () => {
-        state.drawerRawMode = !state.drawerRawMode;
-        els.drawerRawToggle.setAttribute("aria-pressed", String(state.drawerRawMode));
-        els.drawerRawToggle.textContent = state.drawerRawMode ? "תצוגה מתוקנת" : "חילוץ גולמי";
-        if (state.activeDocId) {
-          const txt = state.textCache.get(state.activeDocId);
-          if (txt) renderDrawerText(txt, els.drawerSearchInput.value.trim());
-        }
-      });
+    els.drawerPrevMatch.addEventListener("click", () => jumpReaderMatch(-1));
+    els.drawerNextMatch.addEventListener("click", () => jumpReaderMatch(1));
+    els.drawerRawToggle.addEventListener("click", () => {
+      state.drawerRawMode = !state.drawerRawMode;
+      els.drawerRawToggle.setAttribute("aria-pressed", String(state.drawerRawMode));
+      searchReader();
+    });
+    function stepReaderPage(amount) {
+      const next = reader.index + amount;
+      if (next < 0 || next >= reader.pages.length) return;
+      reader.index = next;
+      reader.match = -1;
+      renderReaderPage();
+      if (reader.query && reader.total) {
+        els.drawerMatchInfo.textContent = `${reader.counts[next]} התאמות בעמוד · ${reader.total} במסמך`;
+      }
     }
+    $("reader-prev-page").addEventListener("click", () => stepReaderPage(-1));
+    $("reader-next-page").addEventListener("click", () => stepReaderPage(1));
+    els.docDialog.addEventListener("keydown", e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f") {
+        e.preventDefault();
+        showReaderPanel("reader-find", true);
+      }
+      if (e.altKey && ["ArrowLeft", "ArrowRight"].includes(e.key) && e.target === els.drawerBody) {
+        e.preventDefault();
+        stepReaderPage(e.key === "ArrowLeft" ? 1 : -1);
+      }
+    });
+    $("reader-copy").addEventListener("click", async () => {
+      const address = new URL(window.location.href);
+      address.hash = currentReaderHash();
+      const text = address.href;
+      const token = reader.generation;
+      const copyBtn = $("reader-copy");
+      let copied = false;
+      try {
+        await navigator.clipboard.writeText(text);
+        copied = true;
+      } catch {
+        // Offline files and restricted browser contexts can use native selection.
+        let input = $("reader-copy-fallback");
+        if (!input) {
+          input = document.createElement("input");
+          input.id = "reader-copy-fallback";
+          input.className = "reader-copy-fallback";
+          input.dir = "ltr";
+          input.readOnly = true;
+          input.setAttribute("aria-label", "קישור לעמוד להעתקה");
+          copyBtn.parentElement.append(input);
+        }
+        input.value = text;
+        input.focus();
+        input.select();
+        copied = document.execCommand("copy");
+        if (copied) {
+          input.remove();
+          copyBtn.focus();
+        }
+      }
+      if (token !== reader.generation) return;
+      const message = copied ? "הקישור הועתק" : "יש להעתיק את הקישור המסומן";
+      copyBtn.textContent = message;
+      $("reader-copy-status").textContent = message;
+      clearTimeout(reader.copyTimer);
+      reader.copyTimer = setTimeout(() => { copyBtn.textContent = "העתקת קישור"; }, 2400);
+    });
 
     window.addEventListener("hashchange", handleHash);
   }
@@ -1820,6 +1989,26 @@
   /* ========================================================================
      Bootstrap
      ======================================================================== */
+  async function loadSiteData(name) {
+    if (window.ARCHIVE_LOCAL_DATA) return window.ARCHIVE_LOCAL_DATA.json(name);
+    const response = await fetch(`./data/${name}.json`);
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.json();
+  }
+
+  function showDataError(view, message) {
+    const notice = document.createElement("p");
+    notice.className = "container data-error";
+    notice.setAttribute("role", "alert");
+    const retry = document.createElement("button");
+    retry.type = "button";
+    retry.className = "btn btn-secondary";
+    retry.textContent = "ניסיון חוזר";
+    retry.addEventListener("click", () => location.reload());
+    notice.append(message + " ", retry);
+    $(`view-${view}`).prepend(notice);
+  }
+
   async function boot() {
     els.themeToggle = $("theme-toggle");
     els.themeToggleLabel = $("theme-toggle-label");
@@ -1863,7 +2052,8 @@
     els.yearSelect = $("archive-year-select");
     els.sortSelect = $("archive-sort-select");
     els.resetBtn = $("archive-reset-btn");
-    els.categoryPills = $("archive-category-pills");
+    els.categorySelect = $("archive-category-select");
+    els.filterToggle = $("archive-filter-toggle");
     els.protoMatchBanner = $("proto-match-banner");
     els.archiveCountLabel = $("archive-count-label");
     els.archivePageLabel = $("archive-page-label");
@@ -1890,55 +2080,38 @@
     els.drawerBody = $("drawer-body");
 
     initTheme();
-    renderHomeOverview();
-    renderDualLens();
-    renderVerdictBenchStrip();
-    renderVerdictProbStrip();
     setupEventListeners();
+    els.footerEnvStatus.textContent = window.ARCHIVE_LOCAL_DATA ? "מהדורה לקריאה מקומית" : "";
 
-    const isLocal = window.ARCHIVE_CONFIG.isLocalHost();
-    const repo = window.ARCHIVE_CONFIG.detectGithubRepo();
-    els.footerEnvStatus.textContent = isLocal
-      ? "Local Archive Mode (/local-releases)"
-      : repo
-      ? `GitHub Pages + Releases (${repo})`
-      : "GitHub Pages Ready";
-
-    try {
-      const [catResp, lcResp, relResp] = await Promise.all([
-        fetch("./data/catalog_web.json"),
-        fetch("./data/legal_content.json"),
-        fetch("./data/releases_manifest.json"),
-      ]);
-      if (!catResp.ok || !lcResp.ok || !relResp.ok) {
-        throw new Error("נכשלה טעינת קובצי הנתונים מהשרת המקומי.");
+    const [catalog, legal, releases] = await Promise.allSettled(
+      ["catalog_web", "legal_content", "releases_manifest"].map(loadSiteData)
+    );
+    if (catalog.status === "fulfilled") {
+      state.catalog = catalog.value.documents;
+      for (const doc of state.catalog) {
+        state.byId.set(doc.doc_id, doc);
+        for (const source of doc.sources || []) {
+          if (!state.srcToId.has(source)) state.srcToId.set(source, doc.doc_id);
+        }
       }
+    } else {
+      showDataError("archive", "טעינת קטלוג המסמכים נכשלה.");
+    }
+    if (legal.status === "fulfilled") {
+      state.legalContent = legal.value;
+    } else {
+      showDataError("verdict", "טעינת נוסח הסימולציה נכשלה.");
+      showDataError("cases", "טעינת מסמכי הניתוח המלאים נכשלה.");
+      showDataError("transparency", "טעינת דו״ח החוסרים נכשלה.");
+    }
+    if (releases.status === "fulfilled") state.releasesManifest = releases.value;
+    else showDataError("transparency", "טעינת רשימת חבילות ההורדה נכשלה.");
 
-      const [catData, lcData, relData] = await Promise.all([
-        catResp.json(),
-        lcResp.json(),
-        relResp.json(),
-      ]);
-
-      state.catalog = catData.documents || [];
-      state.catalog.forEach((d) => {
-        state.byId.set(d.doc_id, d);
-        (d.sources || []).forEach((s) => {
-          if (!state.srcToId.has(s)) state.srcToId.set(s, d.doc_id);
-        });
-      });
-
-      state.legalContent = lcData;
-      state.releasesManifest = relData;
-
-      renderActiveCase();
-      renderVerdict(state.verdictKey);
-      initArchiveControls();
-      applyArchiveFilters();
-      renderMissingAndReleases();
+    initArchiveControls();
+    if (catalog.status === "rejected" && location.hash.startsWith("#doc/")) {
+      navigateToView("archive", {updateHash: false});
+    } else {
       handleHash();
-    } catch (err) {
-      els.verdictProse.innerHTML = `<p>שגיאה בטעינת הנתונים: ${escapeHtml(err.message)}.</p>`;
     }
   }
 

@@ -1,0 +1,211 @@
+/* Case summaries and the simulated judgment share the archive's reading column. */
+.reading-head {
+  padding-block: clamp(1.75rem, 4vw, 3.5rem) 1.5rem;
+}
+
+.reading-head h1 {
+  margin: 0;
+  color: var(--ink-chamber);
+  font: 700 clamp(2rem, 4vw, 3.4rem)/1.16 var(--font-serif);
+  text-wrap: balance;
+}
+
+.reading-head p {
+  margin: 0.65rem 0 0;
+  max-inline-size: 68ch;
+  color: var(--ink-muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+#view-cases .case-switcher-bar {
+  gap: 0.45rem;
+  margin-block-end: 1.15rem;
+}
+
+#view-cases .case-tab-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 44px;
+  padding: 0.55rem 0.7rem;
+  color: var(--ink-chamber);
+  text-align: center;
+  text-decoration: none;
+}
+
+#view-cases .case-tab-btn.is-active {
+  color: #fff;
+  background: var(--editorial-navy, var(--chamber-deep));
+}
+
+.case-summary {
+  padding: clamp(1.05rem, 2.5vw, 2rem);
+  margin-block-end: 1.5rem;
+  border: 1px solid var(--rule-hairline);
+  border-block-start: 3px solid var(--seal-gold);
+  border-radius: var(--radius-sharp);
+  background: var(--surface-pure);
+}
+
+.case-summary .case-statute-line {
+  margin-block-end: 0.3rem;
+}
+
+.case-summary .case-hero-title {
+  font-size: clamp(1.3rem, 2.25vw, 1.9rem);
+}
+
+.case-evidence-link {
+  gap: 0.65rem;
+  min-block-size: 44px;
+}
+
+.reading-background,
+.case-background {
+  color: var(--ink-body);
+  border-block-start: 1px solid var(--rule-hairline);
+}
+
+.case-background {
+  margin-block-start: 1rem;
+}
+
+.reading-background {
+  margin-block-end: 1.2rem;
+  border-block-end: 1px solid var(--rule-hairline);
+}
+
+.reading-background > summary,
+.case-background > summary {
+  width: fit-content;
+  max-width: 100%;
+  padding-block: 0.65rem;
+  color: var(--ink-chamber);
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.case-background > summary {
+  padding-block-end: 0.1rem;
+}
+
+.case-background[open] > summary {
+  margin-block-end: 1rem;
+}
+
+.case-background .case-hero-panel {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+#view-cases :is(.case-hero-panel, .case-probs-grid, .comp-head) > *,
+#view-verdict :is(.verdict-layout, .subtabs, .verdict-prob-card-top) > * {
+  min-inline-size: 0;
+}
+
+#view-cases .status-badge,
+#view-verdict .status-badge {
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#case-evidence-heading,
+#verdict-prose :is(h2, h3) {
+  scroll-margin-block-start: 0;
+}
+
+#view-verdict .subtab-btn {
+  display: inline-flex;
+  min-block-size: 44px;
+  align-items: center;
+  text-decoration: none;
+}
+
+#view-verdict .legal-prose {
+  margin-inline: auto;
+}
+
+#verdict-prose .linked-verdict-chapter::before {
+  display: block;
+  content: "פסק דין מדומה · ניתוח באמצעות בינה מלאכותית";
+  margin-block-end: 0.3rem;
+  color: var(--ink-muted);
+  font: 600 0.85rem/1.45 var(--font-sans);
+}
+
+[data-theme="dark"] :is(#view-cases, #view-verdict) :is(.btn-primary, .subtab-btn.is-active) {
+  color: var(--chamber-deep);
+}
+
+@media (max-width: 768px) {
+  #view-cases .case-switcher-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #view-cases .case-hero-panel,
+  #view-verdict .verdict-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #view-cases .comp-head,
+  #view-cases .prob-labels {
+    flex-wrap: wrap;
+  }
+
+  #view-cases .prob-labels > span {
+    white-space: normal;
+  }
+
+  #view-verdict .legal-sheet {
+    padding: 1rem;
+  }
+
+  #view-verdict .subtabs {
+    column-gap: 0.3rem;
+  }
+
+  #view-verdict .subtab-btn {
+    padding-inline: 0.65rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .bar-meta {
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.5rem;
+  }
+
+  .bar-val {
+    max-inline-size: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  #view-home .infographics-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.case-summary-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+}
+
+.case-summary-question {
+  margin: 0.55rem 0;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 480px) {
+  .case-summary-head {
+    align-items: start;
+    flex-direction: column;
+  }
+}
