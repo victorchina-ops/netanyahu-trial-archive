@@ -445,7 +445,16 @@ def main():
             idx += 1
         used_ids.add(doc_id)
 
-        pdf_dst = os.path.join(CAT_DIRS[it["category"]], f"{doc_id}.pdf")
+        release_category = it["category"]
+        pdf_dst = os.path.join(CAT_DIRS[release_category], f"{doc_id}.pdf")
+        # The signed judgment (pp. 1 and 12) supersedes its original inferred metadata.
+        # Keep the published identifier, stored filename and release grouping.
+        if doc_id == "0000-00-00__plead__tg_1905":
+            it.update(
+                date="2021-04-25",
+                category="03_supreme_decisions",
+                title_he="ע״פ 1682/21 - קבלת ערעור רשת מדיה ורביב דרוקר והתרת פרסום תיעוד חקירתו של שעיה סגל",
+            )
         shutil.move(it["path"], pdf_dst)
 
         txt_dst = os.path.join(EXTRACTED_DIR, f"{doc_id}.txt")
@@ -502,9 +511,13 @@ def main():
             "txt_path": txt_dst,
         })
 
+        if release_category != it["category"]:
+            catalog_entries[-1]["release_category"] = release_category
+
     with open(os.path.join(CATALOG_DIR, "needs_ocr.json"), "w", encoding="utf-8") as f:
         json.dump(needs_ocr, f, ensure_ascii=False, indent=2)
 
+    catalog_entries.sort(key=lambda entry: entry["date"])
     with open(os.path.join(CATALOG_DIR, "catalog_raw.json"), "w", encoding="utf-8") as f:
         json.dump(catalog_entries, f, ensure_ascii=False, indent=2)
 

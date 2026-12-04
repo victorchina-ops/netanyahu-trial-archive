@@ -7,12 +7,48 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ארכיון משפט נתניהו — מסמכי מקור וסימולציה משפטית</title>
   <meta name="description" content="סימולציית פסק דין לתיקי נתניהו (ת&quot;פ 67104-01-20) - ההליך המשפטי טרם הסתיים והסימולציה מבוססת אך ורק על 784 המסמכים הפומביים הזמינים עד 03.12.2026." />
+  <script>
+    // Resolve the theme before styles paint, including when local storage is unavailable.
+    (() => {
+      const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
+      let preference = null;
+      try {
+        const saved = localStorage.getItem("archive_theme");
+        if (saved === "light" || saved === "dark") preference = saved;
+      } catch {}
+
+      function applyTheme() {
+        const dark = preference === "dark" || (preference === null && systemTheme.matches);
+        if (dark) document.documentElement.dataset.theme = "dark";
+        else delete document.documentElement.dataset.theme;
+
+        const toggle = document.getElementById("theme-toggle");
+        if (toggle) {
+          toggle.setAttribute("aria-pressed", String(dark));
+          document.getElementById("theme-toggle-label").textContent = dark ? "מצב בהיר" : "מצב כהה";
+        }
+      }
+
+      applyTheme();
+      systemTheme.addEventListener("change", () => {
+        if (preference === null) applyTheme();
+      });
+      document.addEventListener("DOMContentLoaded", () => {
+        applyTheme();
+        document.getElementById("theme-toggle").addEventListener("click", () => {
+          preference = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+          applyTheme();
+          try { localStorage.setItem("archive_theme", preference); } catch {}
+        });
+      }, { once: true });
+    })();
+  </script>
   <link rel="stylesheet" href="./assets/fonts/fonts.css" />
-  <link rel="stylesheet" href="./css/styles.css?v=d1576e2706" />
+  <link rel="stylesheet" href="./css/styles.css?v=309069a54f" />
   <link rel="stylesheet" href="./css/archive-preview.css" />
   <link rel="stylesheet" href="./css/editorial.css?v=12bb484d55" />
   <link rel="stylesheet" href="./css/case-reading.css?v=00f9bb5aff" />
-  <link rel="stylesheet" href="./css/reader-preview.css" />
+  <link rel="stylesheet" href="./css/reader-preview.css?v=d973d2768d" />
 </head>
 <body>
   <a class="editorial-skip" href="#app-main">דילוג לתוכן הראשי</a>
@@ -640,7 +676,7 @@
   <script src="./js/key_figures_data.js?v=prec2"></script>
   <script src="./js/timelines_data.js?v=prec2"></script>
   <script src="./js/text_normalizer.js?v=prec2"></script>
-  <script src="./js/app.js?v=43a9cdb79f"></script>
+  <script src="./js/app.js?v=ff2483be8c"></script>
   <script src="./js/navigation.js"></script>
 </body>
 </html>

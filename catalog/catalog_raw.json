@@ -160,26 +160,6 @@
     "txt_path": "d:\\netanyahu_trails\\extracted_text\\0000-00-00__plead__tg_1850.txt"
   },
   {
-    "doc_id": "0000-00-00__plead__tg_1905",
-    "date": "0000-00-00",
-    "category": "01_pleadings",
-    "title_he": "21016820.O03",
-    "pages": 12,
-    "proto_page_start": null,
-    "proto_page_end": null,
-    "witness_hint": "",
-    "closed_doors_notice": false,
-    "sha256": "9b8b827633a644221afe9bde6ea5ab78e370da87f00327f4faebb52a8f8526ec",
-    "size_bytes": 156506,
-    "total_chars": 23675,
-    "extraction_method": "pymupdf_text",
-    "sources": [
-      "tg_1905"
-    ],
-    "pdf_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1905.pdf",
-    "txt_path": "d:\\netanyahu_trails\\extracted_text\\0000-00-00__plead__tg_1905.txt"
-  },
-  {
     "doc_id": "0000-00-00__plead__tg_5799",
     "date": "0000-00-00",
     "category": "01_pleadings",
@@ -3397,6 +3377,27 @@
     ],
     "pdf_path": "d:\\netanyahu_trails\\documents\\06_official_exhibits\\2021-04-22__exhibit__sb_ugc_1430.pdf",
     "txt_path": "d:\\netanyahu_trails\\extracted_text\\2021-04-22__exhibit__sb_ugc_1430.txt"
+  },
+  {
+    "doc_id": "0000-00-00__plead__tg_1905",
+    "date": "2021-04-25",
+    "category": "03_supreme_decisions",
+    "title_he": "ע״פ 1682/21 - קבלת ערעור רשת מדיה ורביב דרוקר והתרת פרסום תיעוד חקירתו של שעיה סגל",
+    "pages": 12,
+    "proto_page_start": null,
+    "proto_page_end": null,
+    "witness_hint": "",
+    "closed_doors_notice": false,
+    "sha256": "9b8b827633a644221afe9bde6ea5ab78e370da87f00327f4faebb52a8f8526ec",
+    "size_bytes": 156506,
+    "total_chars": 23675,
+    "extraction_method": "pymupdf_text",
+    "sources": [
+      "tg_1905"
+    ],
+    "pdf_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1905.pdf",
+    "txt_path": "d:\\netanyahu_trails\\extracted_text\\0000-00-00__plead__tg_1905.txt",
+    "release_category": "01_pleadings"
   },
   {
     "doc_id": "2021-05-02__sup_dec__sb_ugc_1449",

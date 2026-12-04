@@ -4,6 +4,7 @@
    ========================================================================== */
 
 :root {
+  color-scheme: light;
   --paper-chalk: #F4F6FA;
   --surface-pure: #FFFFFF;
   --surface-ledger: #EBF0F7;

@@ -10,9 +10,9 @@
 
 | קטגוריה | מספר מסמכים | סה"כ עמודים |
 |---|---:|---:|
-| כתבי טענות, אישומים, מענה ובקשות (01_pleadings) | 218 | 3,166 |
+| כתבי טענות, אישומים, מענה ובקשות (01_pleadings) | 217 | 3,154 |
 | החלטות בית המשפט המחוזי (02_district_decisions) | 88 | 361 |
-| החלטות ופסקי דין של בית המשפט העליון (03_supreme_decisions) | 14 | 166 |
+| החלטות ופסקי דין של בית המשפט העליון (03_supreme_decisions) | 15 | 178 |
 | פרוטוקולים מסכמים והוראות דיון קצרות (04_protocols_summary) | 5 | 191 |
 | תמלילי פרוטוקול מוקלט ופרוטוקולים מלאים (05_protocols_verbatim) | 455 | 59,367 |
 | מוצגים רשמיים, אישורי יועמ"ש ונספחים (06_official_exhibits) | 4 | 56 |
@@ -21,10 +21,10 @@
 
 | שנה | מספר מסמכים | עמודים |
 |---|---:|---:|
-| 0000 | 11 | 64 |
+| 0000 | 10 | 52 |
 | 2019 | 1 | 77 |
 | 2020 | 67 | 1,179 |
-| 2021 | 174 | 10,625 |
+| 2021 | 175 | 10,637 |
 | 2022 | 105 | 11,809 |
 | 2023 | 98 | 12,401 |
 | 2024 | 89 | 8,353 |
@@ -43,7 +43,6 @@
 | 0000-00-00 | `0000-00-00__plead__tg_1848` | `01_pleadings` | 63c29393_3089_4b02_a639_6df2fd70030b_7e444ca078010000090037f69e685611 | 9 | tg_1848 | [PDF](file:///d:/netanyahu_trails/documents/01_pleadings/0000-00-00__plead__tg_1848.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/0000-00-00__plead__tg_1848.txt) |
 | 0000-00-00 | `0000-00-00__dist_dec__tg_1849` | `02_district_decisions` | 182c0a07_16c0_41d8_a2a1_5f586f4818b1_0b454da078010000090037f69e6861b3 | 2 | tg_1849 | [PDF](file:///d:/netanyahu_trails/documents/02_district_decisions/0000-00-00__dist_dec__tg_1849.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/0000-00-00__dist_dec__tg_1849.txt) |
 | 0000-00-00 | `0000-00-00__plead__tg_1850` | `01_pleadings` | 8cd35f33_ac4f_4957_af73_9a361398ca08_f4b44ca078010000090037f69e68614d | 2 | tg_1850 | [PDF](file:///d:/netanyahu_trails/documents/01_pleadings/0000-00-00__plead__tg_1850.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/0000-00-00__plead__tg_1850.txt) |
-| 0000-00-00 | `0000-00-00__plead__tg_1905` | `01_pleadings` | 21016820.O03 | 12 | tg_1905 | [PDF](file:///d:/netanyahu_trails/documents/01_pleadings/0000-00-00__plead__tg_1905.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/0000-00-00__plead__tg_1905.txt) |
 | 0000-00-00 | `0000-00-00__plead__tg_5799` | `01_pleadings` | 17b0b218_6e72_4519_89bc_e6e7ba7ed4a8_e9479aef93010000090037f6ac3d80ee | 5 | tg_5799 | [PDF](file:///d:/netanyahu_trails/documents/01_pleadings/0000-00-00__plead__tg_5799.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/0000-00-00__plead__tg_5799.txt) |
 | 0000-00-00 | `0000-00-00__sup_dec__tg_1787` | `03_supreme_decisions` | 1682-21 | 16 | tg_1787 | [PDF](file:///d:/netanyahu_trails/documents/03_supreme_decisions/0000-00-00__sup_dec__tg_1787.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/0000-00-00__sup_dec__tg_1787.txt) |
 | 2019-12-01 | `2019-12-01__plead__sb_ugc_35` | `01_pleadings` | מסמך | 77 | sb_ugc_35 | [PDF](file:///d:/netanyahu_trails/documents/01_pleadings/2019-12-01__plead__sb_ugc_35.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/2019-12-01__plead__sb_ugc_35.txt) |
@@ -192,6 +191,7 @@
 | 2021-04-20 | `2021-04-20__dist_dec__sb_dec_499` | `02_district_decisions` | החלטה  שניתנה ע"י  רבקה פרידמן-פלדמן | 2 | sb_dec_499 | [PDF](file:///d:/netanyahu_trails/documents/02_district_decisions/2021-04-20__dist_dec__sb_dec_499.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/2021-04-20__dist_dec__sb_dec_499.txt) |
 | 2021-04-22 | `2021-04-22__sup_dec__sb_ugc_1432` | `03_supreme_decisions` | החלטה/פס"ד של העליון | 22 | sb_ugc_1432 | [PDF](file:///d:/netanyahu_trails/documents/03_supreme_decisions/2021-04-22__sup_dec__sb_ugc_1432.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/2021-04-22__sup_dec__sb_ugc_1432.txt) |
 | 2021-04-22 | `2021-04-22__exhibit__sb_ugc_1430` | `06_official_exhibits` | מוצג | 7 | sb_ugc_1430 | [PDF](file:///d:/netanyahu_trails/documents/06_official_exhibits/2021-04-22__exhibit__sb_ugc_1430.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/2021-04-22__exhibit__sb_ugc_1430.txt) |
+| 2021-04-25 | `0000-00-00__plead__tg_1905` | `03_supreme_decisions` | ע״פ 1682/21 - קבלת ערעור רשת מדיה ורביב דרוקר והתרת פרסום תיעוד חקירתו של שעיה סגל | 12 | tg_1905 | [PDF](file:///d:/netanyahu_trails/documents/01_pleadings/0000-00-00__plead__tg_1905.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/0000-00-00__plead__tg_1905.txt) |
 | 2021-05-02 | `2021-05-02__sup_dec__sb_ugc_1449` | `03_supreme_decisions` | החלטה/פס"ד של העליון | 12 | sb_ugc_1449 | [PDF](file:///d:/netanyahu_trails/documents/03_supreme_decisions/2021-05-02__sup_dec__sb_ugc_1449.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/2021-05-02__sup_dec__sb_ugc_1449.txt) |
 | 2021-05-04 | `2021-05-04__dist_dec__sb_dec_632` | `02_district_decisions` | החלטה  שניתנה ע"י  רבקה פרידמן-פלדמן | 2 | sb_dec_632 | [PDF](file:///d:/netanyahu_trails/documents/02_district_decisions/2021-05-04__dist_dec__sb_dec_632.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/2021-05-04__dist_dec__sb_dec_632.txt) |
 | 2021-05-06 | `2021-05-06__sup_dec__sb_ugc_1464` | `03_supreme_decisions` | החלטה/פס"ד של העליון | 4 | sb_ugc_1464 | [PDF](file:///d:/netanyahu_trails/documents/03_supreme_decisions/2021-05-06__sup_dec__sb_ugc_1464.pdf) | [TXT](file:///d:/netanyahu_trails/extracted_text/2021-05-06__sup_dec__sb_ugc_1464.txt) |

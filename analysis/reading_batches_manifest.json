@@ -2,12 +2,12 @@
   "total_extracted_txt_files": 784,
   "total_reading_units": 813,
   "total_batches": 477,
-  "total_cleaned_chars": 91362723,
+  "total_cleaned_chars": 91362801,
   "batches": [
     {
       "batch_id": "batch_001",
       "input_txt": "d:\\netanyahu_trails\\analysis\\batch_inputs\\batch_001.txt",
-      "total_chars": 125347,
+      "total_chars": 125425,
       "files": [
         {
           "doc_id": "0000-00-00__dist_dec__tg_1849",
@@ -68,9 +68,9 @@
         {
           "doc_id": "0000-00-00__plead__tg_1905",
           "part": "full",
-          "chars": 23822,
-          "date": "0000-00-00",
-          "title_he": "21016820.O03"
+          "chars": 23900,
+          "date": "2021-04-25",
+          "title_he": "ע״פ 1682/21 - קבלת ערעור רשת מדיה ורביב דרוקר והתרת פרסום תיעוד חקירתו של שעיה סגל"
         },
         {
           "doc_id": "0000-00-00__plead__tg_5799",

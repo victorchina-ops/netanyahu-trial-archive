@@ -65,7 +65,7 @@ def main():
 
     for doc in docs:
         doc_id = doc["doc_id"]
-        cat_key = doc["category"]
+        cat_key = doc.get("release_category", doc["category"])
         if cat_key not in RELEASE_MAP:
             raise ValueError(f"Unknown category {cat_key} for {doc_id}")
 

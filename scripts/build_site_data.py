@@ -460,7 +460,7 @@ def main():
                 "total_chars": doc.get("total_chars", 0),
                 "sources": doc.get("sources") or [],
                 "sha256": doc.get("sha256", ""),
-                "release_tag": RELEASE_TAGS[cat_key],
+                "release_tag": RELEASE_TAGS[doc.get("release_category", cat_key)],
                 "asset_name": f"{doc_id}.pdf",
             }
         )

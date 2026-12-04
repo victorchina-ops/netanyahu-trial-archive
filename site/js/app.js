@@ -40,6 +40,7 @@
   };
 
   const els = {};
+  let quickJumpVersion = 0;
   let verdictSpyObserver = null;
 
   function $(id) {
@@ -61,32 +62,6 @@
 
   function formatNumber(n) {
     return Number(n || 0).toLocaleString("en-US");
-  }
-
-  /* ========================================================================
-     Theme (Light / Dark)
-     ======================================================================== */
-  function initTheme() {
-    let saved = "light";
-    try { saved = localStorage.getItem("archive_theme") || "light"; } catch {}
-    applyTheme(saved);
-    els.themeToggle.addEventListener("click", () => {
-      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      applyTheme(next);
-      try { localStorage.setItem("archive_theme", next); } catch {}
-    });
-  }
-
-  function applyTheme(mode) {
-    if (mode === "dark") {
-      document.documentElement.setAttribute("data-theme", "dark");
-      els.themeToggle.setAttribute("aria-pressed", "true");
-      els.themeToggleLabel.textContent = "מצב בהיר";
-    } else {
-      document.documentElement.removeAttribute("data-theme");
-      els.themeToggle.setAttribute("aria-pressed", "false");
-      els.themeToggleLabel.textContent = "מצב כהה";
-    }
   }
 
   /* ========================================================================
@@ -142,6 +117,7 @@
     };
 
     const nextHash = hashOverride || (viewId === "archive" ? buildArchiveHash() : `#${viewId}`);
+    if (updateHash) quickJumpVersion++;
     state.lastNonDocHash = nextHash;
     if (updateHash && window.location.hash !== nextHash) {
       history.pushState(null, "", nextHash);
@@ -274,8 +250,8 @@
 
     const corpusBars = [
       { label: "תמלילי פרוטוקול מוקלט", valueText: "455 קבצים (59,367 עמ׳)", pct: 58, tone: "cobalt" },
-      { label: "כתבי טענות ובקשות", valueText: "218 קבצים (3,166 עמ׳)", pct: 28, tone: "amber" },
-      { label: "החלטות מחוזי ועליון", valueText: "102 קבצים (527 עמ׳)", pct: 13, tone: "green" },
+      { label: "כתבי טענות ובקשות", valueText: "217 קבצים (3,154 עמ׳)", pct: 28, tone: "amber" },
+      { label: "החלטות מחוזי ועליון", valueText: "103 קבצים (539 עמ׳)", pct: 13, tone: "green" },
       { label: "פרוטוקולים מסכמים ומוצגים", valueText: "9 קבצים (247 עמ׳)", pct: 4, tone: "muted" },
     ];
 
@@ -1208,10 +1184,18 @@
     els.pageNextBtn.addEventListener("click", () => turnPage(1));
   }
 
+  function protocolPageNumber(query) {
+    return /^\d{1,5}$/.test(query) ? Number(query) : null;
+  }
+
+  function containsProtocolPage(doc, page) {
+    return page !== null && doc.proto_page_start != null && doc.proto_page_end != null
+      && doc.proto_page_start <= page && page <= doc.proto_page_end;
+  }
+
   function applyArchiveFilters() {
     const q = normalizeCatalogQuery(state.filterText);
-    const isPureNum = /^\d{1,5}$/.test(q);
-    const targetPageNum = isPureNum ? parseInt(q, 10) : null;
+    const targetPageNum = protocolPageNumber(q);
     let protoMatchesCount = 0;
 
     let list = state.catalog.filter((d) => {
@@ -1219,16 +1203,9 @@
       if (state.filterYear !== "all" && d.year !== state.filterYear) return false;
       if (!q) return true;
 
-      if (targetPageNum !== null) {
-        const inRange =
-          d.proto_page_start !== null &&
-          d.proto_page_end !== null &&
-          targetPageNum >= d.proto_page_start &&
-          targetPageNum <= d.proto_page_end;
-        if (inRange) {
-          protoMatchesCount++;
-          return true;
-        }
+      if (containsProtocolPage(d, targetPageNum)) {
+        protoMatchesCount++;
+        return true;
       }
 
       return d.catalogSearchText.includes(q);
@@ -1294,12 +1271,11 @@
       return;
     }
 
-    const pageQuery = /^\d{1,5}$/.test(state.filterText) ? Number(state.filterText) : null;
+    const pageQuery = protocolPageNumber(normalizeCatalogQuery(state.filterText));
     els.archiveRowsContainer.innerHTML = slice.map((doc) => {
       const title = escapeHtml(doc.display_title || doc.raw_title || doc.doc_id);
       const id = escapeHtml(doc.doc_id);
-      const pageMatch = pageQuery !== null && doc.proto_page_start != null && doc.proto_page_end != null
-        && doc.proto_page_start <= pageQuery && pageQuery <= doc.proto_page_end;
+      const pageMatch = containsProtocolPage(doc, pageQuery);
       const target = `#doc/${encodeURIComponent(doc.doc_id)}${pageMatch ? `/page/${pageQuery}` : ""}`;
       const pageLabel = pageMatch ? `פתיחה בעמוד ${formatNumber(pageQuery)}` : "פתיחת המסמך";
       const pdfUrl = escapeHtml(window.ARCHIVE_CONFIG.getPdfUrl(doc));
@@ -1484,6 +1460,7 @@
   function showReaderPanel(panel, show) {
     const isFind = panel === "reader-find";
     const control = $(panel);
+    if (show && control.disabled) return;
     const otherControl = $(isFind ? "reader-details" : "reader-find");
     $(control.getAttribute("aria-controls")).hidden = !show;
     control.setAttribute("aria-expanded", String(show));
@@ -1494,9 +1471,26 @@
     }
   }
 
+  function showSourceError(message, retry) {
+    const text = document.createElement("p");
+    text.setAttribute("role", "alert");
+    text.textContent = message;
+    let action;
+    if (retry) {
+      action = document.createElement("button");
+      action.type = "button";
+      action.textContent = "ניסיון חוזר";
+      action.addEventListener("click", retry);
+    } else {
+      action = document.createElement("a");
+      action.href = "#archive";
+      action.textContent = "חיפוש במאגר המסמכים";
+    }
+    action.className = "reader-control";
+    els.drawerBody.replaceChildren(text, action);
+  }
+
   async function openDocument(docId, updateHash = true, pageTarget = null, kind = "page") {
-    const doc = state.byId.get(docId);
-    if (!doc) return;
     const token = ++reader.generation;
     reader.searchGeneration++;
     clearTimeout(reader.timer);
@@ -1515,6 +1509,39 @@
     reader.match = -1;
     state.drawerRawMode = false;
     els.drawerRawToggle.setAttribute("aria-pressed", "false");
+    els.drawerTitle.textContent = "מסמך מקור";
+    $("reader-context").textContent = docId;
+    els.docDialog.querySelector(".reader-actions").hidden = true;
+    els.docDialog.querySelector(".reader-footer").hidden = true;
+    $("reader-find").disabled = true;
+    els.drawerRawToggle.disabled = true;
+    els.drawerSearchInput.value = els.drawerMatchInfo.textContent = "";
+    $("reader-page-position").textContent = "";
+    $("reader-copy").textContent = "העתקת קישור";
+    $("reader-copy-status").textContent = "";
+    $("reader-copy-fallback")?.remove();
+    $("reader-copy").disabled = $("reader-prev-page").disabled = $("reader-next-page").disabled = true;
+    els.drawerPrevMatch.disabled = els.drawerNextMatch.disabled = true;
+    showReaderPanel("reader-find", false);
+    showReaderPanel("reader-details", false);
+    els.drawerBody.textContent = "מאתר את מסמך המקור…";
+    if (!els.docDialog.open) els.docDialog.showModal();
+    els.drawerTitle.focus({ preventScroll: true });
+    const retry = () => openDocument(docId, false, pageTarget, kind);
+    try {
+      await ensureCatalog();
+    } catch {
+      if (token === reader.generation && els.docDialog.open) {
+        showSourceError("לא ניתן לפתוח את המקור כעת כי טעינת קטלוג המסמכים נכשלה.", retry);
+      }
+      return;
+    }
+    if (token !== reader.generation || !els.docDialog.open) return;
+    const doc = state.byId.get(docId);
+    if (!doc) {
+      showSourceError("המסמך שאליו מפנה הקישור לא נמצא בקטלוג.");
+      return;
+    }
     els.drawerTitle.textContent = doc.display_title;
     $("reader-context").textContent = `${doc.category_label} · ${formatHeDate(doc.date)}`;
     const facts = [
@@ -1526,18 +1553,8 @@
       `<div><dt>${k}</dt><dd><bdi>${escapeHtml(v)}</bdi></dd></div>`
     ).join("");
     els.drawerPdfLink.href = window.ARCHIVE_CONFIG.getPdfUrl(doc);
-    els.drawerSearchInput.value = els.drawerMatchInfo.textContent = "";
-    $("reader-page-position").textContent = "";
-    $("reader-copy").textContent = "העתקת קישור";
-    $("reader-copy-status").textContent = "";
-    $("reader-copy-fallback")?.remove();
-    $("reader-copy").disabled = $("reader-prev-page").disabled = $("reader-next-page").disabled = true;
-    els.drawerPrevMatch.disabled = els.drawerNextMatch.disabled = true;
-    showReaderPanel("reader-find", false);
-    showReaderPanel("reader-details", false);
+    els.docDialog.querySelector(".reader-actions").hidden = false;
     els.drawerBody.textContent = "טוען את טקסט המסמך…";
-    if (!els.docDialog.open) els.docDialog.showModal();
-    els.drawerTitle.focus({ preventScroll: true });
     try {
       let text = state.textCache.get(docId);
       if (text === undefined) {
@@ -1552,6 +1569,9 @@
       }
       if (token !== reader.generation || !els.docDialog.open) return;
       reader.pages = parseReaderPages(text);
+      $("reader-find").disabled = false;
+      els.drawerRawToggle.disabled = false;
+      els.docDialog.querySelector(".reader-footer").hidden = false;
       const key = kind === "pdf" ? "pdf" : "proto";
       const requested = pageTarget === null ? 0 : reader.pages.findIndex(page => page[key] === Number(pageTarget));
       if (requested >= 0) reader.index = requested;
@@ -1565,7 +1585,7 @@
       if (els.drawerSearchInput.value.trim()) searchReader();
     } catch {
       if (token !== reader.generation || !els.docDialog.open) return;
-      els.drawerBody.textContent = "טעינת הטקסט נכשלה. אפשר לפתוח את ה־PDF המקורי או לסגור את המסמך ולנסות שוב.";
+      showSourceError("טעינת טקסט המסמך נכשלה. אפשר לנסות שוב או לפתוח את קובץ ה־PDF המקורי.", retry);
     }
   }
 
@@ -1574,16 +1594,15 @@
      ======================================================================== */
   function handleHash(event) {
     const locationHash = window.location.hash || "#home";
-    const rawHash = locationHash.startsWith("#archive") ? locationHash : decodeURIComponent(locationHash);
-    if (rawHash.startsWith("#doc/")) {
-      const [, docId, kind, page] = rawHash.split("/");
-      if (state.byId.has(docId)) {
-        openDocument(docId, false, /^(page|pdf)$/.test(kind) && /^\d+$/.test(page) ? Number(page) : null, kind);
-        return;
-      }
-    } else if (els.docDialog && els.docDialog.open) {
-      els.docDialog.close();
+    if (locationHash.startsWith("#doc/")) {
+      const [, id, kind, page] = locationHash.split("/");
+      let docId = id;
+      try { docId = decodeURIComponent(id); } catch { /* Display the supplied identifier for a malformed link. */ }
+      openDocument(docId, false, /^(page|pdf)$/.test(kind) && /^\d+$/.test(page) ? Number(page) : null, kind);
+      return;
     }
+    const rawHash = locationHash.startsWith("#archive") ? locationHash : decodeURIComponent(locationHash);
+    if (els.docDialog && els.docDialog.open) els.docDialog.close();
 
     if (rawHash === "#home" || rawHash === "#overview" || rawHash === "") {
       navigateToView("home", { updateHash: false });
@@ -1888,10 +1907,18 @@
     els.printVerdictBtn.addEventListener("click", () => window.print());
 
     // Quick jump form in masthead
-    els.quickJumpForm.addEventListener("submit", (e) => {
+    els.quickJumpForm.addEventListener("submit", async (e) => {
       e.preventDefault();
+      const submission = ++quickJumpVersion;
       const q = els.quickJumpInput.value.trim();
       if (!q) return;
+      const origin = location.href;
+      try {
+        await ensureCatalog();
+      } catch {
+        // The archive route below shows the catalog error and its retry action.
+      }
+      if (submission !== quickJumpVersion || location.href !== origin) return;
       if (state.byId.has(q)) {
         openDocument(q, true);
         return;
@@ -1899,6 +1926,14 @@
       if (state.srcToId.has(q)) {
         openDocument(state.srcToId.get(q), true);
         return;
+      }
+      const page = protocolPageNumber(normalizeCatalogQuery(q));
+      if (page !== null) {
+        const matches = state.catalog.filter(doc => containsProtocolPage(doc, page));
+        if (matches.length === 1) {
+          openDocument(matches[0].doc_id, true, page);
+          return;
+        }
       }
       const hash = `#archive?q=${encodeURIComponent(q)}`;
       if (window.location.hash === hash) showArchiveRoute(hash);
@@ -2009,7 +2044,10 @@
       reader.copyTimer = setTimeout(() => { copyBtn.textContent = "העתקת קישור"; }, 2400);
     });
 
-    window.addEventListener("hashchange", handleHash);
+    window.addEventListener("hashchange", event => {
+      quickJumpVersion++;
+      handleHash(event);
+    });
   }
 
   /* ========================================================================
@@ -2020,6 +2058,31 @@
     const response = await fetch(`./data/${name}.json`);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
+  }
+
+  let catalogRequest;
+  function ensureCatalog() {
+    if (catalogRequest) return catalogRequest;
+    catalogRequest = loadSiteData("catalog_web").then(data => {
+      if (!Array.isArray(data.documents)) throw new Error("Invalid catalog");
+      state.catalog = data.documents;
+      for (const doc of state.catalog) {
+        state.byId.set(doc.doc_id, doc);
+        for (const source of doc.sources || []) {
+          if (!state.srcToId.has(source)) state.srcToId.set(source, doc.doc_id);
+        }
+      }
+      initArchiveControls();
+      $("archive-catalog-error")?.remove();
+      if (state.activeView === "archive") readArchiveHash(state.lastNonDocHash);
+    }).catch(error => {
+      catalogRequest = null;
+      if (!$("archive-catalog-error")) {
+        showDataError("archive", "טעינת קטלוג המסמכים נכשלה.").id = "archive-catalog-error";
+      }
+      throw error;
+    });
+    return catalogRequest;
   }
 
   function showDataError(view, message) {
@@ -2033,11 +2096,10 @@
     retry.addEventListener("click", () => location.reload());
     notice.append(message + " ", retry);
     $(`view-${view}`).prepend(notice);
+    return notice;
   }
 
   async function boot() {
-    els.themeToggle = $("theme-toggle");
-    els.themeToggleLabel = $("theme-toggle-label");
     els.primaryNav = $("primary-nav");
     els.quickJumpForm = $("quick-jump-form");
     els.quickJumpInput = $("quick-jump-input");
@@ -2107,24 +2169,13 @@
     els.drawerPdfLink = $("drawer-pdf-link");
     els.drawerBody = $("drawer-body");
 
-    initTheme();
     setupEventListeners();
     els.footerEnvStatus.textContent = window.ARCHIVE_LOCAL_DATA ? "מהדורה לקריאה מקומית" : "";
 
-    const [catalog, legal, releases] = await Promise.allSettled(
-      ["catalog_web", "legal_content", "releases_manifest"].map(loadSiteData)
-    );
-    if (catalog.status === "fulfilled") {
-      state.catalog = catalog.value.documents;
-      for (const doc of state.catalog) {
-        state.byId.set(doc.doc_id, doc);
-        for (const source of doc.sources || []) {
-          if (!state.srcToId.has(source)) state.srcToId.set(source, doc.doc_id);
-        }
-      }
-    } else {
-      showDataError("archive", "טעינת קטלוג המסמכים נכשלה.");
-    }
+    if (location.hash.startsWith("#doc/")) handleHash();
+    const [, legal, releases] = await Promise.allSettled([
+      ensureCatalog(), loadSiteData("legal_content"), loadSiteData("releases_manifest"),
+    ]);
     if (legal.status === "fulfilled") {
       state.legalContent = legal.value;
     } else {
@@ -2135,12 +2186,7 @@
     if (releases.status === "fulfilled") state.releasesManifest = releases.value;
     else showDataError("transparency", "טעינת רשימת חבילות ההורדה נכשלה.");
 
-    initArchiveControls();
-    if (catalog.status === "rejected" && location.hash.startsWith("#doc/")) {
-      navigateToView("archive", {updateHash: false});
-    } else {
-      handleHash();
-    }
+    if (!els.docDialog.open) handleHash();
   }
 
   document.addEventListener("DOMContentLoaded", boot);

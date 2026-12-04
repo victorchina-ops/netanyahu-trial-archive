@@ -21,7 +21,7 @@
   --reader-link: #add6ff;
   --reader-accent: #d4ae70;
 }
-#doc-dialog [hidden] { display: none; }
+#doc-dialog [hidden], #doc-dialog .reader-actions[hidden], #doc-dialog .reader-footer[hidden] { display: none; }
 #doc-dialog .reader-heading, #doc-dialog .reader-footer {
   padding: .8rem clamp(.9rem, 3vw, 1.65rem);
   flex: 0 0 auto;
@@ -40,6 +40,7 @@
 }
 #doc-dialog .reader-title-row { align-items: flex-start; justify-content: space-between; gap: 1rem; }
 #doc-dialog .reader-context {
+  overflow-wrap: anywhere;
   color: var(--reader-muted);
   font-size: .84rem;
   margin: 0 0 .15rem;
