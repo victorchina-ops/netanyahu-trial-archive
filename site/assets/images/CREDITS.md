@@ -113,3 +113,7 @@ ImageGen created the four editorial illustrations in `case-illustrations.webp` f
 ## Section header illustrations
 
 ImageGen created the four engravings in `section-engravings.webp` for this archive. A calendar and watch accompany the timelines, a witness chair marks the people directory, two magnifiers introduce the model comparison, and a card catalog marks the sources and downloads.
+
+## Interface icons
+
+ImageGen drew the six navy-and-brass engravings in `icons/` for the archive. The scales, folders, chart, gavel, hourglass, and prism were drawn together and exported as individual 160 × 160 WebP images for the masthead, section headings, and timeline controls.

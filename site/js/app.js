@@ -336,33 +336,60 @@
     els.tlToggleAllBtn.disabled = allDetails.length === 0;
   }
 
+  const timelineTracks = {
+    events: { title: "אירועי הפרשות", icon: "hourglass" },
+    legal: { title: "חקירה ומשפט", icon: "gavel" },
+    both: { title: "הציר המשולב", icon: "dossiers" },
+  };
+
+  const timelineDayMonth = new Intl.DateTimeFormat("he-IL", {
+    day: "numeric", month: "long", timeZone: "UTC",
+  });
+
+  function timelineDateStamp(label) {
+    const years = label.match(/(?:19|20)\d{2}/g);
+    if (!years) return escapeHtml(label);
+    const first = years[0];
+    const last = years[years.length - 1];
+    const period = first === last ? first : `${first}–${last}`;
+    const justYears = /^\d{4}(?:[-–]\d{4})?$/.test(label);
+    let detail = "";
+    if (!justYears) {
+      detail = label
+        .replace(/(\d{4})[-–](?=\d{2}\.)/g, "$1 עד ")
+        .replace(/ו-(?=\d)/g, "ו־")
+        .replace(/(\d{2})\.(\d{2})\.(\d{4})/g, (_, day, month, year) => {
+          const date = new Date(Date.UTC(Number(year), Number(month) - 1, Number(day)));
+          return `${timelineDayMonth.format(date)} ${year}`;
+        });
+      if (first === last) detail = detail.replaceAll(first, "").replace(/\s+/g, " ").trim();
+    }
+    return `<bdi class="v-tl-year" dir="ltr">${period}</bdi>` +
+      (detail ? `<span class="v-tl-date-note">${escapeHtml(detail)}</span>` : "");
+  }
+
   function renderHomeTimeline() {
     const tlData = window.TRIAL_TIMELINES;
     if (!tlData || !els.homeTimelineVertical) return;
+    const { events, legal } = tlData;
+    const trackCounts = { events: events.length, legal: legal.length, both: events.length + legal.length };
+    const focused = document.activeElement;
+    const focusTrack = els.timelineTrackBar.contains(focused) && focused.dataset.tlTrack;
+    const focusCase = els.timelineCasePills.contains(focused) && focused.dataset.tlCase;
 
-    const trackCounts = {
-      events: (tlData.events || []).length,
-      legal: (tlData.legal || []).length,
-      both: (tlData.events || []).length + (tlData.legal || []).length,
-    };
-
-    if (els.timelineTrackBar) {
-      els.timelineTrackBar.innerHTML = (tlData.tracks || [])
-        .map((tr) => {
-          const active = state.timelineTrack === tr.id;
-          return `
-            <button type="button" class="tl-track-btn${active ? " is-active" : ""}" role="tab" aria-selected="${active ? "true" : "false"}" data-tl-track="${escapeHtml(tr.id)}">
-              <div class="tl-track-top">
-                <span class="tl-track-period mono-num">${escapeHtml(tr.period)}</span>
-                <span class="tl-track-count mono-num">${trackCounts[tr.id] || 0} תחנות</span>
-              </div>
-              <div class="tl-track-title">${escapeHtml(tr.title)}</div>
-              <div class="tl-track-sub">${escapeHtml(tr.subtitle)}</div>
-            </button>
-          `;
-        })
-        .join("");
-    }
+    els.timelineTrackBar.innerHTML = tlData.tracks.map((track) => {
+      const info = timelineTracks[track.id];
+      const active = track.id === state.timelineTrack;
+      return `
+        <button type="button" class="tl-track-btn${active ? " is-active" : ""}"
+          data-tl-track="${escapeHtml(track.id)}" aria-pressed="${active}" aria-controls="home-timeline-vertical" title="${escapeHtml(track.subtitle)}">
+          <img class="tl-track-icon" src="./assets/images/icons/icon-${info.icon}.webp?v=engraved" width="44" height="44" alt="" />
+          <span class="tl-track-copy">
+            <span class="tl-track-title">${info.title}</span>
+            <span class="tl-track-sub"><bdi class="tl-track-period" dir="ltr">${escapeHtml(track.period.replace("-", "–"))}</bdi><span class="tl-track-count">${trackCounts[track.id]} תחנות</span></span>
+          </span>
+        </button>`;
+    }).join("");
 
     let trackBase = [];
     if (state.timelineTrack === "events") {
@@ -375,27 +402,29 @@
       );
     }
 
-    if (els.timelineCasePills) {
-      els.timelineCasePills.innerHTML = (tlData.caseFilters || [])
-        .map((cf) => {
-          const count =
-            cf.id === "all" ? trackBase.length : trackBase.filter((item) => item.caseId === cf.id).length;
-          const active = state.timelineCaseFilter === cf.id;
-          return `
-            <button type="button" class="tl-case-pill is-${escapeHtml(cf.tone)}${active ? " is-active" : ""}" data-tl-case="${escapeHtml(cf.id)}" aria-pressed="${active ? "true" : "false"}"${count === 0 ? " disabled" : ""}>
-              <span>${escapeHtml(cf.label)}</span>
-              <span class="mono-num">(${count})</span>
-            </button>
-          `;
-        })
-        .join("");
+    const filters = tlData.caseFilters.map((filter) => ({
+      ...filter,
+      count: filter.id === "all" ? trackBase.length : trackBase.filter(item => item.caseId === filter.id).length,
+    }));
+    if (!filters.some(filter => filter.id === state.timelineCaseFilter && filter.count)) {
+      state.timelineCaseFilter = "all";
     }
+    els.timelineCasePills.innerHTML = filters.map((filter) => {
+      const active = state.timelineCaseFilter === filter.id;
+      const shortLabel = filter.label.split(" (")[0];
+      return `<button type="button" class="tl-case-pill${active ? " is-active" : ""}" data-tl-case="${escapeHtml(filter.id)}"
+        aria-pressed="${active}" aria-controls="home-timeline-vertical" title="${escapeHtml(filter.label)}"${filter.count ? "" : " disabled"}>
+        <span>${escapeHtml(shortLabel)}</span><bdi class="tl-filter-count">${filter.count}</bdi></button>`;
+    }).join("");
+    els.timelineCaseSelect.innerHTML = filters.map((filter) =>
+      `<option value="${escapeHtml(filter.id)}"${filter.count ? "" : " disabled"}>${escapeHtml(filter.label)} (${filter.count})</option>`
+    ).join("");
+    els.timelineCaseSelect.value = state.timelineCaseFilter;
+    if (focusTrack) els.timelineTrackBar.querySelector(`[data-tl-track="${CSS.escape(focusTrack)}"]`)?.focus({ preventScroll: true });
+    if (focusCase) els.timelineCasePills.querySelector(`[data-tl-case="${CSS.escape(focusCase)}"]`)?.focus({ preventScroll: true });
 
-    const filtered =
-      state.timelineCaseFilter === "all"
-        ? trackBase
-        : trackBase.filter((item) => item.caseId === state.timelineCaseFilter);
-
+    const filtered = state.timelineCaseFilter === "all" ? trackBase : trackBase.filter(item => item.caseId === state.timelineCaseFilter);
+    els.timelineStatus.textContent = filtered.length === 1 ? "תחנה אחת" : `${formatNumber(filtered.length)} תחנות`;
     if (filtered.length === 0) {
       els.homeTimelineVertical.innerHTML = `
         <div class="v-tl-empty">
@@ -409,31 +438,26 @@
 
     const nodesHtml = filtered
       .map((item) => {
-        const trackTag =
-          item.track === "events" ? `מאורע בפרשה · ${item.kindLabel}` : `הליך משפטי · ${item.kindLabel}`;
         const bulletsHtml = (item.bullets || [])
           .map((b) => `<li>${escapeHtml(b)}</li>`)
           .join("");
         const openAttr = state.timelineAllExpanded ? " open" : "";
         return `
-          <article class="v-tl-node is-tone-${escapeHtml(item.tone)} is-track-${escapeHtml(item.track)}">
-            <div class="v-tl-marker" aria-hidden="true"><span class="v-tl-marker-dot"></span></div>
+          <li class="v-tl-node" data-event-id="${escapeHtml(item.id)}">
             <details class="v-tl-details"${openAttr}>
               <summary class="v-tl-summary">
-                <div class="v-tl-summary-main">
-                  <div class="v-tl-meta-row">
-                    <span class="v-tl-date mono-num">${escapeHtml(item.date)}</span>
-                    <span class="v-tl-case-badge is-${escapeHtml(item.tone)}">${escapeHtml(item.caseTag)}</span>
-                    <span class="v-tl-kind-badge">${escapeHtml(trackTag)}</span>
-                  </div>
-                  <h3 class="v-tl-title">${escapeHtml(item.title)}</h3>
-                  <p class="v-tl-teaser">${escapeHtml(item.teaser)}</p>
-                </div>
-                <span class="v-tl-expand-pill" aria-hidden="true">
-                  <span class="v-tl-expand-text-closed">הרחבה קצרה</span>
-                  <span class="v-tl-expand-text-open">סגירה</span>
-                  <span class="v-tl-chevron"></span>
+                <span class="v-tl-date">${timelineDateStamp(item.date)}</span>
+                <span class="v-tl-marker" aria-hidden="true"></span>
+                <span class="v-tl-summary-main">
+                  <span class="v-tl-meta-row">
+                    <span class="v-tl-case">${escapeHtml(item.caseTag)}</span>
+                    <span>${escapeHtml(item.kindLabel)}</span>
+                    ${state.timelineTrack === "both" ? `<span>${timelineTracks[item.track].title}</span>` : ""}
+                  </span>
+                  <strong class="v-tl-title">${escapeHtml(item.title)}</strong>
+                  <span class="v-tl-teaser">${escapeHtml(item.teaser)}</span>
                 </span>
+                <span class="v-tl-chevron" aria-hidden="true"></span>
               </summary>
               <div class="v-tl-body">
                 <ul class="v-tl-bullets">${bulletsHtml}</ul>
@@ -443,11 +467,11 @@
                 </div>
                 <div class="v-tl-actions">
                   <a href="#doc/${escapeHtml(item.docId)}" class="cite-chip" data-doc-id="${escapeHtml(item.docId)}">${escapeHtml(item.docLabel || "למסמך המקור")}</a>
-                  <button type="button" class="btn btn-secondary btn-sm" data-open-case="${escapeHtml(item.caseId)}">להעמקה בתיק ומרכיביו</button>
+                  <a href="#cases/${escapeHtml(item.caseId)}" class="btn btn-secondary btn-sm" data-open-case="${escapeHtml(item.caseId)}">לניתוח התיק</a>
                 </div>
               </div>
             </details>
-          </article>
+          </li>
         `;
       })
       .join("");
@@ -463,7 +487,7 @@
         `
         : "";
 
-    els.homeTimelineVertical.innerHTML = nodesHtml + footerCta;
+    els.homeTimelineVertical.innerHTML = `<ol class="v-tl-list" aria-label="תחנות לפי סדר כרונולוגי">${nodesHtml}</ol>` + footerCta;
     syncTimelineToggleBtn();
   }
 
@@ -837,7 +861,7 @@
     els.casePrecedentsContainer.innerHTML = `
       <div class="case-cast-header">
         <strong class="heading-with-icon" style="gap:0.45rem;">
-          <img class="heading-inline-icon" src="./assets/images/icons/icon-scales-seal.webp?v=prec2" alt="" width="24" height="24" loading="lazy" />
+          <img class="heading-inline-icon" src="./assets/images/icons/icon-scales-seal.webp?v=engraved" alt="" width="24" height="24" loading="lazy" />
           <span>אדני הפסיקה והתקדימים המנחים בתיק זה (<span class="mono-num">${precs.length}</span>)</span>
         </strong>
         <span>הלכות בית המשפט העליון והערכאות הקודמות והיישום הדו-צדדי שלהן על הראיות בתיק.</span>
@@ -1548,7 +1572,7 @@
   /* ========================================================================
      Routing & Global Events
      ======================================================================== */
-  function handleHash() {
+  function handleHash(event) {
     const locationHash = window.location.hash || "#home";
     const rawHash = locationHash.startsWith("#archive") ? locationHash : decodeURIComponent(locationHash);
     if (rawHash.startsWith("#doc/")) {
@@ -1582,10 +1606,13 @@
     }
 
     if (rawHash === "#timelines" || rawHash.startsWith("#timelines/")) {
+      // The modal sits above the live chronology. Keep its open entry and reading position on return.
+      if (state.activeView === "timelines" && rawHash === state.lastNonDocHash &&
+          event?.oldURL && new URL(event.oldURL).hash.startsWith("#doc/")) return;
       const sub = rawHash.split("/")[1];
-      if (sub === "events" || sub === "legal" || sub === "both") {
-        state.timelineTrack = sub;
-      }
+      const track = Object.hasOwn(timelineTracks, sub) ? sub : "events";
+      if (state.timelineTrack !== track) state.timelineAllExpanded = false;
+      state.timelineTrack = track;
       navigateToView("timelines", {
         updateHash: false,
         hashOverride: sub ? `#timelines/${state.timelineTrack}` : "#timelines",
@@ -1716,21 +1743,13 @@
         const shouldScroll = tlTrackBtn.getAttribute("data-tl-scroll") === "true";
         state.timelineTrack = nextTrack;
         state.timelineAllExpanded = false;
-        const tlData = window.TRIAL_TIMELINES;
-        if (tlData && state.timelineCaseFilter !== "all") {
-          const trackItems =
-            nextTrack === "events"
-              ? tlData.events || []
-              : nextTrack === "legal"
-              ? tlData.legal || []
-              : [...(tlData.events || []), ...(tlData.legal || [])];
-          if (!trackItems.some((item) => item.caseId === state.timelineCaseFilter)) {
-            state.timelineCaseFilter = "all";
-          }
-        }
         renderHomeTimeline();
+        const nextHash = `#timelines/${nextTrack}`;
+        if (location.hash !== nextHash) history.pushState(null, "", nextHash);
+        state.lastNonDocHash = nextHash;
         if (shouldScroll) {
-          (document.getElementById("timeline-track-bar") || document.getElementById("timelines-heading"))?.scrollIntoView({ behavior: "smooth", block: "start" });
+          els.timelineTrackBar.querySelector(".is-active")?.focus({ preventScroll: true });
+          els.timelineTrackBar.scrollIntoView({ block: "start", behavior: "instant" });
         }
         return;
       }
@@ -1776,6 +1795,7 @@
       if (citeLink) {
         if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
         e.preventDefault();
+        if (citeLink.closest(".v-tl-actions")) citeLink.focus({ preventScroll: true });
         openDocument(citeLink.getAttribute("data-doc-id"), true);
         return;
       }
@@ -1817,6 +1837,12 @@
       },
       { capture: true }
     );
+
+    els.timelineCaseSelect.addEventListener("change", () => {
+      state.timelineCaseFilter = els.timelineCaseSelect.value;
+      state.timelineAllExpanded = false;
+      renderHomeTimeline();
+    });
 
     if (els.tlToggleAllBtn && els.homeTimelineVertical) {
       els.tlToggleAllBtn.addEventListener("click", () => {
@@ -2023,6 +2049,8 @@
     els.homeInfographicsGrid = $("home-infographics-grid");
     els.timelineTrackBar = $("timeline-track-bar");
     els.timelineCasePills = $("timeline-case-pills");
+    els.timelineCaseSelect = $("timeline-case-select");
+    els.timelineStatus = $("timeline-status");
     els.tlToggleAllBtn = $("tl-toggle-all-btn");
     els.homeTimelineVertical = $("home-timeline-vertical");
 

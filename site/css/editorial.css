@@ -41,7 +41,7 @@
 #view-home .container { max-width: 1200px; }
 
 .masthead-inner { min-height: 70px; }
-.masthead .brand-seal-img { width: 38px; height: 38px; }
+.masthead .brand-seal-img { width: 40px; height: 40px; }
 .masthead .brand-text { gap: 2px; }
 .masthead .brand-title { color: #fff; font-size: 1.32rem; line-height: 1.13; }
 .masthead .brand-case { font-size: .78rem; color: #d2dce3; font-weight: 500; }
@@ -301,7 +301,7 @@ button[aria-expanded="true"] .nav-chevron { transform: translateY(2px) rotate(13
   .masthead-inner { min-height: 56px; }
   .masthead .brand-title { font-size: 1.04rem; }
   .masthead .brand-case { font-size: .74rem; }
-  .masthead .brand-seal-img { width: 31px; height: 31px; }
+  .masthead .brand-seal-img { width: 34px; height: 34px; }
   .masthead #theme-toggle { min-height: 44px; }
   .editorial-hero-grid { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; padding-block: 1.6rem 1.15rem; }
   .editorial-docket { font-size: .81rem; margin-bottom: .5rem; }
