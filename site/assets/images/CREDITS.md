@@ -109,3 +109,7 @@
 ## Case card illustrations
 
 ImageGen created the four editorial illustrations in `case-illustrations.webp` for the archive homepage. The panels depict telecommunications, recorded conversations, gifts, and sentencing.
+
+## Section header illustrations
+
+ImageGen created the four engravings in `section-engravings.webp` for this archive. A calendar and watch accompany the timelines, a witness chair marks the people directory, two magnifiers introduce the model comparison, and a card catalog marks the sources and downloads.

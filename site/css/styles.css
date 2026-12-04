@@ -30,6 +30,8 @@
 
   --rule-hairline: #DAE2EE;
   --rule-strong: #B3C1D4;
+  --editorial-rule-ink: #4f626f;
+  --editorial-rule-on-navy: #95a8b5;
 
   --acquittal-ink: #135D43;
   --acquittal-bg: #E5F5EE;
@@ -71,6 +73,7 @@
 
   --rule-hairline: #243349;
   --rule-strong: #374B68;
+  --editorial-rule-ink: #91a5b5;
 
   --acquittal-ink: #6FE0B7;
   --acquittal-bg: #112D24;
@@ -192,7 +195,7 @@ a:hover {
   z-index: 91;
   background: var(--chamber-deep);
   color: var(--chamber-ink);
-  border-top: 3px solid var(--seal-gold);
+  border-top: 3px double var(--editorial-rule-on-navy);
   border-bottom: 1px solid rgba(182, 197, 220, 0.16);
 }
 
@@ -1001,7 +1004,7 @@ a:hover {
   padding: 1.15rem 1.35rem;
   background: var(--surface-pure);
   border: 1px solid var(--rule-hairline);
-  border-inline-start: 4px solid var(--seal-gold);
+  border-inline-start: 3px double var(--editorial-rule-ink);
   border-radius: var(--radius-sharp);
   box-shadow: 0 2px 8px rgba(16, 26, 43, 0.04);
 }
@@ -1135,7 +1138,7 @@ a:hover {
   padding: 1rem 1.25rem;
   background: var(--seal-bronze-soft);
   border: 1px solid var(--rule-hairline);
-  border-inline-start: 4px solid var(--seal-bronze);
+  border-inline-start: 3px double var(--editorial-rule-ink);
   border-radius: var(--radius-sharp);
   font-size: 0.93rem;
   color: var(--ink-body);
@@ -1352,8 +1355,8 @@ a:hover {
   margin: 0 0 0.9rem;
   padding: 0.62rem 0.85rem;
   background: var(--seal-bronze-soft);
-  border: 1px solid color-mix(in srgb, var(--seal-bronze) 30%, transparent);
-  border-inline-start: 3px solid var(--seal-bronze);
+  border: 1px solid var(--rule-hairline);
+  border-inline-start: 3px double var(--editorial-rule-ink);
   border-radius: var(--radius-sharp);
   font-size: 0.83rem;
   line-height: 1.5;
@@ -1764,7 +1767,7 @@ a:hover {
 
 .tl-track-btn.is-active {
   border-color: var(--docket-cobalt);
-  border-top-color: var(--seal-gold);
+  border-top: 3px double var(--editorial-rule-ink);
   background: color-mix(in srgb, var(--docket-cobalt) 6%, var(--surface-pure));
   box-shadow: 0 3px 12px rgba(16, 26, 43, 0.08);
 }
@@ -1879,9 +1882,8 @@ a:hover {
   inset-inline-start: 20px;
   top: 14px;
   bottom: 14px;
-  width: 4px;
-  border-radius: 99px;
-  background: linear-gradient(180deg, var(--seal-gold) 0%, var(--docket-cobalt) 55%, var(--seal-bronze) 100%);
+  width: 3px;
+  border-inline-start: 3px double var(--editorial-rule-ink);
 }
 
 .v-tl-node {
@@ -2252,51 +2254,80 @@ a:hover {
    ========================================================================== */
 
 .view-banner {
-  background: linear-gradient(135deg, #101A2B 0%, #182843 100%);
-  color: #FFFFFF;
-  border-bottom: 3px solid var(--seal-gold);
-  padding-block: 1.85rem;
-  margin-bottom: 2rem;
+  background: var(--editorial-paper);
+  color: var(--editorial-ink);
+  border-block-end: 3px double var(--editorial-rule-ink);
+  padding-block: clamp(1.25rem, 3vw, 2.75rem);
+  margin-block-end: 1.6rem;
 }
 
 .view-banner-grid {
   display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  gap: 1.75rem;
+  grid-template-columns: minmax(0, 1fr) clamp(13rem, 23vw, 20rem);
+  grid-template-areas:
+    "title art"
+    "description art";
   align-items: center;
+  column-gap: clamp(1.5rem, 5vw, 5rem);
+  row-gap: .65rem;
 }
 
 .view-banner-title {
-  margin: 0 0 0.55rem;
-  font-family: var(--font-serif);
-  font-size: clamp(1.65rem, 2.5vw, 2.25rem);
-  font-weight: 900;
-  color: #FFFFFF;
+  grid-area: title;
+  align-self: end;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(1.65rem, 3vw, 2.65rem);
+  line-height: 1.22;
+  font-weight: 750;
   text-wrap: balance;
 }
 
+.view-banner-title bdi { white-space: nowrap; }
+
 .view-banner-desc {
+  grid-area: description;
+  align-self: start;
   margin: 0;
-  color: var(--chamber-muted);
-  font-size: 0.98rem;
-  max-width: 66ch;
+  color: var(--editorial-secondary);
+  font-size: 1rem;
+  line-height: 1.65;
+  max-inline-size: 68ch;
 }
 
 .view-banner-art {
-  border: 1px solid rgba(212, 175, 106, 0.4);
-  border-radius: var(--radius-sharp);
-  overflow: hidden;
-  aspect-ratio: 16 / 9;
-  max-height: 190px;
-  justify-self: end;
-  width: 100%;
-  background: var(--chamber-deep);
+  grid-area: art;
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 3 / 2;
+  border-radius: 3px;
+  background: #f4eee5 url("../assets/images/section-engravings.webp") no-repeat;
+  background-size: 200% 200%;
 }
 
-.view-banner-art img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+#view-timelines .view-banner-art { background-position: left top; }
+#view-figures .view-banner-art { background-position: right top; }
+#view-dual-lens .view-banner-art { background-position: left bottom; }
+#view-transparency .view-banner-art { background-position: right bottom; }
+
+@media (max-width: 600px) {
+  .view-banner {
+    padding-block: 1rem 1.25rem;
+    margin-block-end: 1.25rem;
+  }
+
+  .view-banner-grid {
+    grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 23vw, 7rem);
+    grid-template-areas:
+      "title art"
+      "description description";
+    column-gap: .8rem;
+  }
+
+  .view-banner-title {
+    align-self: center;
+    font-size: clamp(1.3rem, 5.2vw, 1.75rem);
+  }
 }
 
 /* ==========================================================================
@@ -2331,8 +2362,8 @@ a:hover {
 .case-tab-btn.is-active {
   background: var(--chamber-deep);
   color: #FFFFFF;
-  border-color: var(--seal-gold);
-  border-inline-start: 4px solid var(--seal-gold);
+  border-color: var(--editorial-rule-on-navy);
+  border-inline-start: 4px double var(--editorial-rule-on-navy);
 }
 
 .case-tab-title {
@@ -2780,7 +2811,7 @@ a:hover {
   padding: 0.9rem 1rem;
   background: var(--surface-elevated);
   border: 1px solid var(--rule-hairline);
-  border-inline-start: 3px solid var(--seal-bronze);
+  border-inline-start: 3px double var(--editorial-rule-ink);
   border-radius: var(--radius-sharp);
 }
 
@@ -2846,8 +2877,8 @@ a:hover {
   margin-top: 0.7rem;
   padding: 0.55rem 0.78rem;
   background: var(--seal-bronze-soft);
-  border: 1px solid color-mix(in srgb, var(--seal-bronze) 30%, transparent);
-  border-inline-start: 3px solid var(--seal-bronze);
+  border: 1px solid var(--rule-hairline);
+  border-inline-start: 3px double var(--editorial-rule-ink);
   border-radius: var(--radius-chip);
   font-size: 0.82rem;
   line-height: 1.5;
@@ -2947,7 +2978,7 @@ a:hover {
 .bench-judge-card {
   background: var(--surface-pure);
   border: 1px solid var(--rule-hairline);
-  border-top: 3px solid var(--seal-gold);
+  border-top: 3px double var(--editorial-rule-ink);
   border-radius: var(--radius-sharp);
   padding: 0.85rem 0.95rem;
   display: flex;
@@ -3149,7 +3180,7 @@ a:hover {
   color: var(--ink-chamber);
   margin: 2rem 0 0.75rem;
   padding-bottom: 0.35rem;
-  border-bottom: 1.5px solid var(--seal-bronze);
+  border-bottom: 3px double var(--editorial-rule-ink);
   scroll-margin-top: 84px;
 }
 
@@ -3176,7 +3207,7 @@ a:hover {
   margin: 1.25rem 0;
   padding: 0.85rem 1.1rem;
   background: var(--seal-bronze-soft);
-  border-inline-start: 3px solid var(--seal-bronze);
+  border-inline-start: 3px double var(--editorial-rule-ink);
   border-radius: 3px;
   font-size: 0.96em;
   color: var(--ink-chamber);
@@ -3691,7 +3722,7 @@ a:hover {
   padding-block: 2rem 2.75rem;
   background: var(--chamber-deep);
   color: var(--chamber-muted);
-  border-top: 2px solid var(--seal-bronze);
+  border-top: 3px double var(--editorial-rule-on-navy);
   font-size: 0.88rem;
 }
 
@@ -3779,7 +3810,6 @@ a:hover {
 
 @media (max-width: 1024px) {
   .hero-grid,
-  .view-banner-grid,
   .case-hero-panel {
     grid-template-columns: 1fr;
   }

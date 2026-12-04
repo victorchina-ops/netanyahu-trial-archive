@@ -43,7 +43,7 @@
   padding: clamp(1.05rem, 2.5vw, 2rem);
   margin-block-end: 1.5rem;
   border: 1px solid var(--rule-hairline);
-  border-block-start: 3px solid var(--seal-gold);
+  border-block-start: 3px double var(--editorial-rule-ink);
   border-radius: var(--radius-sharp);
   background: var(--surface-pure);
 }
