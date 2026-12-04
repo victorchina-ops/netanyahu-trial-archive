@@ -1730,7 +1730,7 @@ a:hover {
   background: var(--editorial-page);
   color: var(--editorial-ink);
   border: 1px solid var(--editorial-rule);
-  border-block-end: 3px double transparent;
+  border-block-end: 3px double var(--editorial-rule);
   border-radius: 2px;
   text-align: start;
   cursor: pointer;

@@ -1707,7 +1707,7 @@
         } else if (target === "verdict") {
           navigateToView(target, { onAfterUpdate: () => renderVerdict("verdict_hakraa") });
         } else if (target === "timelines") {
-          navigateToView(target, { onAfterUpdate: renderHomeTimeline });
+          navigateToView(target, { hashOverride: `#timelines/${state.timelineTrack}`, onAfterUpdate: renderHomeTimeline });
         } else if (target === "figures") {
           navigateToView(target, { onAfterUpdate: renderHomeFigures });
         } else {
