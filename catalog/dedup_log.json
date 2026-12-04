@@ -1,0 +1,1262 @@
+[
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1033",
+    "removed": "sb_ugc_965",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_965.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1274",
+    "removed": "tg_1751",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1751_a1ac7042_cc31_497c_8dbc_081298d84dfc_286047f277010000090037f69e119696.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1328",
+    "removed": "tg_1822",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1822_305c8f41_1a67_4e02_8153_77e15110718c_0529d16778010000090037f69e59df79.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1373",
+    "removed": "tg_1862",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1862_8cc0a085_161b_457b_8761_5e30541b3df3_50ac8c713e7d44c39abc8c1366cdeb3a.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1392",
+    "removed": "tg_1870",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1870_9b05aa13_1509_43de_9294_9a3bcc02180d_cf0ad8ad8ff3495aae6a657288854cb3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1401",
+    "removed": "tg_1879",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1879_de742bf3_c0fd_425d_9157_e36a34fda393_0564777844764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1415",
+    "removed": "tg_1886",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1886_eb98c17e_9226_400e_afa3_acfe83ca45d2_6abb786bafc24cc0b63d55579c311845.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1423",
+    "removed": "tg_1898",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1898_a4e280e7_49ed_4a3b_9ea6_1ad2b919144d_0564778f44764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1426",
+    "removed": "tg_1900",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1900_8e250da4_6653_4cff_a399_2dcf4355c9fd_ecd2446218a34a2499bdb85fe285925b.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1442",
+    "removed": "tg_1909",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1909_d9e2abe7_508d_45ca_a70b_8c44c0da6ae7_b292a608b08a4cb2aa72bf58ec8c9bc9.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1526",
+    "removed": "tg_1974",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1974_893a4378_a56c_42b1_bf0d_6917f1fa6984_0564783d44764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1563",
+    "removed": "tg_1992",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1992_45de8fb0_d687_421d_94f0_1f8055bea367_7739ffd62b64431ba9d830b1a9968f4c.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1607",
+    "removed": "tg_2031",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2031_6396665d_866e_478a_b8cf_a4b5b22f1aa3_1aee1d2e2f6e4501b7bd1dd1c51f00ba.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1608",
+    "removed": "tg_2032",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2032_ef36e817_8db1_424b_90e2_c95fe8564347_0564789444764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1609",
+    "removed": "tg_2021",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2021_93548ee8_c964_4bf0_bfa1_ce47ca27915f_0564788044764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1610",
+    "removed": "tg_2015",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2015_d3c73ceb_e83f_4a9f_9d8a_26675cf38424_0564786944764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1611",
+    "removed": "tg_2016",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2016_92d8ec38_295f_4aea_abad_01ebabd6ad0e_0564787144764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1619",
+    "removed": "tg_2037",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2037_acc5cf93_3e29_4efe_b72e_3dc88f5ce552_0564789a44764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1637",
+    "removed": "tg_2055",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2055_3a9b05b4_386e_4038_9710_c7ba7683f0a1_056cc40744764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1680",
+    "removed": "tg_2066",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2066_f62c51cf_5d1b_4e98_8110_ff7e84841ae6_056cc40b44764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1681",
+    "removed": "tg_2068",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2068_d545b902_18d9_45c5_912c_9275f7d3ab69_056cc41444764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1688",
+    "removed": "tg_2074",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2074_a6fd028e_0770_41b1_9fbe_236363be3f50_056cc41c44764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1691",
+    "removed": "tg_2077",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2077_3060308f_1c11_496b_bdc5_676ac57ae578_056cc42244764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1705",
+    "removed": "tg_2091",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2091_6133d328_6b91_4102_b25c_283dadc199d5_056cc42444764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1955",
+    "removed": "tg_2271",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2271_0552291f_36f1_4845_a283_886b3b590252_057072fe44764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_1956",
+    "removed": "tg_2270",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2270_36374ec0_6890_4f76_b46f_4b8582360bdd_057072f444764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2003",
+    "removed": "tg_2296",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2296_fcf68c1e_5962_415c_ba3f_0a97300f7303_0570732144764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2004",
+    "removed": "tg_2297",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2297_ab7f1e6a_88a7_4c00_8086_2b7675bdf7cf_0570734544764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2005",
+    "removed": "tg_2298",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2298_ae7f4997_43d7_40f5_8f40_9bb82dd7514c_0570735544764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2018",
+    "removed": "tg_2329",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2329_ac9deda8_1feb_4ba1_8ba4_a4172e632faa_0570736944764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2019",
+    "removed": "tg_2332",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2332_bcf14281_1fdd_4989_b1e6_e3c297b35f59_0570737944764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2020",
+    "removed": "tg_2333",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2333_e0e3b3ae_b911_4877_9f67_7c7a98140809_0570738d44764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2036",
+    "removed": "tg_2350",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2350_7c44298f_41d5_4a07_ac3b_a9a3a2731f2d_057073ae44764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2041",
+    "removed": "tg_2354",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2354_62fbd19c_0423_4ef2_b255_14069ca5fe61_057073d444764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2060",
+    "removed": "tg_2364",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2364_a08813dd_73cb_4d74_b85b_c55c4ea52bb2_057073e244764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2092",
+    "removed": "tg_2417",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2417_8.11.21_Redacted.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2096",
+    "removed": "tg_2431",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2431_23.11.21.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2097",
+    "removed": "tg_2430",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2430_22.11.21.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2112",
+    "removed": "tg_2453",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2453_29.11.21.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2170",
+    "removed": "tg_2512",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2512_22.12.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2171",
+    "removed": "tg_2513",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2513_21.12.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2172",
+    "removed": "tg_2514",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2514_20.12.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2173",
+    "removed": "tg_2515",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2515_15.12.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2174",
+    "removed": "tg_2516",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2516_13.12.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2175",
+    "removed": "tg_2517",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2517_8.12.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2176",
+    "removed": "tg_2519",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2519_6.12.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2177",
+    "removed": "tg_2520",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2520_1.12.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2178",
+    "removed": "tg_2521",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2521_30.11.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2189",
+    "removed": "tg_2535",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2535_29.12.21.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2190",
+    "removed": "tg_2536",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2536_28.12.21.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2191",
+    "removed": "tg_2537",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2537_27.12.21.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2215",
+    "removed": "tg_2592",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2592_ce51f66f_ecb6_4ce5_8591_208c052e69d5_0580030944764f4a0300000094b92aa3.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2295",
+    "removed": "tg_2742",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2742_1.3.22.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2296",
+    "removed": "tg_2743",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2743_28.2.22.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2347",
+    "removed": "tg_2816",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2816_29.3.22.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2348",
+    "removed": "tg_2819",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2819_30.3.22.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2351",
+    "removed": "tg_2825",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2825_5.4.22.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2376",
+    "removed": "tg_2841",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2841_6.4.22.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2538",
+    "removed": "tg_3041",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_3041_5.7.22.pdf"
+  },
+  {
+    "rule": "identical_sha256",
+    "kept": "sb_ugc_2561",
+    "removed": "tg_3054",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_3054_12.7.22.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-02-08",
+      121,
+      509,
+      629
+    ],
+    "kept": "tg_1702",
+    "removed": "sb_ugc_1147",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1147.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-04-05",
+      125,
+      630,
+      754
+    ],
+    "kept": "sb_ugc_1373",
+    "removed": "sb_ugc_1375",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1375.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-04-07",
+      153,
+      896,
+      1048
+    ],
+    "kept": "sb_ugc_1401",
+    "removed": "sb_ugc_1428",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1428.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-04-07",
+      153,
+      896,
+      1048
+    ],
+    "kept": "sb_ugc_1401",
+    "removed": "sb_ugc_1450",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1450.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-04-12",
+      147,
+      1049,
+      1195
+    ],
+    "kept": "sb_ugc_1415",
+    "removed": "sb_ugc_1427",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1427.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-04-12",
+      147,
+      1049,
+      1195
+    ],
+    "kept": "sb_ugc_1415",
+    "removed": "sb_ugc_1452",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1452.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-04-13",
+      69,
+      1196,
+      1264
+    ],
+    "kept": "sb_ugc_1423",
+    "removed": "sb_ugc_1429",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1429.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-04-13",
+      69,
+      1196,
+      1264
+    ],
+    "kept": "sb_ugc_1423",
+    "removed": "sb_ugc_1451",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1451.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-04-20",
+      77,
+      1354,
+      1430
+    ],
+    "kept": "sb_ugc_1442",
+    "removed": "sb_ugc_1453",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1453.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-05-05",
+      164,
+      1643,
+      1806
+    ],
+    "kept": "tg_1948",
+    "removed": "sb_ugc_1519",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1519.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-05-10",
+      79,
+      1807,
+      1885
+    ],
+    "kept": "tg_1970",
+    "removed": "sb_ugc_1520",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1520.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-05-04",
+      183,
+      1460,
+      1642
+    ],
+    "kept": "tg_1941",
+    "removed": "sb_ugc_1521",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1521.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-05-12",
+      98,
+      2000,
+      2097
+    ],
+    "kept": "tg_1976",
+    "removed": "sb_ugc_1565",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1565.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-05-19",
+      168,
+      2261,
+      2428
+    ],
+    "kept": "tg_2000",
+    "removed": "sb_ugc_1587",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1587.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-06-07",
+      168,
+      3339,
+      3506
+    ],
+    "kept": "sb_ugc_1637",
+    "removed": "sb_ugc_1678",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1678.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-09-14",
+      129,
+      4317,
+      4445
+    ],
+    "kept": "sb_ugc_1955",
+    "removed": "sb_ugc_1965",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1965.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-09-13",
+      166,
+      4151,
+      4316
+    ],
+    "kept": "sb_ugc_1956",
+    "removed": "sb_ugc_1966",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_1966.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-10-26",
+      126,
+      6337,
+      6462
+    ],
+    "kept": "tg_2377",
+    "removed": "sb_ugc_2067",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_2067.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-10-27",
+      175,
+      6462,
+      6636
+    ],
+    "kept": "tg_2378",
+    "removed": "sb_ugc_2068",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_2068.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-11-01",
+      144,
+      6637,
+      6780
+    ],
+    "kept": "tg_2414",
+    "removed": "sb_ugc_2089",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_2089.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-11-02",
+      197,
+      6781,
+      6977
+    ],
+    "kept": "tg_2415",
+    "removed": "sb_ugc_2090",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_2090.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-11-03",
+      45,
+      6978,
+      7022
+    ],
+    "kept": "tg_2416",
+    "removed": "sb_ugc_2091",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_2091.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2021-11-24",
+      79,
+      7321,
+      7399
+    ],
+    "kept": "tg_2437",
+    "removed": "sb_ugc_2104",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_2104.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2022-07-11",
+      94,
+      16524,
+      16617
+    ],
+    "kept": "tg_3035",
+    "removed": "sb_ugc_2532",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_2532.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2022-07-06",
+      139,
+      16385,
+      16523
+    ],
+    "kept": "tg_3042",
+    "removed": "sb_ugc_2539",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_2539.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2022-07-04",
+      205,
+      16018,
+      16222
+    ],
+    "kept": "tg_3043",
+    "removed": "sb_ugc_2540",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_2540.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2022-07-18",
+      214,
+      1,
+      214
+    ],
+    "kept": "tg_3065",
+    "removed": "sb_ugc_2571",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_2571.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2024-01-02",
+      162,
+      33889,
+      34050
+    ],
+    "kept": "tg_4590",
+    "removed": "sb_ugc_3535",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_3535.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2024-01-01",
+      77,
+      1,
+      77
+    ],
+    "kept": "tg_4591",
+    "removed": "sb_ugc_3536",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_3536.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2023-12-25",
+      106,
+      33575,
+      33680
+    ],
+    "kept": "tg_4593",
+    "removed": "sb_ugc_3538",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_3538.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2023-12-26",
+      121,
+      33681,
+      33801
+    ],
+    "kept": "tg_4592",
+    "removed": "sb_ugc_3539",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_3539.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2024-01-08",
+      170,
+      34051,
+      34220
+    ],
+    "kept": "tg_4615",
+    "removed": "sb_ugc_3548",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_3548.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2024-01-08",
+      170,
+      34051,
+      34220
+    ],
+    "kept": "tg_4615",
+    "removed": "sb_ugc_3549",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_3549.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2024-07-08",
+      99,
+      40543,
+      40641
+    ],
+    "kept": "tg_5170",
+    "removed": "sb_ugc_3798",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_3798.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2025-03-11",
+      167,
+      43581,
+      43747
+    ],
+    "kept": "tg_6250",
+    "removed": "sb_ugc_4306",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_4306.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2025-03-12",
+      121,
+      43748,
+      43868
+    ],
+    "kept": "tg_6249",
+    "removed": "sb_ugc_4307",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_4307.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2025-03-19",
+      94,
+      44038,
+      44131
+    ],
+    "kept": "tg_6313",
+    "removed": "sb_ugc_4340",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_4340.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2025-04-22",
+      22,
+      1,
+      22
+    ],
+    "kept": "tg_6466",
+    "removed": "sb_ugc_4418",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_4418.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2025-06-04",
+      161,
+      46876,
+      47036
+    ],
+    "kept": "tg_6636",
+    "removed": "sb_ugc_4491",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_4491.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2025-06-09",
+      118,
+      47037,
+      47154
+    ],
+    "kept": "tg_6682",
+    "removed": "sb_ugc_4514",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_4514.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2025-06-10",
+      116,
+      47155,
+      47270
+    ],
+    "kept": "tg_6681",
+    "removed": "sb_ugc_4515",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_4515.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2025-10-15",
+      92,
+      48684,
+      48775
+    ],
+    "kept": "tg_7103",
+    "removed": "sb_ugc_4807",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_4807.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2025-10-22",
+      190,
+      48776,
+      48965
+    ],
+    "kept": "tg_7126",
+    "removed": "sb_ugc_4817",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_4817.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2025-10-28",
+      61,
+      1,
+      61
+    ],
+    "kept": "tg_7159",
+    "removed": "sb_ugc_4831",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_4831.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2025-10-29",
+      68,
+      1,
+      68
+    ],
+    "kept": "tg_7158",
+    "removed": "sb_ugc_4832",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_4832.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-01-13",
+      156,
+      53621,
+      53776
+    ],
+    "kept": "tg_7529",
+    "removed": "sb_ugc_5003",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5003.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-01-14",
+      72,
+      53776,
+      53847
+    ],
+    "kept": "tg_7528",
+    "removed": "sb_ugc_5004",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5004.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-01-19",
+      117,
+      53848,
+      53964
+    ],
+    "kept": "tg_7559",
+    "removed": "sb_ugc_5005",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5005.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-01-20",
+      94,
+      53965,
+      54058
+    ],
+    "kept": "tg_7558",
+    "removed": "sb_ugc_5006",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5006.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-01-21",
+      124,
+      54059,
+      54182
+    ],
+    "kept": "tg_7557",
+    "removed": "sb_ugc_5007",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5007.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-01-27",
+      89,
+      54183,
+      54271
+    ],
+    "kept": "tg_7556",
+    "removed": "sb_ugc_5008",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5008.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-02-01",
+      219,
+      54272,
+      54490
+    ],
+    "kept": "tg_7555",
+    "removed": "sb_ugc_5009",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5009.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-02-24",
+      86,
+      55123,
+      55208
+    ],
+    "kept": "tg_7816",
+    "removed": "sb_ugc_5138",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5138.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-04-14",
+      16,
+      1,
+      16
+    ],
+    "kept": "tg_7849",
+    "removed": "sb_ugc_5157",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5157.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-04-19",
+      97,
+      1,
+      97
+    ],
+    "kept": "tg_7884",
+    "removed": "sb_ugc_5175",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5175.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-04-20",
+      184,
+      55629,
+      55812
+    ],
+    "kept": "tg_7883",
+    "removed": "sb_ugc_5176",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5176.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-04-26",
+      118,
+      55813,
+      55930
+    ],
+    "kept": "tg_7882",
+    "removed": "sb_ugc_5177",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5177.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-04-29",
+      111,
+      56017,
+      56127
+    ],
+    "kept": "tg_7901",
+    "removed": "sb_ugc_5181",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5181.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-07-06",
+      129,
+      1,
+      129
+    ],
+    "kept": "tg_8171",
+    "removed": "sb_ugc_5261",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5261.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-07-07",
+      67,
+      58447,
+      58513
+    ],
+    "kept": "tg_8236",
+    "removed": "sb_ugc_5288",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5288.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-07-08",
+      65,
+      58514,
+      58578
+    ],
+    "kept": "tg_8235",
+    "removed": "sb_ugc_5289",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5289.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-07-13",
+      24,
+      58676,
+      58699
+    ],
+    "kept": "tg_8234",
+    "removed": "sb_ugc_5290",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5290.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-07-14",
+      76,
+      58700,
+      58775
+    ],
+    "kept": "tg_8239",
+    "removed": "sb_ugc_5291",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5291.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-07-15",
+      80,
+      58776,
+      58855
+    ],
+    "kept": "tg_8238",
+    "removed": "sb_ugc_5292",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5292.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-07-19",
+      64,
+      58856,
+      58919
+    ],
+    "kept": "tg_8237",
+    "removed": "sb_ugc_5293",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5293.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-07-20",
+      55,
+      58920,
+      58974
+    ],
+    "kept": "tg_8249",
+    "removed": "sb_ugc_5294",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5294.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-09-22",
+      13,
+      59461,
+      59473
+    ],
+    "kept": "tg_8415",
+    "removed": "sb_ugc_5354",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5354.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-11-15",
+      48,
+      60668,
+      60715
+    ],
+    "kept": "tg_8624",
+    "removed": "sb_ugc_5402",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5402.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-11-16",
+      70,
+      60716,
+      60785
+    ],
+    "kept": "tg_8623",
+    "removed": "sb_ugc_5403",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5403.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-11-22",
+      73,
+      60836,
+      60908
+    ],
+    "kept": "tg_8648",
+    "removed": "sb_ugc_5407",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5407.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-11-23",
+      62,
+      60909,
+      60970
+    ],
+    "kept": "tg_8660",
+    "removed": "sb_ugc_5410",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5410.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-11-26",
+      71,
+      60988,
+      61058
+    ],
+    "kept": "tg_8671",
+    "removed": "sb_ugc_5418",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5418.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2026-11-29",
+      60,
+      61059,
+      61118
+    ],
+    "kept": "tg_8670",
+    "removed": "sb_ugc_5419",
+    "removed_path": "d:\\netanyahu_trails\\staging_site_b\\ugc_5419.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2024-03-26",
+      155,
+      38520,
+      38674
+    ],
+    "kept": "tg_4854",
+    "removed": "tg_4939",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_4939_26.3.24.pdf"
+  },
+  {
+    "rule": "identical_protocol_signature",
+    "signature": [
+      "2024-03-27",
+      176,
+      1,
+      176
+    ],
+    "kept": "tg_4855",
+    "removed": "tg_4940",
+    "removed_path": "d:\\netanyahu_trails\\staging_telegram\\tg_4940_27.3.24.pdf"
+  }
+]

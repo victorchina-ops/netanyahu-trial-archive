@@ -1,0 +1,76 @@
+{
+  "case": "ת\"פ 67104-01-20 - מדינת ישראל נ' בנימין נתניהו ואח'",
+  "cutoff_date": "2026-12-03",
+  "total_files": 784,
+  "total_bytes": 1275055272,
+  "total_mb": 1215.99,
+  "total_gb": 1.187,
+  "releases": [
+    {
+      "tag": "pdfs-01-pleadings",
+      "category": "01_pleadings",
+      "title_he": "כתבי טענות ובקשות - קבצי PDF רשמיים",
+      "label_he": "כתבי טענות ובקשות",
+      "file_count": 218,
+      "total_bytes": 384503277,
+      "total_mb": 366.69,
+      "max_file_bytes": 22662791,
+      "max_file_mb": 21.61
+    },
+    {
+      "tag": "pdfs-02-district-decisions",
+      "category": "02_district_decisions",
+      "title_he": "החלטות בית המשפט המחוזי - קבצי PDF רשמיים",
+      "label_he": "החלטות בית המשפט המחוזי",
+      "file_count": 88,
+      "total_bytes": 71090546,
+      "total_mb": 67.8,
+      "max_file_bytes": 2715516,
+      "max_file_mb": 2.59
+    },
+    {
+      "tag": "pdfs-03-supreme-decisions",
+      "category": "03_supreme_decisions",
+      "title_he": "החלטות בית המשפט העליון - קבצי PDF רשמיים",
+      "label_he": "החלטות בית המשפט העליון",
+      "file_count": 14,
+      "total_bytes": 11870911,
+      "total_mb": 11.32,
+      "max_file_bytes": 4632114,
+      "max_file_mb": 4.42
+    },
+    {
+      "tag": "pdfs-04-protocols-summary",
+      "category": "04_protocols_summary",
+      "title_he": "פרוטוקולים מסכמים - קבצי PDF רשמיים",
+      "label_he": "פרוטוקולים מסכמים",
+      "file_count": 5,
+      "total_bytes": 3479604,
+      "total_mb": 3.32,
+      "max_file_bytes": 1795713,
+      "max_file_mb": 1.71
+    },
+    {
+      "tag": "pdfs-05-protocols-verbatim",
+      "category": "05_protocols_verbatim",
+      "title_he": "תמלילי פרוטוקול מוקלט - קבצי PDF רשמיים",
+      "label_he": "תמלילי פרוטוקול מוקלט",
+      "file_count": 455,
+      "total_bytes": 801070502,
+      "total_mb": 763.96,
+      "max_file_bytes": 10523514,
+      "max_file_mb": 10.04
+    },
+    {
+      "tag": "pdfs-06-official-exhibits",
+      "category": "06_official_exhibits",
+      "title_he": "מוצגים ונספחים רשמיים - קבצי PDF רשמיים",
+      "label_he": "מוצגים ונספחים רשמיים",
+      "file_count": 4,
+      "total_bytes": 3040432,
+      "total_mb": 2.9,
+      "max_file_bytes": 1472467,
+      "max_file_mb": 1.4
+    }
+  ]
+}

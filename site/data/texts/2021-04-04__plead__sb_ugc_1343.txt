@@ -1,0 +1,101 @@
+=== DOC_ID: 2021-04-04__plead__sb_ugc_1343 | DATE: 2021-04-04 | CATEGORY: 01_pleadings | TITLE: בקשה בתיק ===
+=== PDF_PAGE=1 PROTO_PAGE=? ===
+[L0001] 1
+[L0002] aviad@mateh.org
+[L0003] 1
+[L0004] da-tlv-finance@justice.gov.il
+[L0005] 2
+[L0006] info@bzlaw.co.il
+[L0007] office@har.law
+[L0008] 3
+[L0009] office@cylaw.co.il
+[L0010] 4
+[L0011] office@cylaw.co.il
+[L0012] 5
+[L0013] main@snlawyers.co.il
+=== PDF_PAGE=2 PROTO_PAGE=? ===
+[L0014] 2
+[L0015] 1
+[L0016] .
+[L0017] 2
+[L0018] 3
+[L0019] 4
+[L0020] 5
+[L0021] 6
+[L0022] 7
+[L0023] 8
+[L0024] 9
+[L0025] 10
+[L0026] 1
+[L0027] https://www.makorrishon.co.il/news/yoman/179247
+=== PDF_PAGE=3 PROTO_PAGE=? ===
+[L0028] 3
+[L0029] 11
+[L0030] 12
+[L0031] 13
+[L0032] 14
+[L0033] 15
+[L0034] 16
+[L0035] 17
+[L0036] 18
+[L0037] 19
+[L0038] 20
+[L0039] 21
+=== PDF_PAGE=4 PROTO_PAGE=? ===
+[L0040] 4
+[L0041] 22
+[L0042] 23
+[L0043] 24
+=== PDF_PAGE=5 PROTO_PAGE=? ===
+[L0044] 5
+[L0045] 25
+[L0046] 26
+[L0047] 27
+[L0048] 28
+[L0049] 29
+[L0050] 30
+[L0051] .
+[L0052] 31
+[L0053] 32
+[L0054] 2
+[L0055] ,
+[L0056] .
+[L0057] 2
+[L0058] https://www.gov.il
+=== PDF_PAGE=6 PROTO_PAGE=? ===
+[L0059] 6
+[L0060] . 11
+[L0061] .
+[L0062] .
+[L0063] ?
+[L0064] ?
+[L0065] 33
+[L0066] (
+[L0067] [,
+[L0068] .
+=== PDF_PAGE=7 PROTO_PAGE=? ===
+[L0069] 7
+[L0070] 10
+[L0071] ,
+[L0072] .
+[L0073] 34
+=== PDF_PAGE=8 PROTO_PAGE=? ===
+[L0074] 8
+=== PDF_PAGE=9 PROTO_PAGE=? ===
+[L0075] 9
+[L0076] 35
+[L0077] 36
+[L0078] 37
+[L0079] 38
+[L0080] 39
+[L0081] 40
+[L0082] 41
+[L0083] 42
+[L0084] 43
+[L0085] 44
+[L0086] 45
+=== PDF_PAGE=10 PROTO_PAGE=? ===
+[L0087] 10
+[L0088] 46
+[L0089] 47
+[L0090] 48

@@ -1,0 +1,22 @@
+=== DOC_ID: 2020-12-20__plead__sb_ugc_873 | DATE: 2020-12-20 | CATEGORY: 01_pleadings | TITLE: בקשה בתיק ===
+=== PDF_PAGE=1 PROTO_PAGE=? ===
+=== PDF_PAGE=2 PROTO_PAGE=? ===
+=== PDF_PAGE=3 PROTO_PAGE=? ===
+=== PDF_PAGE=4 PROTO_PAGE=? ===
+=== PDF_PAGE=5 PROTO_PAGE=? ===
+=== PDF_PAGE=6 PROTO_PAGE=? ===
+=== PDF_PAGE=7 PROTO_PAGE=? ===
+=== PDF_PAGE=8 PROTO_PAGE=? ===
+[L0001] 6133302
+[L0002] 33438
+[L0003] 073-3736000
+[L0004] 03-5163093
+[L0005] DA-TLV-
+[L0006] finance@justice.gov.il
+=== PDF_PAGE=9 PROTO_PAGE=? ===
+[L0007] 6133302
+[L0008] 33438
+[L0009] 073-3736000
+[L0010] 03-5163093
+[L0011] DA-TLV-
+[L0012] finance@justice.gov.il

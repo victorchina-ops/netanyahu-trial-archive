@@ -1,0 +1,3908 @@
+{
+  "dec_21": {
+    "key": "dec_21",
+    "id": "21",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-21.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_21.pdf",
+    "size": 2588643,
+    "step": 76
+  },
+  "dec_26": {
+    "key": "dec_26",
+    "id": "26",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-26.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_26.pdf",
+    "size": 2588643,
+    "step": 76
+  },
+  "dec_65": {
+    "key": "dec_65",
+    "id": "65",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-65.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_65.pdf",
+    "size": 2588643,
+    "step": 76
+  },
+  "dec_93": {
+    "key": "dec_93",
+    "id": "93",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-93.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_93.pdf",
+    "size": 2588643,
+    "step": 76
+  },
+  "dec_100": {
+    "key": "dec_100",
+    "id": "100",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-100.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_100.pdf",
+    "size": 2641613,
+    "step": 76
+  },
+  "dec_115": {
+    "key": "dec_115",
+    "id": "115",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-115.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_115.pdf",
+    "size": 2588643,
+    "step": 76
+  },
+  "dec_148": {
+    "key": "dec_148",
+    "id": "148",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-148.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_148.pdf",
+    "size": 2588643,
+    "step": 76
+  },
+  "dec_158": {
+    "key": "dec_158",
+    "id": "158",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-158.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_158.pdf",
+    "size": 2588643,
+    "step": 78
+  },
+  "dec_159": {
+    "key": "dec_159",
+    "id": "159",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-159.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_159.pdf",
+    "size": 2588643,
+    "step": 78
+  },
+  "dec_177": {
+    "key": "dec_177",
+    "id": "177",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-177.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_177.pdf",
+    "size": 2696091,
+    "step": 78
+  },
+  "dec_179": {
+    "key": "dec_179",
+    "id": "179",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-179.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_179.pdf",
+    "size": 2715516,
+    "step": 78
+  },
+  "dec_199": {
+    "key": "dec_199",
+    "id": "199",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-199.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_199.pdf",
+    "size": 530046,
+    "step": 78
+  },
+  "dec_242": {
+    "key": "dec_242",
+    "id": "242",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-242.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_242.pdf",
+    "size": 306475,
+    "step": 78
+  },
+  "dec_248": {
+    "key": "dec_248",
+    "id": "248",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-248.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_248.pdf",
+    "size": 470743,
+    "step": 78
+  },
+  "dec_300": {
+    "key": "dec_300",
+    "id": "300",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-300.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_300.pdf",
+    "size": 454880,
+    "step": 80
+  },
+  "dec_310": {
+    "key": "dec_310",
+    "id": "310",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-310.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_310.pdf",
+    "size": 590407,
+    "step": 80
+  },
+  "dec_326": {
+    "key": "dec_326",
+    "id": "326",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-326.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_326.pdf",
+    "size": 979409,
+    "step": 80
+  },
+  "dec_351": {
+    "key": "dec_351",
+    "id": "351",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-351.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_351.pdf",
+    "size": 371924,
+    "step": 80
+  },
+  "dec_352": {
+    "key": "dec_352",
+    "id": "352",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-352.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_352.pdf",
+    "size": 504009,
+    "step": 80
+  },
+  "dec_385": {
+    "key": "dec_385",
+    "id": "385",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-385.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_385.pdf",
+    "size": 528789,
+    "step": 80
+  },
+  "dec_389": {
+    "key": "dec_389",
+    "id": "389",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-389.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_389.pdf",
+    "size": 762707,
+    "step": 80
+  },
+  "dec_392": {
+    "key": "dec_392",
+    "id": "392",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-392.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_392.pdf",
+    "size": 648627,
+    "step": 82
+  },
+  "dec_398": {
+    "key": "dec_398",
+    "id": "398",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-398.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_398.pdf",
+    "size": 482445,
+    "step": 82
+  },
+  "dec_412": {
+    "key": "dec_412",
+    "id": "412",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-412.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_412.pdf",
+    "size": 527564,
+    "step": 82
+  },
+  "dec_423": {
+    "key": "dec_423",
+    "id": "423",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-423.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_423.pdf",
+    "size": 379592,
+    "step": 82
+  },
+  "dec_438": {
+    "key": "dec_438",
+    "id": "438",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-438.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_438.pdf",
+    "size": 400606,
+    "step": 82
+  },
+  "dec_455": {
+    "key": "dec_455",
+    "id": "455",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-455.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_455.pdf",
+    "size": 335297,
+    "step": 82
+  },
+  "dec_461": {
+    "key": "dec_461",
+    "id": "461",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-461.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_461.pdf",
+    "size": 553069,
+    "step": 82
+  },
+  "dec_469": {
+    "key": "dec_469",
+    "id": "469",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-469.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_469.pdf",
+    "size": 422794,
+    "step": 84
+  },
+  "dec_474": {
+    "key": "dec_474",
+    "id": "474",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-474.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_474.pdf",
+    "size": 545924,
+    "step": 84
+  },
+  "dec_483": {
+    "key": "dec_483",
+    "id": "483",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-483.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_483.pdf",
+    "size": 478185,
+    "step": 84
+  },
+  "dec_499": {
+    "key": "dec_499",
+    "id": "499",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-499.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_499.pdf",
+    "size": 510204,
+    "step": 84
+  },
+  "dec_553": {
+    "key": "dec_553",
+    "id": "553",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-553.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_553.pdf",
+    "size": 518509,
+    "step": 84
+  },
+  "dec_565": {
+    "key": "dec_565",
+    "id": "565",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-565.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_565.pdf",
+    "size": 554433,
+    "step": 84
+  },
+  "dec_581": {
+    "key": "dec_581",
+    "id": "581",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-581.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_581.pdf",
+    "size": 533240,
+    "step": 84
+  },
+  "dec_597": {
+    "key": "dec_597",
+    "id": "597",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-597.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_597.pdf",
+    "size": 527417,
+    "step": 89
+  },
+  "dec_614": {
+    "key": "dec_614",
+    "id": "614",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-614.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_614.pdf",
+    "size": 370376,
+    "step": 89
+  },
+  "dec_616": {
+    "key": "dec_616",
+    "id": "616",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-616.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_616.pdf",
+    "size": 1580814,
+    "step": 89
+  },
+  "dec_627": {
+    "key": "dec_627",
+    "id": "627",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-627.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_627.pdf",
+    "size": 497226,
+    "step": 89
+  },
+  "dec_632": {
+    "key": "dec_632",
+    "id": "632",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-632.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_632.pdf",
+    "size": 518678,
+    "step": 89
+  },
+  "dec_638": {
+    "key": "dec_638",
+    "id": "638",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-638.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_638.pdf",
+    "size": 396565,
+    "step": 89
+  },
+  "dec_641": {
+    "key": "dec_641",
+    "id": "641",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-641.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_641.pdf",
+    "size": 364321,
+    "step": 89
+  },
+  "dec_661": {
+    "key": "dec_661",
+    "id": "661",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-661.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_661.pdf",
+    "size": 527001,
+    "step": 91
+  },
+  "dec_667": {
+    "key": "dec_667",
+    "id": "667",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-667.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_667.pdf",
+    "size": 355679,
+    "step": 91
+  },
+  "dec_689": {
+    "key": "dec_689",
+    "id": "689",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-689.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_689.pdf",
+    "size": 540804,
+    "step": 91
+  },
+  "dec_692": {
+    "key": "dec_692",
+    "id": "692",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-692.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_692.pdf",
+    "size": 715498,
+    "step": 91
+  },
+  "dec_695": {
+    "key": "dec_695",
+    "id": "695",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-695.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_695.pdf",
+    "size": 354407,
+    "step": 91
+  },
+  "dec_698": {
+    "key": "dec_698",
+    "id": "698",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-698.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_698.pdf",
+    "size": 398553,
+    "step": 91
+  },
+  "dec_700": {
+    "key": "dec_700",
+    "id": "700",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-700.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_700.pdf",
+    "size": 529225,
+    "step": 91
+  },
+  "dec_720": {
+    "key": "dec_720",
+    "id": "720",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-720.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_720.pdf",
+    "size": 356041,
+    "step": 93
+  },
+  "dec_742": {
+    "key": "dec_742",
+    "id": "742",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-742.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_742.pdf",
+    "size": 520514,
+    "step": 93
+  },
+  "dec_745": {
+    "key": "dec_745",
+    "id": "745",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-745.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_745.pdf",
+    "size": 364114,
+    "step": 93
+  },
+  "dec_746": {
+    "key": "dec_746",
+    "id": "746",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-746.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_746.pdf",
+    "size": 551445,
+    "step": 93
+  },
+  "dec_752": {
+    "key": "dec_752",
+    "id": "752",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-752.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_752.pdf",
+    "size": 370261,
+    "step": 93
+  },
+  "dec_761": {
+    "key": "dec_761",
+    "id": "761",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-761.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_761.pdf",
+    "size": 369865,
+    "step": 93
+  },
+  "dec_765": {
+    "key": "dec_765",
+    "id": "765",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-765.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_765.pdf",
+    "size": 368640,
+    "step": 95
+  },
+  "dec_773": {
+    "key": "dec_773",
+    "id": "773",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-773.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_773.pdf",
+    "size": 365751,
+    "step": 95
+  },
+  "dec_780": {
+    "key": "dec_780",
+    "id": "780",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-780.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_780.pdf",
+    "size": 637569,
+    "step": 95
+  },
+  "dec_802": {
+    "key": "dec_802",
+    "id": "802",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-802.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_802.pdf",
+    "size": 383177,
+    "step": 95
+  },
+  "dec_804": {
+    "key": "dec_804",
+    "id": "804",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-804.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_804.pdf",
+    "size": 646391,
+    "step": 95
+  },
+  "dec_805": {
+    "key": "dec_805",
+    "id": "805",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-805.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_805.pdf",
+    "size": 529039,
+    "step": 95
+  },
+  "dec_809": {
+    "key": "dec_809",
+    "id": "809",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-809.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_809.pdf",
+    "size": 537537,
+    "step": 97
+  },
+  "dec_820": {
+    "key": "dec_820",
+    "id": "820",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-820.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_820.pdf",
+    "size": 609406,
+    "step": 97
+  },
+  "dec_832": {
+    "key": "dec_832",
+    "id": "832",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-832.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_832.pdf",
+    "size": 350219,
+    "step": 97
+  },
+  "dec_839": {
+    "key": "dec_839",
+    "id": "839",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-839.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_839.pdf",
+    "size": 533788,
+    "step": 97
+  },
+  "dec_843": {
+    "key": "dec_843",
+    "id": "843",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-843.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_843.pdf",
+    "size": 552777,
+    "step": 97
+  },
+  "dec_850": {
+    "key": "dec_850",
+    "id": "850",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-850.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_850.pdf",
+    "size": 353263,
+    "step": 97
+  },
+  "dec_860": {
+    "key": "dec_860",
+    "id": "860",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-860.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_860.pdf",
+    "size": 356304,
+    "step": 99
+  },
+  "dec_868": {
+    "key": "dec_868",
+    "id": "868",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-868.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_868.pdf",
+    "size": 500109,
+    "step": 99
+  },
+  "dec_870": {
+    "key": "dec_870",
+    "id": "870",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-870.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_870.pdf",
+    "size": 529664,
+    "step": 99
+  },
+  "dec_878": {
+    "key": "dec_878",
+    "id": "878",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-878.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_878.pdf",
+    "size": 588706,
+    "step": 99
+  },
+  "dec_894": {
+    "key": "dec_894",
+    "id": "894",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-894.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_894.pdf",
+    "size": 357910,
+    "step": 99
+  },
+  "dec_928": {
+    "key": "dec_928",
+    "id": "928",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-928.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_928.pdf",
+    "size": 710217,
+    "step": 99
+  },
+  "dec_931": {
+    "key": "dec_931",
+    "id": "931",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-931.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_931.pdf",
+    "size": 532225,
+    "step": 101
+  },
+  "dec_938": {
+    "key": "dec_938",
+    "id": "938",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-938.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_938.pdf",
+    "size": 528674,
+    "step": 101
+  },
+  "dec_972": {
+    "key": "dec_972",
+    "id": "972",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-972.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_972.pdf",
+    "size": 504187,
+    "step": 101
+  },
+  "dec_978": {
+    "key": "dec_978",
+    "id": "978",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-978.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_978.pdf",
+    "size": 358073,
+    "step": 101
+  },
+  "dec_987": {
+    "key": "dec_987",
+    "id": "987",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-987.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_987.pdf",
+    "size": 529751,
+    "step": 101
+  },
+  "dec_988": {
+    "key": "dec_988",
+    "id": "988",
+    "type": "decision",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-החלטה-988.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\dec_988.pdf",
+    "size": 357929,
+    "step": 101
+  },
+  "ugc_72": {
+    "key": "ugc_72",
+    "id": "72",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-72-החלטה_פס_ד-של-העליון.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_72.pdf",
+    "size": 110211,
+    "step": 107
+  },
+  "ugc_550": {
+    "key": "ugc_550",
+    "id": "550",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-550-החלטה_פס_ד-של-העליון.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_550.pdf",
+    "size": 403285,
+    "step": 107
+  },
+  "ugc_557": {
+    "key": "ugc_557",
+    "id": "557",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-557-החלטה_פס_ד-של-העליון.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_557.pdf",
+    "size": 82969,
+    "step": 107
+  },
+  "ugc_577": {
+    "key": "ugc_577",
+    "id": "577",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-577-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_577.pdf",
+    "size": 1241167,
+    "step": 107
+  },
+  "ugc_587": {
+    "key": "ugc_587",
+    "id": "587",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-587-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_587.pdf",
+    "size": 1003776,
+    "step": 109
+  },
+  "ugc_611": {
+    "key": "ugc_611",
+    "id": "611",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-611-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_611.pdf",
+    "size": 424068,
+    "step": 109
+  },
+  "ugc_695": {
+    "key": "ugc_695",
+    "id": "695",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-695-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_695.pdf",
+    "size": 415482,
+    "step": 109
+  },
+  "ugc_776": {
+    "key": "ugc_776",
+    "id": "776",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-776-תשובה-לבקשה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_776.pdf",
+    "size": 150968,
+    "step": 109
+  },
+  "ugc_777": {
+    "key": "ugc_777",
+    "id": "777",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-777-תשובה-לבקשה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_777.pdf",
+    "size": 63280,
+    "step": 111
+  },
+  "ugc_778": {
+    "key": "ugc_778",
+    "id": "778",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-778-תשובה-לבקשה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_778.pdf",
+    "size": 164071,
+    "step": 111
+  },
+  "ugc_896": {
+    "key": "ugc_896",
+    "id": "896",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-896-החלטה_פס_ד-של-העליון.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_896.pdf",
+    "size": 447301,
+    "step": 115
+  },
+  "ugc_963": {
+    "key": "ugc_963",
+    "id": "963",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-963-בקשת-הבהרה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_963.pdf",
+    "size": 107692,
+    "step": 115
+  },
+  "ugc_964": {
+    "key": "ugc_964",
+    "id": "964",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-964-בקשת-הבהרה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_964.pdf",
+    "size": 2079256,
+    "step": 115
+  },
+  "ugc_1078": {
+    "key": "ugc_1078",
+    "id": "1078",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1078-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1078.pdf",
+    "size": 264597,
+    "step": 117
+  },
+  "ugc_1081": {
+    "key": "ugc_1081",
+    "id": "1081",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1081-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1081.pdf",
+    "size": 960083,
+    "step": 117
+  },
+  "ugc_1082": {
+    "key": "ugc_1082",
+    "id": "1082",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1082-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1082.pdf",
+    "size": 513167,
+    "step": 117
+  },
+  "ugc_1099": {
+    "key": "ugc_1099",
+    "id": "1099",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1099-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1099.pdf",
+    "size": 400118,
+    "step": 117
+  },
+  "ugc_1111": {
+    "key": "ugc_1111",
+    "id": "1111",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1111-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1111.pdf",
+    "size": 553582,
+    "step": 119
+  },
+  "ugc_1115": {
+    "key": "ugc_1115",
+    "id": "1115",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1115-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1115.pdf",
+    "size": 742069,
+    "step": 119
+  },
+  "ugc_1116": {
+    "key": "ugc_1116",
+    "id": "1116",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1116-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1116.pdf",
+    "size": 911043,
+    "step": 119
+  },
+  "ugc_1118": {
+    "key": "ugc_1118",
+    "id": "1118",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1118-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1118.pdf",
+    "size": 891351,
+    "step": 119
+  },
+  "ugc_1121": {
+    "key": "ugc_1121",
+    "id": "1121",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1121-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1121.pdf",
+    "size": 1119105,
+    "step": 121
+  },
+  "ugc_1122": {
+    "key": "ugc_1122",
+    "id": "1122",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1122-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1122.pdf",
+    "size": 820757,
+    "step": 121
+  },
+  "ugc_1138": {
+    "key": "ugc_1138",
+    "id": "1138",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1138-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1138.pdf",
+    "size": 983529,
+    "step": 121
+  },
+  "ugc_1253": {
+    "key": "ugc_1253",
+    "id": "1253",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1253-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1253.pdf",
+    "size": 1135251,
+    "step": 121
+  },
+  "ugc_1270": {
+    "key": "ugc_1270",
+    "id": "1270",
+    "type": "ugc",
+    "suggestedFilename": "1270.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1270.pdf",
+    "size": 9285622,
+    "step": 123
+  },
+  "ugc_1273": {
+    "key": "ugc_1273",
+    "id": "1273",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1273-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1273.pdf",
+    "size": 2916370,
+    "step": 123
+  },
+  "ugc_1337": {
+    "key": "ugc_1337",
+    "id": "1337",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1337-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1337.pdf",
+    "size": 157438,
+    "step": 123
+  },
+  "ugc_1340": {
+    "key": "ugc_1340",
+    "id": "1340",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1340-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1340.pdf",
+    "size": 277335,
+    "step": 123
+  },
+  "ugc_1376": {
+    "key": "ugc_1376",
+    "id": "1376",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1376-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1376.pdf",
+    "size": 1145960,
+    "step": 125
+  },
+  "ugc_1430": {
+    "key": "ugc_1430",
+    "id": "1430",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1430-מוצג.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1430.pdf",
+    "size": 1472467,
+    "step": 125
+  },
+  "ugc_1432": {
+    "key": "ugc_1432",
+    "id": "1432",
+    "type": "ugc",
+    "suggestedFilename": "1432.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1432.pdf",
+    "size": 4632114,
+    "step": 125
+  },
+  "ugc_1449": {
+    "key": "ugc_1449",
+    "id": "1449",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1449-החלטה_פס_ד-של-העליון.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1449.pdf",
+    "size": 802237,
+    "step": 125
+  },
+  "ugc_1464": {
+    "key": "ugc_1464",
+    "id": "1464",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1464-החלטה_פס_ד-של-העליון.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1464.pdf",
+    "size": 831177,
+    "step": 130
+  },
+  "ugc_1868": {
+    "key": "ugc_1868",
+    "id": "1868",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1868-תשובה-לבקשה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1868.pdf",
+    "size": 423399,
+    "step": 130
+  },
+  "ugc_1877": {
+    "key": "ugc_1877",
+    "id": "1877",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1877-החלטה_פס_ד-של-העליון.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1877.pdf",
+    "size": 815422,
+    "step": 130
+  },
+  "ugc_1880": {
+    "key": "ugc_1880",
+    "id": "1880",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1880-תגובה_תשובה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1880.pdf",
+    "size": 818293,
+    "step": 130
+  },
+  "ugc_2237": {
+    "key": "ugc_2237",
+    "id": "2237",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2237-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2237.pdf",
+    "size": 456152,
+    "step": 136
+  },
+  "ugc_2247": {
+    "key": "ugc_2247",
+    "id": "2247",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2247-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2247.pdf",
+    "size": 284834,
+    "step": 136
+  },
+  "ugc_2250": {
+    "key": "ugc_2250",
+    "id": "2250",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2250-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2250.pdf",
+    "size": 256783,
+    "step": 136
+  },
+  "ugc_2253": {
+    "key": "ugc_2253",
+    "id": "2253",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2253-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2253.pdf",
+    "size": 111381,
+    "step": 136
+  },
+  "ugc_2259": {
+    "key": "ugc_2259",
+    "id": "2259",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2259-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2259.pdf",
+    "size": 445475,
+    "step": 138
+  },
+  "ugc_2260": {
+    "key": "ugc_2260",
+    "id": "2260",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2260-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2260.pdf",
+    "size": 487344,
+    "step": 138
+  },
+  "ugc_2401": {
+    "key": "ugc_2401",
+    "id": "2401",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2401-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2401.pdf",
+    "size": 352301,
+    "step": 138
+  },
+  "ugc_2406": {
+    "key": "ugc_2406",
+    "id": "2406",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2406-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2406.pdf",
+    "size": 211742,
+    "step": 138
+  },
+  "ugc_2415": {
+    "key": "ugc_2415",
+    "id": "2415",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2415-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2415.pdf",
+    "size": 807751,
+    "step": 140
+  },
+  "ugc_2416": {
+    "key": "ugc_2416",
+    "id": "2416",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2416-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2416.pdf",
+    "size": 184959,
+    "step": 140
+  },
+  "ugc_2423": {
+    "key": "ugc_2423",
+    "id": "2423",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2423-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2423.pdf",
+    "size": 206713,
+    "step": 140
+  },
+  "ugc_2426": {
+    "key": "ugc_2426",
+    "id": "2426",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2426-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2426.pdf",
+    "size": 584805,
+    "step": 140
+  },
+  "ugc_2501": {
+    "key": "ugc_2501",
+    "id": "2501",
+    "type": "ugc",
+    "suggestedFilename": "2501.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2501.pdf",
+    "size": 11023580,
+    "step": 142
+  },
+  "ugc_2502": {
+    "key": "ugc_2502",
+    "id": "2502",
+    "type": "ugc",
+    "suggestedFilename": "2502.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2502.pdf",
+    "size": 14026581,
+    "step": 142
+  },
+  "ugc_2584": {
+    "key": "ugc_2584",
+    "id": "2584",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2584-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2584.pdf",
+    "size": 1950619,
+    "step": 142
+  },
+  "ugc_2657": {
+    "key": "ugc_2657",
+    "id": "2657",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2657-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2657.pdf",
+    "size": 1025461,
+    "step": 142
+  },
+  "ugc_2969": {
+    "key": "ugc_2969",
+    "id": "2969",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2969-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2969.pdf",
+    "size": 290332,
+    "step": 144
+  },
+  "ugc_3054": {
+    "key": "ugc_3054",
+    "id": "3054",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3054-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3054.pdf",
+    "size": 296297,
+    "step": 144
+  },
+  "ugc_3161": {
+    "key": "ugc_3161",
+    "id": "3161",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3161-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3161.pdf",
+    "size": 187182,
+    "step": 144
+  },
+  "ugc_3162": {
+    "key": "ugc_3162",
+    "id": "3162",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3162-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3162.pdf",
+    "size": 306818,
+    "step": 144
+  },
+  "ugc_3240": {
+    "key": "ugc_3240",
+    "id": "3240",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3240-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3240.pdf",
+    "size": 83073,
+    "step": 146
+  },
+  "ugc_3484": {
+    "key": "ugc_3484",
+    "id": "3484",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3484-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3484.pdf",
+    "size": 154274,
+    "step": 146
+  },
+  "ugc_3644": {
+    "key": "ugc_3644",
+    "id": "3644",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3644-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3644.pdf",
+    "size": 1536478,
+    "step": 146
+  },
+  "ugc_3688": {
+    "key": "ugc_3688",
+    "id": "3688",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3688-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3688.pdf",
+    "size": 148598,
+    "step": 146
+  },
+  "ugc_3696": {
+    "key": "ugc_3696",
+    "id": "3696",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3696-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3696.pdf",
+    "size": 129729,
+    "step": 148
+  },
+  "ugc_3728": {
+    "key": "ugc_3728",
+    "id": "3728",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3728-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3728.pdf",
+    "size": 110956,
+    "step": 148
+  },
+  "ugc_3745": {
+    "key": "ugc_3745",
+    "id": "3745",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3745-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3745.pdf",
+    "size": 99742,
+    "step": 148
+  },
+  "ugc_3765": {
+    "key": "ugc_3765",
+    "id": "3765",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3765-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3765.pdf",
+    "size": 137402,
+    "step": 148
+  },
+  "ugc_3783": {
+    "key": "ugc_3783",
+    "id": "3783",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3783-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3783.pdf",
+    "size": 133864,
+    "step": 150
+  },
+  "ugc_3873": {
+    "key": "ugc_3873",
+    "id": "3873",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3873-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3873.pdf",
+    "size": 801486,
+    "step": 150
+  },
+  "ugc_3890": {
+    "key": "ugc_3890",
+    "id": "3890",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3890-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3890.pdf",
+    "size": 1279512,
+    "step": 150
+  },
+  "ugc_3965": {
+    "key": "ugc_3965",
+    "id": "3965",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3965-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3965.pdf",
+    "size": 2972074,
+    "step": 150
+  },
+  "ugc_3970": {
+    "key": "ugc_3970",
+    "id": "3970",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3970-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3970.pdf",
+    "size": 218556,
+    "step": 152
+  },
+  "ugc_3976": {
+    "key": "ugc_3976",
+    "id": "3976",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3976-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3976.pdf",
+    "size": 2980700,
+    "step": 152
+  },
+  "ugc_3986": {
+    "key": "ugc_3986",
+    "id": "3986",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3986-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3986.pdf",
+    "size": 4471710,
+    "step": 152
+  },
+  "ugc_4016": {
+    "key": "ugc_4016",
+    "id": "4016",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4016-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4016.pdf",
+    "size": 204672,
+    "step": 152
+  },
+  "ugc_4020": {
+    "key": "ugc_4020",
+    "id": "4020",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4020-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4020.pdf",
+    "size": 89270,
+    "step": 154
+  },
+  "ugc_4023": {
+    "key": "ugc_4023",
+    "id": "4023",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4023-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4023.pdf",
+    "size": 625866,
+    "step": 154
+  },
+  "ugc_4042": {
+    "key": "ugc_4042",
+    "id": "4042",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4042-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4042.pdf",
+    "size": 318164,
+    "step": 154
+  },
+  "ugc_4051": {
+    "key": "ugc_4051",
+    "id": "4051",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4051-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4051.pdf",
+    "size": 68405,
+    "step": 154
+  },
+  "ugc_4054": {
+    "key": "ugc_4054",
+    "id": "4054",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4054-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4054.pdf",
+    "size": 71673,
+    "step": 156
+  },
+  "ugc_4065": {
+    "key": "ugc_4065",
+    "id": "4065",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4065-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4065.pdf",
+    "size": 782675,
+    "step": 156
+  },
+  "ugc_4073": {
+    "key": "ugc_4073",
+    "id": "4073",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4073-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4073.pdf",
+    "size": 68100,
+    "step": 156
+  },
+  "ugc_4074": {
+    "key": "ugc_4074",
+    "id": "4074",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4074-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4074.pdf",
+    "size": 163447,
+    "step": 156
+  },
+  "ugc_4077": {
+    "key": "ugc_4077",
+    "id": "4077",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4077-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4077.pdf",
+    "size": 359230,
+    "step": 158
+  },
+  "ugc_4078": {
+    "key": "ugc_4078",
+    "id": "4078",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4078-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4078.pdf",
+    "size": 91728,
+    "step": 158
+  },
+  "ugc_4092": {
+    "key": "ugc_4092",
+    "id": "4092",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4092-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4092.pdf",
+    "size": 183491,
+    "step": 158
+  },
+  "ugc_4094": {
+    "key": "ugc_4094",
+    "id": "4094",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4094-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4094.pdf",
+    "size": 103108,
+    "step": 158
+  },
+  "ugc_4102": {
+    "key": "ugc_4102",
+    "id": "4102",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4102-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4102.pdf",
+    "size": 278231,
+    "step": 160
+  },
+  "ugc_4184": {
+    "key": "ugc_4184",
+    "id": "4184",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4184-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4184.pdf",
+    "size": 154443,
+    "step": 160
+  },
+  "ugc_4220": {
+    "key": "ugc_4220",
+    "id": "4220",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4220-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4220.pdf",
+    "size": 90624,
+    "step": 160
+  },
+  "ugc_4231": {
+    "key": "ugc_4231",
+    "id": "4231",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4231-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4231.pdf",
+    "size": 110538,
+    "step": 160
+  },
+  "ugc_4237": {
+    "key": "ugc_4237",
+    "id": "4237",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4237-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4237.pdf",
+    "size": 189072,
+    "step": 162
+  },
+  "ugc_4241": {
+    "key": "ugc_4241",
+    "id": "4241",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4241-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4241.pdf",
+    "size": 116449,
+    "step": 162
+  },
+  "ugc_4290": {
+    "key": "ugc_4290",
+    "id": "4290",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4290-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4290.pdf",
+    "size": 101552,
+    "step": 162
+  },
+  "ugc_4323": {
+    "key": "ugc_4323",
+    "id": "4323",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4323-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4323.pdf",
+    "size": 94667,
+    "step": 168
+  },
+  "ugc_4356": {
+    "key": "ugc_4356",
+    "id": "4356",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4356-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4356.pdf",
+    "size": 96231,
+    "step": 168
+  },
+  "ugc_4357": {
+    "key": "ugc_4357",
+    "id": "4357",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4357-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4357.pdf",
+    "size": 87001,
+    "step": 168
+  },
+  "ugc_4415": {
+    "key": "ugc_4415",
+    "id": "4415",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4415-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4415.pdf",
+    "size": 99569,
+    "step": 168
+  },
+  "ugc_4418": {
+    "key": "ugc_4418",
+    "id": "4418",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4418-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4418.pdf",
+    "size": 361435,
+    "step": 170
+  },
+  "ugc_4437": {
+    "key": "ugc_4437",
+    "id": "4437",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4437-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4437.pdf",
+    "size": 2016898,
+    "step": 170
+  },
+  "ugc_4443": {
+    "key": "ugc_4443",
+    "id": "4443",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4443-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4443.pdf",
+    "size": 1431655,
+    "step": 170
+  },
+  "ugc_4530": {
+    "key": "ugc_4530",
+    "id": "4530",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4530-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4530.pdf",
+    "size": 197756,
+    "step": 170
+  },
+  "ugc_4683": {
+    "key": "ugc_4683",
+    "id": "4683",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4683-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4683.pdf",
+    "size": 518835,
+    "step": 175
+  },
+  "ugc_4697": {
+    "key": "ugc_4697",
+    "id": "4697",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4697-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4697.pdf",
+    "size": 173380,
+    "step": 175
+  },
+  "ugc_4702": {
+    "key": "ugc_4702",
+    "id": "4702",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4702-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4702.pdf",
+    "size": 440327,
+    "step": 175
+  },
+  "ugc_4706": {
+    "key": "ugc_4706",
+    "id": "4706",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4706-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4706.pdf",
+    "size": 1366077,
+    "step": 175
+  },
+  "ugc_4730": {
+    "key": "ugc_4730",
+    "id": "4730",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4730-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4730.pdf",
+    "size": 574160,
+    "step": 177
+  },
+  "ugc_4731": {
+    "key": "ugc_4731",
+    "id": "4731",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4731-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4731.pdf",
+    "size": 383199,
+    "step": 177
+  },
+  "ugc_4805": {
+    "key": "ugc_4805",
+    "id": "4805",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4805-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4805.pdf",
+    "size": 61392,
+    "step": 177
+  },
+  "ugc_4813": {
+    "key": "ugc_4813",
+    "id": "4813",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4813-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4813.pdf",
+    "size": 206914,
+    "step": 177
+  },
+  "ugc_4865": {
+    "key": "ugc_4865",
+    "id": "4865",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4865-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4865.pdf",
+    "size": 1637261,
+    "step": 179
+  },
+  "ugc_4876": {
+    "key": "ugc_4876",
+    "id": "4876",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4876-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4876.pdf",
+    "size": 246459,
+    "step": 179
+  },
+  "ugc_4877": {
+    "key": "ugc_4877",
+    "id": "4877",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4877-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4877.pdf",
+    "size": 683207,
+    "step": 179
+  },
+  "ugc_4887": {
+    "key": "ugc_4887",
+    "id": "4887",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4887-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4887.pdf",
+    "size": 403111,
+    "step": 179
+  },
+  "ugc_4938": {
+    "key": "ugc_4938",
+    "id": "4938",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4938-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4938.pdf",
+    "size": 596012,
+    "step": 181
+  },
+  "ugc_4971": {
+    "key": "ugc_4971",
+    "id": "4971",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4971-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4971.pdf",
+    "size": 460267,
+    "step": 181
+  },
+  "ugc_4984": {
+    "key": "ugc_4984",
+    "id": "4984",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4984-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4984.pdf",
+    "size": 147426,
+    "step": 181
+  },
+  "ugc_5011": {
+    "key": "ugc_5011",
+    "id": "5011",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5011-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5011.pdf",
+    "size": 310305,
+    "step": 181
+  },
+  "ugc_5020": {
+    "key": "ugc_5020",
+    "id": "5020",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5020-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5020.pdf",
+    "size": 562333,
+    "step": 183
+  },
+  "ugc_5021": {
+    "key": "ugc_5021",
+    "id": "5021",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5021-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5021.pdf",
+    "size": 1480851,
+    "step": 183
+  },
+  "ugc_5037": {
+    "key": "ugc_5037",
+    "id": "5037",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5037-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5037.pdf",
+    "size": 168069,
+    "step": 183
+  },
+  "ugc_5137": {
+    "key": "ugc_5137",
+    "id": "5137",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5137-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5137.pdf",
+    "size": 93687,
+    "step": 183
+  },
+  "ugc_5157": {
+    "key": "ugc_5157",
+    "id": "5157",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5157-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5157.pdf",
+    "size": 854611,
+    "step": 185
+  },
+  "ugc_5160": {
+    "key": "ugc_5160",
+    "id": "5160",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5160-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5160.pdf",
+    "size": 376759,
+    "step": 185
+  },
+  "ugc_5161": {
+    "key": "ugc_5161",
+    "id": "5161",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5161-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5161.pdf",
+    "size": 403795,
+    "step": 185
+  },
+  "ugc_5267": {
+    "key": "ugc_5267",
+    "id": "5267",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5267-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5267.pdf",
+    "size": 246300,
+    "step": 185
+  },
+  "ugc_5290": {
+    "key": "ugc_5290",
+    "id": "5290",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5290-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5290.pdf",
+    "size": 873131,
+    "step": 187
+  },
+  "ugc_5339": {
+    "key": "ugc_5339",
+    "id": "5339",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5339-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5339.pdf",
+    "size": 343959,
+    "step": 187
+  },
+  "ugc_5343": {
+    "key": "ugc_5343",
+    "id": "5343",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5343-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5343.pdf",
+    "size": 236731,
+    "step": 187
+  },
+  "ugc_5346": {
+    "key": "ugc_5346",
+    "id": "5346",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5346-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5346.pdf",
+    "size": 874391,
+    "step": 187
+  },
+  "ugc_5348": {
+    "key": "ugc_5348",
+    "id": "5348",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5348-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5348.pdf",
+    "size": 177445,
+    "step": 189
+  },
+  "ugc_5349": {
+    "key": "ugc_5349",
+    "id": "5349",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5349-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5349.pdf",
+    "size": 959067,
+    "step": 189
+  },
+  "ugc_5354": {
+    "key": "ugc_5354",
+    "id": "5354",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5354-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5354.pdf",
+    "size": 637167,
+    "step": 189
+  },
+  "ugc_5364": {
+    "key": "ugc_5364",
+    "id": "5364",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5364-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5364.pdf",
+    "size": 206607,
+    "step": 189
+  },
+  "ugc_5370": {
+    "key": "ugc_5370",
+    "id": "5370",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5370-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5370.pdf",
+    "size": 741844,
+    "step": 191
+  },
+  "ugc_5371": {
+    "key": "ugc_5371",
+    "id": "5371",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5371-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5371.pdf",
+    "size": 159422,
+    "step": 191
+  },
+  "ugc_5372": {
+    "key": "ugc_5372",
+    "id": "5372",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5372-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5372.pdf",
+    "size": 1393878,
+    "step": 191
+  },
+  "ugc_5374": {
+    "key": "ugc_5374",
+    "id": "5374",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5374-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5374.pdf",
+    "size": 1114577,
+    "step": 191
+  },
+  "ugc_5386": {
+    "key": "ugc_5386",
+    "id": "5386",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5386-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5386.pdf",
+    "size": 297940,
+    "step": 193
+  },
+  "ugc_5388": {
+    "key": "ugc_5388",
+    "id": "5388",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5388-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5388.pdf",
+    "size": 219592,
+    "step": 193
+  },
+  "ugc_5390": {
+    "key": "ugc_5390",
+    "id": "5390",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5390-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5390.pdf",
+    "size": 775938,
+    "step": 193
+  },
+  "ugc_5397": {
+    "key": "ugc_5397",
+    "id": "5397",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5397-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5397.pdf",
+    "size": 1867951,
+    "step": 193
+  },
+  "ugc_5405": {
+    "key": "ugc_5405",
+    "id": "5405",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5405-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5405.pdf",
+    "size": 687596,
+    "step": 195
+  },
+  "ugc_61": {
+    "key": "ugc_61",
+    "id": "61",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-61-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_61.pdf",
+    "size": 362681,
+    "step": 201
+  },
+  "ugc_63": {
+    "key": "ugc_63",
+    "id": "63",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-63-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_63.pdf",
+    "size": 416554,
+    "step": 201
+  },
+  "ugc_75": {
+    "key": "ugc_75",
+    "id": "75",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-75-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_75.pdf",
+    "size": 260154,
+    "step": 201
+  },
+  "ugc_76": {
+    "key": "ugc_76",
+    "id": "76",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-76-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_76.pdf",
+    "size": 152352,
+    "step": 201
+  },
+  "ugc_97": {
+    "key": "ugc_97",
+    "id": "97",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-97-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_97.pdf",
+    "size": 256964,
+    "step": 203
+  },
+  "ugc_103": {
+    "key": "ugc_103",
+    "id": "103",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-103-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_103.pdf",
+    "size": 393713,
+    "step": 203
+  },
+  "ugc_159": {
+    "key": "ugc_159",
+    "id": "159",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-159-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_159.pdf",
+    "size": 497899,
+    "step": 203
+  },
+  "ugc_576": {
+    "key": "ugc_576",
+    "id": "576",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-576-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_576.pdf",
+    "size": 1689783,
+    "step": 203
+  },
+  "ugc_588": {
+    "key": "ugc_588",
+    "id": "588",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-588-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_588.pdf",
+    "size": 1569608,
+    "step": 205
+  },
+  "ugc_590": {
+    "key": "ugc_590",
+    "id": "590",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-590-אחר-(מהאתר).pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_590.pdf",
+    "size": 2893704,
+    "step": 205
+  },
+  "ugc_595": {
+    "key": "ugc_595",
+    "id": "595",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-595-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_595.pdf",
+    "size": 1341845,
+    "step": 205
+  },
+  "ugc_596": {
+    "key": "ugc_596",
+    "id": "596",
+    "type": "ugc",
+    "suggestedFilename": "596.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_596.pdf",
+    "size": 5881218,
+    "step": 205
+  },
+  "ugc_598": {
+    "key": "ugc_598",
+    "id": "598",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-598-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_598.pdf",
+    "size": 937097,
+    "step": 207
+  },
+  "ugc_607": {
+    "key": "ugc_607",
+    "id": "607",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-607-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_607.pdf",
+    "size": 310927,
+    "step": 207
+  },
+  "ugc_609": {
+    "key": "ugc_609",
+    "id": "609",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-609-אחר-(מהאתר).pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_609.pdf",
+    "size": 205776,
+    "step": 207
+  },
+  "ugc_612": {
+    "key": "ugc_612",
+    "id": "612",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-612-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_612.pdf",
+    "size": 250688,
+    "step": 207
+  },
+  "ugc_636": {
+    "key": "ugc_636",
+    "id": "636",
+    "type": "ugc",
+    "suggestedFilename": "636.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_636.pdf",
+    "size": 11490573,
+    "step": 209
+  },
+  "ugc_637": {
+    "key": "ugc_637",
+    "id": "637",
+    "type": "ugc",
+    "suggestedFilename": "637.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_637.pdf",
+    "size": 14074696,
+    "step": 209
+  },
+  "ugc_647": {
+    "key": "ugc_647",
+    "id": "647",
+    "type": "ugc",
+    "suggestedFilename": "647.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_647.pdf",
+    "size": 5123469,
+    "step": 209
+  },
+  "ugc_671": {
+    "key": "ugc_671",
+    "id": "671",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-671-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_671.pdf",
+    "size": 2454560,
+    "step": 209
+  },
+  "ugc_672": {
+    "key": "ugc_672",
+    "id": "672",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-672-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_672.pdf",
+    "size": 2334541,
+    "step": 211
+  },
+  "ugc_690": {
+    "key": "ugc_690",
+    "id": "690",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-690-אחר-(מהאתר).pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_690.pdf",
+    "size": 887972,
+    "step": 211
+  },
+  "ugc_736": {
+    "key": "ugc_736",
+    "id": "736",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-736-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_736.pdf",
+    "size": 1561642,
+    "step": 211
+  },
+  "ugc_738": {
+    "key": "ugc_738",
+    "id": "738",
+    "type": "ugc",
+    "suggestedFilename": "738.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_738.pdf",
+    "size": 6542061,
+    "step": 211
+  },
+  "ugc_739": {
+    "key": "ugc_739",
+    "id": "739",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-739-אחר-(מהאתר).pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_739.pdf",
+    "size": 887970,
+    "step": 216
+  },
+  "ugc_782": {
+    "key": "ugc_782",
+    "id": "782",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-782-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_782.pdf",
+    "size": 592404,
+    "step": 216
+  },
+  "ugc_792": {
+    "key": "ugc_792",
+    "id": "792",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-792-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_792.pdf",
+    "size": 1808473,
+    "step": 216
+  },
+  "ugc_794": {
+    "key": "ugc_794",
+    "id": "794",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-794-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_794.pdf",
+    "size": 3310298,
+    "step": 216
+  },
+  "ugc_816": {
+    "key": "ugc_816",
+    "id": "816",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-816-אחר-(מהאתר).pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_816.pdf",
+    "size": 2396901,
+    "step": 218
+  },
+  "ugc_817": {
+    "key": "ugc_817",
+    "id": "817",
+    "type": "ugc",
+    "suggestedFilename": "817.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_817.pdf",
+    "size": 6174210,
+    "step": 218
+  },
+  "ugc_851": {
+    "key": "ugc_851",
+    "id": "851",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-851-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_851.pdf",
+    "size": 930951,
+    "step": 218
+  },
+  "ugc_855": {
+    "key": "ugc_855",
+    "id": "855",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-855-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_855.pdf",
+    "size": 328755,
+    "step": 218
+  },
+  "ugc_873": {
+    "key": "ugc_873",
+    "id": "873",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-873-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_873.pdf",
+    "size": 1537904,
+    "step": 220
+  },
+  "ugc_888": {
+    "key": "ugc_888",
+    "id": "888",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-888-בקשה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_888.pdf",
+    "size": 930318,
+    "step": 220
+  },
+  "ugc_898": {
+    "key": "ugc_898",
+    "id": "898",
+    "type": "ugc",
+    "suggestedFilename": "898.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_898.pdf",
+    "size": 22662791,
+    "step": 220
+  },
+  "ugc_958": {
+    "key": "ugc_958",
+    "id": "958",
+    "type": "ugc",
+    "suggestedFilename": "958.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_958.pdf",
+    "size": 12389946,
+    "step": 220
+  },
+  "ugc_961": {
+    "key": "ugc_961",
+    "id": "961",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-961-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_961.pdf",
+    "size": 1491182,
+    "step": 222
+  },
+  "ugc_962": {
+    "key": "ugc_962",
+    "id": "962",
+    "type": "ugc",
+    "suggestedFilename": "962.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_962.pdf",
+    "size": 12400760,
+    "step": 222
+  },
+  "ugc_965": {
+    "key": "ugc_965",
+    "id": "965",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-965-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_965.pdf",
+    "size": 906560,
+    "step": 222
+  },
+  "ugc_1029": {
+    "key": "ugc_1029",
+    "id": "1029",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1029-בקשת.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1029.pdf",
+    "size": 411299,
+    "step": 222
+  },
+  "ugc_1031": {
+    "key": "ugc_1031",
+    "id": "1031",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1031-בקשת.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1031.pdf",
+    "size": 1662974,
+    "step": 224
+  },
+  "ugc_1033": {
+    "key": "ugc_1033",
+    "id": "1033",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1033-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1033.pdf",
+    "size": 906560,
+    "step": 224
+  },
+  "ugc_1037": {
+    "key": "ugc_1037",
+    "id": "1037",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1037-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1037.pdf",
+    "size": 881236,
+    "step": 224
+  },
+  "ugc_1038": {
+    "key": "ugc_1038",
+    "id": "1038",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1038-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1038.pdf",
+    "size": 792463,
+    "step": 224
+  },
+  "ugc_1062": {
+    "key": "ugc_1062",
+    "id": "1062",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1062-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1062.pdf",
+    "size": 3429591,
+    "step": 226
+  },
+  "ugc_1079": {
+    "key": "ugc_1079",
+    "id": "1079",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1079-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1079.pdf",
+    "size": 2555317,
+    "step": 226
+  },
+  "ugc_1080": {
+    "key": "ugc_1080",
+    "id": "1080",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1080-אחר-(מהאתר).pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1080.pdf",
+    "size": 1281540,
+    "step": 226
+  },
+  "ugc_1084": {
+    "key": "ugc_1084",
+    "id": "1084",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1084-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1084.pdf",
+    "size": 4207733,
+    "step": 226
+  },
+  "ugc_1085": {
+    "key": "ugc_1085",
+    "id": "1085",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1085-אחר-(מהאתר).pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1085.pdf",
+    "size": 747772,
+    "step": 228
+  },
+  "ugc_1086": {
+    "key": "ugc_1086",
+    "id": "1086",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1086-בקשת.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1086.pdf",
+    "size": 2658736,
+    "step": 228
+  },
+  "ugc_1098": {
+    "key": "ugc_1098",
+    "id": "1098",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1098-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1098.pdf",
+    "size": 828345,
+    "step": 228
+  },
+  "ugc_1101": {
+    "key": "ugc_1101",
+    "id": "1101",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1101-בקשה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1101.pdf",
+    "size": 1561877,
+    "step": 228
+  },
+  "ugc_1102": {
+    "key": "ugc_1102",
+    "id": "1102",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1102-בקשה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1102.pdf",
+    "size": 1110076,
+    "step": 230
+  },
+  "ugc_1117": {
+    "key": "ugc_1117",
+    "id": "1117",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1117-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1117.pdf",
+    "size": 422303,
+    "step": 230
+  },
+  "ugc_1119": {
+    "key": "ugc_1119",
+    "id": "1119",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1119-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1119.pdf",
+    "size": 347558,
+    "step": 230
+  },
+  "ugc_1123": {
+    "key": "ugc_1123",
+    "id": "1123",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1123-בקשה.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1123.pdf",
+    "size": 262961,
+    "step": 230
+  },
+  "ugc_1139": {
+    "key": "ugc_1139",
+    "id": "1139",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1139-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1139.pdf",
+    "size": 1389951,
+    "step": 232
+  },
+  "ugc_1250": {
+    "key": "ugc_1250",
+    "id": "1250",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1250-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1250.pdf",
+    "size": 961483,
+    "step": 232
+  },
+  "ugc_1251": {
+    "key": "ugc_1251",
+    "id": "1251",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1251-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1251.pdf",
+    "size": 1892175,
+    "step": 232
+  },
+  "ugc_1261": {
+    "key": "ugc_1261",
+    "id": "1261",
+    "type": "ugc",
+    "suggestedFilename": "1261.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1261.pdf",
+    "size": 4778162,
+    "step": 232
+  },
+  "ugc_1342": {
+    "key": "ugc_1342",
+    "id": "1342",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1342-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1342.pdf",
+    "size": 1969518,
+    "step": 234
+  },
+  "ugc_1343": {
+    "key": "ugc_1343",
+    "id": "1343",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1343-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1343.pdf",
+    "size": 2131587,
+    "step": 234
+  },
+  "ugc_1345": {
+    "key": "ugc_1345",
+    "id": "1345",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1345-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1345.pdf",
+    "size": 117764,
+    "step": 234
+  },
+  "ugc_1346": {
+    "key": "ugc_1346",
+    "id": "1346",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1346-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1346.pdf",
+    "size": 366455,
+    "step": 234
+  },
+  "ugc_1349": {
+    "key": "ugc_1349",
+    "id": "1349",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1349-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1349.pdf",
+    "size": 785559,
+    "step": 236
+  },
+  "ugc_1350": {
+    "key": "ugc_1350",
+    "id": "1350",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1350-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1350.pdf",
+    "size": 1585075,
+    "step": 236
+  },
+  "ugc_1351": {
+    "key": "ugc_1351",
+    "id": "1351",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1351-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1351.pdf",
+    "size": 1785776,
+    "step": 236
+  },
+  "ugc_1353": {
+    "key": "ugc_1353",
+    "id": "1353",
+    "type": "ugc",
+    "suggestedFilename": "1353.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1353.pdf",
+    "size": 7719697,
+    "step": 236
+  },
+  "ugc_1380": {
+    "key": "ugc_1380",
+    "id": "1380",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1380-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1380.pdf",
+    "size": 2322534,
+    "step": 238
+  },
+  "ugc_1385": {
+    "key": "ugc_1385",
+    "id": "1385",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1385-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1385.pdf",
+    "size": 3869967,
+    "step": 238
+  },
+  "ugc_1869": {
+    "key": "ugc_1869",
+    "id": "1869",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1869-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1869.pdf",
+    "size": 1652822,
+    "step": 238
+  },
+  "ugc_1872": {
+    "key": "ugc_1872",
+    "id": "1872",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1872-אחר-(מהאתר).pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1872.pdf",
+    "size": 1002347,
+    "step": 238
+  },
+  "ugc_1874": {
+    "key": "ugc_1874",
+    "id": "1874",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1874-בקשה-בתיק.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1874.pdf",
+    "size": 780956,
+    "step": 240
+  },
+  "ugc_1328": {
+    "key": "ugc_1328",
+    "id": "1328",
+    "type": "ugc",
+    "suggestedFilename": "1328.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1328.pdf",
+    "size": 11953509,
+    "step": 250
+  },
+  "ugc_1373": {
+    "key": "ugc_1373",
+    "id": "1373",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1373-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1373.pdf",
+    "size": 1763764,
+    "step": 250
+  },
+  "ugc_1375": {
+    "key": "ugc_1375",
+    "id": "1375",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1375-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1375.pdf",
+    "size": 1763764,
+    "step": 250
+  },
+  "ugc_1392": {
+    "key": "ugc_1392",
+    "id": "1392",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1392-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1392.pdf",
+    "size": 3799813,
+    "step": 250
+  },
+  "ugc_1401": {
+    "key": "ugc_1401",
+    "id": "1401",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1401-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1401.pdf",
+    "size": 2012052,
+    "step": 252
+  },
+  "ugc_1415": {
+    "key": "ugc_1415",
+    "id": "1415",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1415-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1415.pdf",
+    "size": 4050476,
+    "step": 252
+  },
+  "ugc_1423": {
+    "key": "ugc_1423",
+    "id": "1423",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1423-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1423.pdf",
+    "size": 1181481,
+    "step": 252
+  },
+  "ugc_1426": {
+    "key": "ugc_1426",
+    "id": "1426",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1426-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1426.pdf",
+    "size": 2588679,
+    "step": 252
+  },
+  "ugc_1427": {
+    "key": "ugc_1427",
+    "id": "1427",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1427-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1427.pdf",
+    "size": 4050476,
+    "step": 257
+  },
+  "ugc_1428": {
+    "key": "ugc_1428",
+    "id": "1428",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1428-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1428.pdf",
+    "size": 2012052,
+    "step": 257
+  },
+  "ugc_1429": {
+    "key": "ugc_1429",
+    "id": "1429",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1429-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1429.pdf",
+    "size": 1181481,
+    "step": 257
+  },
+  "ugc_1442": {
+    "key": "ugc_1442",
+    "id": "1442",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1442-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1442.pdf",
+    "size": 1263014,
+    "step": 257
+  },
+  "ugc_1450": {
+    "key": "ugc_1450",
+    "id": "1450",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1450-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1450.pdf",
+    "size": 2012052,
+    "step": 259
+  },
+  "ugc_1451": {
+    "key": "ugc_1451",
+    "id": "1451",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1451-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1451.pdf",
+    "size": 1181481,
+    "step": 259
+  },
+  "ugc_1452": {
+    "key": "ugc_1452",
+    "id": "1452",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1452-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1452.pdf",
+    "size": 4050476,
+    "step": 259
+  },
+  "ugc_1453": {
+    "key": "ugc_1453",
+    "id": "1453",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1453-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1453.pdf",
+    "size": 1263014,
+    "step": 259
+  },
+  "ugc_1463": {
+    "key": "ugc_1463",
+    "id": "1463",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1463-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1463.pdf",
+    "size": 1291305,
+    "step": 261
+  },
+  "ugc_1519": {
+    "key": "ugc_1519",
+    "id": "1519",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1519-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1519.pdf",
+    "size": 2022789,
+    "step": 261
+  },
+  "ugc_1520": {
+    "key": "ugc_1520",
+    "id": "1520",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1520-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1520.pdf",
+    "size": 2404718,
+    "step": 261
+  },
+  "ugc_1521": {
+    "key": "ugc_1521",
+    "id": "1521",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1521-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1521.pdf",
+    "size": 2228158,
+    "step": 261
+  },
+  "ugc_1526": {
+    "key": "ugc_1526",
+    "id": "1526",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1526-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1526.pdf",
+    "size": 1515971,
+    "step": 263
+  },
+  "ugc_1563": {
+    "key": "ugc_1563",
+    "id": "1563",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1563-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1563.pdf",
+    "size": 1972403,
+    "step": 263
+  },
+  "ugc_1565": {
+    "key": "ugc_1565",
+    "id": "1565",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1565-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1565.pdf",
+    "size": 1339735,
+    "step": 263
+  },
+  "ugc_1587": {
+    "key": "ugc_1587",
+    "id": "1587",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1587-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1587.pdf",
+    "size": 2044685,
+    "step": 263
+  },
+  "ugc_1607": {
+    "key": "ugc_1607",
+    "id": "1607",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1607-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1607.pdf",
+    "size": 2330940,
+    "step": 265
+  },
+  "ugc_1608": {
+    "key": "ugc_1608",
+    "id": "1608",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1608-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1608.pdf",
+    "size": 3456787,
+    "step": 265
+  },
+  "ugc_1609": {
+    "key": "ugc_1609",
+    "id": "1609",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1609-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1609.pdf",
+    "size": 3218791,
+    "step": 265
+  },
+  "ugc_1610": {
+    "key": "ugc_1610",
+    "id": "1610",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1610-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1610.pdf",
+    "size": 1812013,
+    "step": 265
+  },
+  "ugc_1611": {
+    "key": "ugc_1611",
+    "id": "1611",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1611-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1611.pdf",
+    "size": 3668257,
+    "step": 267
+  },
+  "ugc_1619": {
+    "key": "ugc_1619",
+    "id": "1619",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1619-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1619.pdf",
+    "size": 2315509,
+    "step": 267
+  },
+  "ugc_1637": {
+    "key": "ugc_1637",
+    "id": "1637",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1637-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1637.pdf",
+    "size": 2129822,
+    "step": 267
+  },
+  "ugc_1678": {
+    "key": "ugc_1678",
+    "id": "1678",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1678-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1678.pdf",
+    "size": 2129822,
+    "step": 267
+  },
+  "ugc_1680": {
+    "key": "ugc_1680",
+    "id": "1680",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1680-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1680.pdf",
+    "size": 3422705,
+    "step": 269
+  },
+  "ugc_1681": {
+    "key": "ugc_1681",
+    "id": "1681",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1681-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1681.pdf",
+    "size": 2012354,
+    "step": 269
+  },
+  "ugc_1688": {
+    "key": "ugc_1688",
+    "id": "1688",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1688-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1688.pdf",
+    "size": 3062462,
+    "step": 269
+  },
+  "ugc_1691": {
+    "key": "ugc_1691",
+    "id": "1691",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1691-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1691.pdf",
+    "size": 2662023,
+    "step": 269
+  },
+  "ugc_1705": {
+    "key": "ugc_1705",
+    "id": "1705",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1705-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1705.pdf",
+    "size": 1795713,
+    "step": 271
+  },
+  "ugc_1881": {
+    "key": "ugc_1881",
+    "id": "1881",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1881-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1881.pdf",
+    "size": 1795713,
+    "step": 271
+  },
+  "ugc_1955": {
+    "key": "ugc_1955",
+    "id": "1955",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1955-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1955.pdf",
+    "size": 1636470,
+    "step": 271
+  },
+  "ugc_1956": {
+    "key": "ugc_1956",
+    "id": "1956",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1956-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1956.pdf",
+    "size": 1947724,
+    "step": 271
+  },
+  "ugc_1965": {
+    "key": "ugc_1965",
+    "id": "1965",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1965-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1965.pdf",
+    "size": 1636470,
+    "step": 273
+  },
+  "ugc_1966": {
+    "key": "ugc_1966",
+    "id": "1966",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-1966-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1966.pdf",
+    "size": 1947724,
+    "step": 273
+  },
+  "ugc_2003": {
+    "key": "ugc_2003",
+    "id": "2003",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2003-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2003.pdf",
+    "size": 2064145,
+    "step": 273
+  },
+  "ugc_2004": {
+    "key": "ugc_2004",
+    "id": "2004",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2004-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2004.pdf",
+    "size": 2230692,
+    "step": 273
+  },
+  "ugc_2005": {
+    "key": "ugc_2005",
+    "id": "2005",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2005-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2005.pdf",
+    "size": 1906326,
+    "step": 275
+  },
+  "ugc_2018": {
+    "key": "ugc_2018",
+    "id": "2018",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2018-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2018.pdf",
+    "size": 1818714,
+    "step": 275
+  },
+  "ugc_2019": {
+    "key": "ugc_2019",
+    "id": "2019",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2019-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2019.pdf",
+    "size": 2310054,
+    "step": 275
+  },
+  "ugc_2020": {
+    "key": "ugc_2020",
+    "id": "2020",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2020-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2020.pdf",
+    "size": 2298047,
+    "step": 275
+  },
+  "ugc_2036": {
+    "key": "ugc_2036",
+    "id": "2036",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2036-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2036.pdf",
+    "size": 2200114,
+    "step": 277
+  },
+  "ugc_2041": {
+    "key": "ugc_2041",
+    "id": "2041",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2041-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2041.pdf",
+    "size": 2108472,
+    "step": 277
+  },
+  "ugc_2060": {
+    "key": "ugc_2060",
+    "id": "2060",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2060-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2060.pdf",
+    "size": 2002217,
+    "step": 277
+  },
+  "ugc_2067": {
+    "key": "ugc_2067",
+    "id": "2067",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2067-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2067.pdf",
+    "size": 967184,
+    "step": 277
+  },
+  "ugc_2068": {
+    "key": "ugc_2068",
+    "id": "2068",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2068-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2068.pdf",
+    "size": 1090548,
+    "step": 279
+  },
+  "ugc_2089": {
+    "key": "ugc_2089",
+    "id": "2089",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2089-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2089.pdf",
+    "size": 1003925,
+    "step": 279
+  },
+  "ugc_2090": {
+    "key": "ugc_2090",
+    "id": "2090",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2090-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2090.pdf",
+    "size": 1251096,
+    "step": 279
+  },
+  "ugc_2091": {
+    "key": "ugc_2091",
+    "id": "2091",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2091-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2091.pdf",
+    "size": 478315,
+    "step": 279
+  },
+  "ugc_2092": {
+    "key": "ugc_2092",
+    "id": "2092",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2092-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2092.pdf",
+    "size": 1516045,
+    "step": 281
+  },
+  "ugc_2096": {
+    "key": "ugc_2096",
+    "id": "2096",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2096-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2096.pdf",
+    "size": 1329342,
+    "step": 281
+  },
+  "ugc_2097": {
+    "key": "ugc_2097",
+    "id": "2097",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2097-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2097.pdf",
+    "size": 3685095,
+    "step": 281
+  },
+  "ugc_2104": {
+    "key": "ugc_2104",
+    "id": "2104",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2104-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2104.pdf",
+    "size": 1399568,
+    "step": 281
+  },
+  "ugc_2112": {
+    "key": "ugc_2112",
+    "id": "2112",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2112-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2112.pdf",
+    "size": 1499501,
+    "step": 283
+  },
+  "ugc_2170": {
+    "key": "ugc_2170",
+    "id": "2170",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2170-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2170.pdf",
+    "size": 1028182,
+    "step": 283
+  },
+  "ugc_2171": {
+    "key": "ugc_2171",
+    "id": "2171",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2171-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2171.pdf",
+    "size": 1872164,
+    "step": 283
+  },
+  "ugc_2172": {
+    "key": "ugc_2172",
+    "id": "2172",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2172-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2172.pdf",
+    "size": 2458321,
+    "step": 283
+  },
+  "ugc_2173": {
+    "key": "ugc_2173",
+    "id": "2173",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2173-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2173.pdf",
+    "size": 1809113,
+    "step": 285
+  },
+  "ugc_2174": {
+    "key": "ugc_2174",
+    "id": "2174",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2174-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2174.pdf",
+    "size": 1790795,
+    "step": 285
+  },
+  "ugc_2175": {
+    "key": "ugc_2175",
+    "id": "2175",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2175-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2175.pdf",
+    "size": 1860800,
+    "step": 285
+  },
+  "ugc_2176": {
+    "key": "ugc_2176",
+    "id": "2176",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2176-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2176.pdf",
+    "size": 1371967,
+    "step": 285
+  },
+  "ugc_2177": {
+    "key": "ugc_2177",
+    "id": "2177",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2177-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2177.pdf",
+    "size": 1557956,
+    "step": 287
+  },
+  "ugc_2178": {
+    "key": "ugc_2178",
+    "id": "2178",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2178-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2178.pdf",
+    "size": 1544850,
+    "step": 287
+  },
+  "ugc_35": {
+    "key": "ugc_35",
+    "id": "35",
+    "type": "ugc",
+    "suggestedFilename": "20-01-67104-_-_-35-_.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_35.pdf",
+    "size": 1322043,
+    "step": 246
+  },
+  "ugc_36": {
+    "key": "ugc_36",
+    "id": "36",
+    "type": "ugc",
+    "suggestedFilename": "20-01-67104-_-_-36-_.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_36.pdf",
+    "size": 1629172,
+    "step": 246
+  },
+  "ugc_1164": {
+    "key": "ugc_1164",
+    "id": "1164",
+    "type": "ugc",
+    "suggestedFilename": "20-01-67104-_-_-1164-_.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1164.pdf",
+    "size": 683207,
+    "step": 246
+  },
+  "ugc_1274": {
+    "key": "ugc_1274",
+    "id": "1274",
+    "type": "ugc",
+    "suggestedFilename": "20-01-67104-_-_-1274_1.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_1274.pdf",
+    "size": 2225210,
+    "step": 246
+  },
+  "ugc_73": {
+    "key": "ugc_73",
+    "id": "73",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-73-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_73.pdf",
+    "size": 364136,
+    "step": 293
+  },
+  "ugc_100": {
+    "key": "ugc_100",
+    "id": "100",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-100-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_100.pdf",
+    "size": 398462,
+    "step": 293
+  },
+  "ugc_138": {
+    "key": "ugc_138",
+    "id": "138",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-138-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_138.pdf",
+    "size": 352191,
+    "step": 293
+  },
+  "ugc_815": {
+    "key": "ugc_815",
+    "id": "815",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-815-פרוטוקול.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_815.pdf",
+    "size": 402458,
+    "step": 293
+  },
+  "ugc_901": {
+    "key": "ugc_901",
+    "id": "901",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-901-מכתב.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_901.pdf",
+    "size": 257294,
+    "step": 299
+  },
+  "ugc_931": {
+    "key": "ugc_931",
+    "id": "931",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-931-מכתב.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_931.pdf",
+    "size": 546139,
+    "step": 299
+  },
+  "ugc_932": {
+    "key": "ugc_932",
+    "id": "932",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-932-מכתב.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_932.pdf",
+    "size": 764532,
+    "step": 299
+  },
+  "ugc_2189": {
+    "key": "ugc_2189",
+    "id": "2189",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2189-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2189.pdf",
+    "size": 766692,
+    "step": 299
+  },
+  "ugc_2190": {
+    "key": "ugc_2190",
+    "id": "2190",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2190-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2190.pdf",
+    "size": 1880675,
+    "step": 301
+  },
+  "ugc_2191": {
+    "key": "ugc_2191",
+    "id": "2191",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2191-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2191.pdf",
+    "size": 2115453,
+    "step": 301
+  },
+  "ugc_2215": {
+    "key": "ugc_2215",
+    "id": "2215",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2215-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2215.pdf",
+    "size": 1494949,
+    "step": 301
+  },
+  "ugc_2295": {
+    "key": "ugc_2295",
+    "id": "2295",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2295-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2295.pdf",
+    "size": 988504,
+    "step": 301
+  },
+  "ugc_2296": {
+    "key": "ugc_2296",
+    "id": "2296",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2296-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2296.pdf",
+    "size": 1514977,
+    "step": 303
+  },
+  "ugc_2347": {
+    "key": "ugc_2347",
+    "id": "2347",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2347-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2347.pdf",
+    "size": 1646455,
+    "step": 303
+  },
+  "ugc_2348": {
+    "key": "ugc_2348",
+    "id": "2348",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2348-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2348.pdf",
+    "size": 1432565,
+    "step": 303
+  },
+  "ugc_2351": {
+    "key": "ugc_2351",
+    "id": "2351",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2351-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2351.pdf",
+    "size": 1441849,
+    "step": 303
+  },
+  "ugc_2376": {
+    "key": "ugc_2376",
+    "id": "2376",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2376-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2376.pdf",
+    "size": 1382931,
+    "step": 305
+  },
+  "ugc_2532": {
+    "key": "ugc_2532",
+    "id": "2532",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2532-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2532.pdf",
+    "size": 723775,
+    "step": 305
+  },
+  "ugc_2538": {
+    "key": "ugc_2538",
+    "id": "2538",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2538-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2538.pdf",
+    "size": 1855542,
+    "step": 305
+  },
+  "ugc_2539": {
+    "key": "ugc_2539",
+    "id": "2539",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2539-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2539.pdf",
+    "size": 955748,
+    "step": 305
+  },
+  "ugc_2540": {
+    "key": "ugc_2540",
+    "id": "2540",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2540-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2540.pdf",
+    "size": 1235083,
+    "step": 307
+  },
+  "ugc_2561": {
+    "key": "ugc_2561",
+    "id": "2561",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2561-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2561.pdf",
+    "size": 2694147,
+    "step": 307
+  },
+  "ugc_2571": {
+    "key": "ugc_2571",
+    "id": "2571",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2571-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2571.pdf",
+    "size": 1202954,
+    "step": 307
+  },
+  "ugc_2948": {
+    "key": "ugc_2948",
+    "id": "2948",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2948-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2948.pdf",
+    "size": 624881,
+    "step": 307
+  },
+  "ugc_2980": {
+    "key": "ugc_2980",
+    "id": "2980",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-2980-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_2980.pdf",
+    "size": 1177400,
+    "step": 309
+  },
+  "ugc_3029": {
+    "key": "ugc_3029",
+    "id": "3029",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3029-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3029.pdf",
+    "size": 1138428,
+    "step": 309
+  },
+  "ugc_3030": {
+    "key": "ugc_3030",
+    "id": "3030",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3030-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3030.pdf",
+    "size": 1081965,
+    "step": 309
+  },
+  "ugc_3053": {
+    "key": "ugc_3053",
+    "id": "3053",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3053-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3053.pdf",
+    "size": 1216801,
+    "step": 309
+  },
+  "ugc_3172": {
+    "key": "ugc_3172",
+    "id": "3172",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3172-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3172.pdf",
+    "size": 952490,
+    "step": 311
+  },
+  "ugc_3173": {
+    "key": "ugc_3173",
+    "id": "3173",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3173-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3173.pdf",
+    "size": 859808,
+    "step": 311
+  },
+  "ugc_3175": {
+    "key": "ugc_3175",
+    "id": "3175",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3175-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3175.pdf",
+    "size": 839094,
+    "step": 311
+  },
+  "ugc_3535": {
+    "key": "ugc_3535",
+    "id": "3535",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3535-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3535.pdf",
+    "size": 995950,
+    "step": 311
+  },
+  "ugc_3536": {
+    "key": "ugc_3536",
+    "id": "3536",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3536-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3536.pdf",
+    "size": 631378,
+    "step": 313
+  },
+  "ugc_3538": {
+    "key": "ugc_3538",
+    "id": "3538",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3538-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3538.pdf",
+    "size": 753102,
+    "step": 313
+  },
+  "ugc_3539": {
+    "key": "ugc_3539",
+    "id": "3539",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3539-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3539.pdf",
+    "size": 766878,
+    "step": 313
+  },
+  "ugc_3548": {
+    "key": "ugc_3548",
+    "id": "3548",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3548-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3548.pdf",
+    "size": 1006651,
+    "step": 313
+  },
+  "ugc_3549": {
+    "key": "ugc_3549",
+    "id": "3549",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3549-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3549.pdf",
+    "size": 1006651,
+    "step": 315
+  },
+  "ugc_3798": {
+    "key": "ugc_3798",
+    "id": "3798",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-3798-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_3798.pdf",
+    "size": 780104,
+    "step": 315
+  },
+  "ugc_4306": {
+    "key": "ugc_4306",
+    "id": "4306",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4306-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4306.pdf",
+    "size": 1267613,
+    "step": 315
+  },
+  "ugc_4307": {
+    "key": "ugc_4307",
+    "id": "4307",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4307-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4307.pdf",
+    "size": 821513,
+    "step": 315
+  },
+  "ugc_4340": {
+    "key": "ugc_4340",
+    "id": "4340",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4340-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4340.pdf",
+    "size": 661689,
+    "step": 317
+  },
+  "ugc_4491": {
+    "key": "ugc_4491",
+    "id": "4491",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4491-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4491.pdf",
+    "size": 3701771,
+    "step": 317
+  },
+  "ugc_4514": {
+    "key": "ugc_4514",
+    "id": "4514",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4514-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4514.pdf",
+    "size": 2519524,
+    "step": 317
+  },
+  "ugc_4515": {
+    "key": "ugc_4515",
+    "id": "4515",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4515-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4515.pdf",
+    "size": 2465197,
+    "step": 317
+  },
+  "ugc_4807": {
+    "key": "ugc_4807",
+    "id": "4807",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4807-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4807.pdf",
+    "size": 1916242,
+    "step": 319
+  },
+  "ugc_4817": {
+    "key": "ugc_4817",
+    "id": "4817",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4817-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4817.pdf",
+    "size": 4038193,
+    "step": 319
+  },
+  "ugc_4831": {
+    "key": "ugc_4831",
+    "id": "4831",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4831-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4831.pdf",
+    "size": 1670097,
+    "step": 319
+  },
+  "ugc_4832": {
+    "key": "ugc_4832",
+    "id": "4832",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-4832-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_4832.pdf",
+    "size": 1954553,
+    "step": 319
+  },
+  "ugc_5003": {
+    "key": "ugc_5003",
+    "id": "5003",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5003-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5003.pdf",
+    "size": 3097046,
+    "step": 321
+  },
+  "ugc_5004": {
+    "key": "ugc_5004",
+    "id": "5004",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5004-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5004.pdf",
+    "size": 1557661,
+    "step": 321
+  },
+  "ugc_5005": {
+    "key": "ugc_5005",
+    "id": "5005",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5005-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5005.pdf",
+    "size": 2339274,
+    "step": 321
+  },
+  "ugc_5006": {
+    "key": "ugc_5006",
+    "id": "5006",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5006-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5006.pdf",
+    "size": 2106349,
+    "step": 321
+  },
+  "ugc_5007": {
+    "key": "ugc_5007",
+    "id": "5007",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5007-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5007.pdf",
+    "size": 2404833,
+    "step": 323
+  },
+  "ugc_5008": {
+    "key": "ugc_5008",
+    "id": "5008",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5008-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5008.pdf",
+    "size": 1947477,
+    "step": 323
+  },
+  "ugc_5009": {
+    "key": "ugc_5009",
+    "id": "5009",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5009-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5009.pdf",
+    "size": 4597186,
+    "step": 323
+  },
+  "ugc_5138": {
+    "key": "ugc_5138",
+    "id": "5138",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5138-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5138.pdf",
+    "size": 2289621,
+    "step": 323
+  },
+  "ugc_5175": {
+    "key": "ugc_5175",
+    "id": "5175",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5175-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5175.pdf",
+    "size": 2808593,
+    "step": 325
+  },
+  "ugc_5176": {
+    "key": "ugc_5176",
+    "id": "5176",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5176-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5176.pdf",
+    "size": 3663493,
+    "step": 331
+  },
+  "ugc_5177": {
+    "key": "ugc_5177",
+    "id": "5177",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5177-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5177.pdf",
+    "size": 3142345,
+    "step": 331
+  },
+  "ugc_5181": {
+    "key": "ugc_5181",
+    "id": "5181",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5181-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5181.pdf",
+    "size": 2871196,
+    "step": 331
+  },
+  "ugc_5261": {
+    "key": "ugc_5261",
+    "id": "5261",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5261-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5261.pdf",
+    "size": 3304465,
+    "step": 331
+  },
+  "ugc_5288": {
+    "key": "ugc_5288",
+    "id": "5288",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5288-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5288.pdf",
+    "size": 2070098,
+    "step": 333
+  },
+  "ugc_5289": {
+    "key": "ugc_5289",
+    "id": "5289",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5289-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5289.pdf",
+    "size": 2045510,
+    "step": 333
+  },
+  "ugc_5291": {
+    "key": "ugc_5291",
+    "id": "5291",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5291-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5291.pdf",
+    "size": 2320511,
+    "step": 333
+  },
+  "ugc_5292": {
+    "key": "ugc_5292",
+    "id": "5292",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5292-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5292.pdf",
+    "size": 2159653,
+    "step": 333
+  },
+  "ugc_5293": {
+    "key": "ugc_5293",
+    "id": "5293",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5293-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5293.pdf",
+    "size": 1787711,
+    "step": 335
+  },
+  "ugc_5294": {
+    "key": "ugc_5294",
+    "id": "5294",
+    "type": "ugc",
+    "suggestedFilename": "תולעת-המשפט-20-01-67104-מסמכים-נוספים-5294-מסמך.pdf",
+    "stagedPath": "d:\\netanyahu_trails\\staging_site_b\\ugc_5294.pdf",
+    "size": 1730038,
+    "step": 335
+  }
+}

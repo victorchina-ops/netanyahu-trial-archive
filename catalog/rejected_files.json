@@ -1,0 +1,623 @@
+[
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1288_ef5f4568_d421_47c8_8b38_39ca22159c1d_054e4fef44764f4a0300000094b92aa3.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1288_ef5f4568_d421_47c8_8b38_39ca22159c1d_054e4fef44764f4a0300000094b92aa3.pdf",
+    "origin": "telegram",
+    "oid": "1288",
+    "orig_name": "ef5f4568_d421_47c8_8b38_39ca22159c1d_054e4fef44764f4a0300000094b92aa3.pdf",
+    "pages": 15,
+    "reason": "Unrelated court/proceeding (e.g., labor court / press association)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1313_pdf_1.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1313_pdf_1.pdf",
+    "origin": "telegram",
+    "oid": "1313",
+    "orig_name": "מסמך_נטהמשפט.pdf",
+    "pages": 3,
+    "reason": "Unrelated court/proceeding (e.g., labor court / press association)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1334_cd701302_0f2c_46a7_9537_e0eb36f5395f_513a8481386342dea899a069db37703c.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1334_cd701302_0f2c_46a7_9537_e0eb36f5395f_513a8481386342dea899a069db37703c.pdf",
+    "origin": "telegram",
+    "oid": "1334",
+    "orig_name": "cd701302_0f2c_46a7_9537_e0eb36f5395f_513a8481386342dea899a069db37703c.pdf",
+    "pages": 1,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=cd701302_0f2c_46a7_9537_e0eb36f5395f_513a8481386342dea899a069db37703c.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1374_e071ce54_0d5d_4439_833a_a11b9b5e25b9_055236dc44764f4a0300000094b92aa3.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1374_e071ce54_0d5d_4439_833a_a11b9b5e25b9_055236dc44764f4a0300000094b92aa3.pdf",
+    "origin": "telegram",
+    "oid": "1374",
+    "orig_name": "e071ce54_0d5d_4439_833a_a11b9b5e25b9_055236dc44764f4a0300000094b92aa3.pdf",
+    "pages": 8,
+    "reason": "Unrelated court/proceeding (e.g., labor court / press association)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1385_75e7c991_0f07_4ac0_8856_d81655405544_839b06ab54d44e55b93df47b66f0cf46.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1385_75e7c991_0f07_4ac0_8856_d81655405544_839b06ab54d44e55b93df47b66f0cf46.pdf",
+    "origin": "telegram",
+    "oid": "1385",
+    "orig_name": "75e7c991_0f07_4ac0_8856_d81655405544_839b06ab54d44e55b93df47b66f0cf46.pdf",
+    "pages": 9,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=75e7c991_0f07_4ac0_8856_d81655405544_839b06ab54d44e55b93df47b66f0cf46.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1390_2f9dfa99_8ff1_4ca2_a7fb_0b3787f109c7_c21f902574010000090037f69bf44e64.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1390_2f9dfa99_8ff1_4ca2_a7fb_0b3787f109c7_c21f902574010000090037f69bf44e64.pdf",
+    "origin": "telegram",
+    "oid": "1390",
+    "orig_name": "2f9dfa99_8ff1_4ca2_a7fb_0b3787f109c7_c21f902574010000090037f69bf44e64.pdf",
+    "pages": 109,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=2f9dfa99_8ff1_4ca2_a7fb_0b3787f109c7_c21f902574010000090037f69bf44e64.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1536_8ed691e3_c0b6_44fc_bbae_dbb00d4c6a54_396b87bb75010000090037f69cbce55f.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1536_8ed691e3_c0b6_44fc_bbae_dbb00d4c6a54_396b87bb75010000090037f69cbce55f.pdf",
+    "origin": "telegram",
+    "oid": "1536",
+    "orig_name": "8ed691e3_c0b6_44fc_bbae_dbb00d4c6a54_396b87bb75010000090037f69cbce55f.pdf",
+    "pages": 2,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=8ed691e3_c0b6_44fc_bbae_dbb00d4c6a54_396b87bb75010000090037f69cbce55f.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1606_a112366e_252d_4927_8937_8283868b0f5b_bcd0c2ad76010000090037f69d514b33.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1606_a112366e_252d_4927_8937_8283868b0f5b_bcd0c2ad76010000090037f69d514b33.pdf",
+    "origin": "telegram",
+    "oid": "1606",
+    "orig_name": "a112366e_252d_4927_8937_8283868b0f5b_bcd0c2ad76010000090037f69d514b33.pdf",
+    "pages": 12,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=a112366e_252d_4927_8937_8283868b0f5b_bcd0c2ad76010000090037f69d514b33.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1729_73d1c5ab_7990_4fd7_bc78_3b895485c363_ae77a14fdd1648788b47fe8cc8ea167d.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1729_73d1c5ab_7990_4fd7_bc78_3b895485c363_ae77a14fdd1648788b47fe8cc8ea167d.pdf",
+    "origin": "telegram",
+    "oid": "1729",
+    "orig_name": "73d1c5ab_7990_4fd7_bc78_3b895485c363_ae77a14fdd1648788b47fe8cc8ea167d.pdf",
+    "pages": 30,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=73d1c5ab_7990_4fd7_bc78_3b895485c363_ae77a14fdd1648788b47fe8cc8ea167d.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1761_7530aa45_2b68_430d_a459_0e56f6ca89ba_392a45fc77010000090037f69e19d40f.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1761_7530aa45_2b68_430d_a459_0e56f6ca89ba_392a45fc77010000090037f69e19d40f.pdf",
+    "origin": "telegram",
+    "oid": "1761",
+    "orig_name": "7530aa45_2b68_430d_a459_0e56f6ca89ba_392a45fc77010000090037f69e19d40f.pdf",
+    "pages": 43,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=7530aa45_2b68_430d_a459_0e56f6ca89ba_392a45fc77010000090037f69e19d40f.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1825_e2b19508_f980_42bc_8c4a_c31d2f27e617_f10efc362b5e43e3a42ab85fb793b359.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1825_e2b19508_f980_42bc_8c4a_c31d2f27e617_f10efc362b5e43e3a42ab85fb793b359.pdf",
+    "origin": "telegram",
+    "oid": "1825",
+    "orig_name": "e2b19508_f980_42bc_8c4a_c31d2f27e617_f10efc362b5e43e3a42ab85fb793b359.pdf",
+    "pages": 4,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=e2b19508_f980_42bc_8c4a_c31d2f27e617_f10efc362b5e43e3a42ab85fb793b359.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1827_0e31e7e7_35ea_4d1b_acf1_fecf2afda38a_0554401e44764f4a0300000094b92aa3.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1827_0e31e7e7_35ea_4d1b_acf1_fecf2afda38a_0554401e44764f4a0300000094b92aa3.pdf",
+    "origin": "telegram",
+    "oid": "1827",
+    "orig_name": "0e31e7e7_35ea_4d1b_acf1_fecf2afda38a_0554401e44764f4a0300000094b92aa3.pdf",
+    "pages": 90,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=0e31e7e7_35ea_4d1b_acf1_fecf2afda38a_0554401e44764f4a0300000094b92aa3.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1840_8e6b8698_a643_4da5_a132_d42d203a5383_f6b623981b0846ec9c2b8e361050664a.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1840_8e6b8698_a643_4da5_a132_d42d203a5383_f6b623981b0846ec9c2b8e361050664a.pdf",
+    "origin": "telegram",
+    "oid": "1840",
+    "orig_name": "8e6b8698_a643_4da5_a132_d42d203a5383_f6b623981b0846ec9c2b8e361050664a.pdf",
+    "pages": 35,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=8e6b8698_a643_4da5_a132_d42d203a5383_f6b623981b0846ec9c2b8e361050664a.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_1852_d25d2e25_9bd6_4591_a8f6_8bac97dad5e0_399cb8a278010000090037f69e6c9760.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_1852_d25d2e25_9bd6_4591_a8f6_8bac97dad5e0_399cb8a278010000090037f69e6c9760.pdf",
+    "origin": "telegram",
+    "oid": "1852",
+    "orig_name": "d25d2e25_9bd6_4591_a8f6_8bac97dad5e0_399cb8a278010000090037f69e6c9760.pdf",
+    "pages": 2,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=d25d2e25_9bd6_4591_a8f6_8bac97dad5e0_399cb8a278010000090037f69e6c9760.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2043_7.6.2021.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_2043_7.6.2021.pdf",
+    "origin": "telegram",
+    "oid": "2043",
+    "orig_name": "מכתב 7.6.2021.pdf",
+    "pages": 2,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=מכתב 7.6.2021.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2073_6a5ce3f2_9494_499a_91e8_df8dcc82f2f7_056d372a44764f4a0300000094b92aa3.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_2073_6a5ce3f2_9494_499a_91e8_df8dcc82f2f7_056d372a44764f4a0300000094b92aa3.pdf",
+    "origin": "telegram",
+    "oid": "2073",
+    "orig_name": "6a5ce3f2_9494_499a_91e8_df8dcc82f2f7_056d372a44764f4a0300000094b92aa3.pdf",
+    "pages": 40,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=6a5ce3f2_9494_499a_91e8_df8dcc82f2f7_056d372a44764f4a0300000094b92aa3.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2201_78e229ef_ae9e_4505_8aae_67351b698d9a_acdce6767b010000090037f69ff6859c.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_2201_78e229ef_ae9e_4505_8aae_67351b698d9a_acdce6767b010000090037f69ff6859c.pdf",
+    "origin": "telegram",
+    "oid": "2201",
+    "orig_name": "78e229ef_ae9e_4505_8aae_67351b698d9a_acdce6767b010000090037f69ff6859c.pdf",
+    "pages": 23,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=78e229ef_ae9e_4505_8aae_67351b698d9a_acdce6767b010000090037f69ff6859c.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_2317_ac708988_fd52_4093_943f_bd7da0b6cd93_0571fda544764f4a0300000094b92aa3.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_2317_ac708988_fd52_4093_943f_bd7da0b6cd93_0571fda544764f4a0300000094b92aa3.pdf",
+    "origin": "telegram",
+    "oid": "2317",
+    "orig_name": "ac708988_fd52_4093_943f_bd7da0b6cd93_0571fda544764f4a0300000094b92aa3.pdf",
+    "pages": 34,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=ac708988_fd52_4093_943f_bd7da0b6cd93_0571fda544764f4a0300000094b92aa3.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_6524_4_5859291760701741626.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_6524_4_5859291760701741626.pdf",
+    "origin": "telegram",
+    "oid": "6524",
+    "orig_name": "4_5859291760701741626.pdf",
+    "pages": 15,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=4_5859291760701741626.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\staging_telegram\\tg_7587_11.2.2026.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\tg_7587_11.2.2026.pdf",
+    "origin": "telegram",
+    "oid": "7587",
+    "orig_name": "מכתב 11.2.2026.pdf",
+    "pages": 12,
+    "reason": "Missing 67104-01-20 / related-case / Netanyahu court provenance markers (orig=מכתב 11.2.2026.pdf)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1315.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1315.pdf",
+    "origin": "telegram",
+    "oid": "1315",
+    "orig_name": "fe6cba32_75ac_4cc5_b134_39ee7f1490bb_1b97fc4773010000090037f69b7e2781",
+    "pages": 1,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1328.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1328.pdf",
+    "origin": "telegram",
+    "oid": "1328",
+    "orig_name": "9686a353_85b9_41cb_b247_2ed976c5c55d_c9cd913373010000090037f69b74e279",
+    "pages": 7,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1364.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1364.pdf",
+    "origin": "telegram",
+    "oid": "1364",
+    "orig_name": "c80c53eb_8224_4ba0_8552_9d53752f74e0_6cfd1ec273010000090037f69bc8b1f9",
+    "pages": 10,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1377.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1377.pdf",
+    "origin": "telegram",
+    "oid": "1377",
+    "orig_name": "d3a0edc2_7947_4d92_8e85_3cf5ad821e52_5dc697dc73010000090037f69bd74d16",
+    "pages": 11,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1433.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1433.pdf",
+    "origin": "telegram",
+    "oid": "1433",
+    "orig_name": "737c380e_d194_41fc_ab70_8ceefed5139b_cd8e209674010000090037f69c2ca6aa",
+    "pages": 9,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1445.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1445.pdf",
+    "origin": "telegram",
+    "oid": "1445",
+    "orig_name": "74502f0d_a738_4760_a51e_1703c4abe517_f355059674010000090037f69c2c67d7",
+    "pages": 11,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1479.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1479.pdf",
+    "origin": "telegram",
+    "oid": "1479",
+    "orig_name": "69e4111e_70a8_413c_aead_8edde500f6a3_4e523e3f75010000090037f69c6a11f5",
+    "pages": 13,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1482.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1482.pdf",
+    "origin": "telegram",
+    "oid": "1482",
+    "orig_name": "88867b80_9f16_4666_b3d4_1dcd82e541400_de35b94475010000090037f69c6f29f5",
+    "pages": 16,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1501.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1501.pdf",
+    "origin": "telegram",
+    "oid": "1501",
+    "orig_name": "1690c28d_e53d_4c5e_ab49_825cd3894a0a_c8a4aa6e75010000090037f69c8bd3dd",
+    "pages": 23,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1509.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1509.pdf",
+    "origin": "telegram",
+    "oid": "1509",
+    "orig_name": "81a5bf12_0111_4381_90bb_a153e1bde4a0_febfa08d75010000090037f69c9ea27a",
+    "pages": 3,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1596.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1596.pdf",
+    "origin": "telegram",
+    "oid": "1596",
+    "orig_name": "05ae854a_567c_4daa_a0a3_93b933f910df_a144869376010000090037f69d4268b6",
+    "pages": 23,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1642.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1642.pdf",
+    "origin": "telegram",
+    "oid": "1642",
+    "orig_name": "741ea2dc_f385_47b4_bfa4_d65464ddb1cb_7daf23fb76010000090037f69d82357d",
+    "pages": 11,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1738.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1738.pdf",
+    "origin": "telegram",
+    "oid": "1738",
+    "orig_name": "4c606b09_1192_4167_9555_bec05391173b6_2d9684d377010000090037f69e0032ec",
+    "pages": 16,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1753.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1753.pdf",
+    "origin": "telegram",
+    "oid": "1753",
+    "orig_name": "9b110f85_6cfc_48aa_8583_cb97206ec295_f4e2daf277010000090037f69e12f0f2",
+    "pages": 12,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1757.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1757.pdf",
+    "origin": "telegram",
+    "oid": "1757",
+    "orig_name": "2d12246d_e001_472e_acb0_5e69208f63b2e_105830f277010000090037f69e1156e0",
+    "pages": 12,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1935.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1935.pdf",
+    "origin": "telegram",
+    "oid": "1935",
+    "orig_name": "6d3394a3_fd8d_40fb_b158_a54311ffc69a_3900f24079010000090037f69ecf0387",
+    "pages": 13,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1986.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1986.pdf",
+    "origin": "telegram",
+    "oid": "1986",
+    "orig_name": "4f165132_73e6_4b1d_a6b9_1910c3f891da_9931bb8d79010000090037f69ef50f8a",
+    "pages": 2,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_1987.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_1987.pdf",
+    "origin": "telegram",
+    "oid": "1987",
+    "orig_name": "c14dfd81_86ed_4b2f_bc91_e25c65ec24eb_5c34bb8d79010000090037f69ef52532",
+    "pages": 4,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_2030.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_2030.pdf",
+    "origin": "telegram",
+    "oid": "2030",
+    "orig_name": "3d4ba1b1_ce9b_4f6f_8a33_9acb5345fd06_4cf15ce079010000090037f69f22fc6c",
+    "pages": 9,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_2082.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_2082.pdf",
+    "origin": "telegram",
+    "oid": "2082",
+    "orig_name": "52269e08_d6af_412e_8e8d_d547eaf39267_5c4b4b4d7a010000090037f69f66c48e",
+    "pages": 18,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_2097.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_2097.pdf",
+    "origin": "telegram",
+    "oid": "2097",
+    "orig_name": "3c755cf5_3ff1_4308_b026_f885f08a3190_f15342707a010000090037f69f79e86e",
+    "pages": 10,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_2110.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_2110.pdf",
+    "origin": "telegram",
+    "oid": "2110",
+    "orig_name": "624052b1_eac5_4912_9f51_0ff1301f2473_4ee062857a010000090037f69f8ce5b1",
+    "pages": 21,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_2168.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_2168.pdf",
+    "origin": "telegram",
+    "oid": "2168",
+    "orig_name": "9975a514_ab90_412a_93a8_bd643bc06ae5_510638167b010000090037f69fd6bbed",
+    "pages": 13,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\01_pleadings\\0000-00-00__plead__tg_2276.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__plead__tg_2276.pdf",
+    "origin": "telegram",
+    "oid": "2276",
+    "orig_name": "b59f59a5_ef90_411b_a90e_fe0aa84abb12_b3dff2587c010000090037f6a048d37c",
+    "pages": 12,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1284.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1284.pdf",
+    "origin": "telegram",
+    "oid": "1284",
+    "orig_name": "d802175f_007f_43b1_9288_8d5fdabb2610_c5af9e0e73010000090037f69b5c3703",
+    "pages": 112,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1291.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1291.pdf",
+    "origin": "telegram",
+    "oid": "1291",
+    "orig_name": "1ea9fd0a_84f0_4b39_aad4_9237376fa945_8108ccda72010000090037f69b37fb78",
+    "pages": 42,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1293.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1293.pdf",
+    "origin": "telegram",
+    "oid": "1293",
+    "orig_name": "52b433ea_8d9a_4a04_9e2e_310110f650c1_5239d1fa72010000090037f69b4c6328",
+    "pages": 46,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1340.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1340.pdf",
+    "origin": "telegram",
+    "oid": "1340",
+    "orig_name": "2a13efd3_9f01_4e01_9d80_99e6c2882577_324b9b8a73010000090037f69ba5800d",
+    "pages": 122,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1358.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1358.pdf",
+    "origin": "telegram",
+    "oid": "1358",
+    "orig_name": "5e232dc3_c9ee_4349_8bbc_67096a85c5dd_abe5b1ae73010000090037f69bbaa3af",
+    "pages": 39,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1402.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1402.pdf",
+    "origin": "telegram",
+    "oid": "1402",
+    "orig_name": "28cbd602_9dfa_4591_9061_9d5031ab5c9e_9508882474010000090037f69bf3102f",
+    "pages": 29,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1649.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1649.pdf",
+    "origin": "telegram",
+    "oid": "1649",
+    "orig_name": "93a99e85_d78f_4ce4_ba52_54673854ee38_0516781477010000090037f69d8d85ec",
+    "pages": 42,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1655.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1655.pdf",
+    "origin": "telegram",
+    "oid": "1655",
+    "orig_name": "ddd183f3_a730_4c12_a3bf_3bd8be965cc3_58ee9e2377010000090037f69d983c25",
+    "pages": 28,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1715.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1715.pdf",
+    "origin": "telegram",
+    "oid": "1715",
+    "orig_name": "f22538d8_11ee_4af0_ae16_0f471a5de58d_eaccc1af77010000090037f69deaad2e",
+    "pages": 85,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1722.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1722.pdf",
+    "origin": "telegram",
+    "oid": "1722",
+    "orig_name": "87b52629_e4bd_4eb6_954d_e01e62531538_8add41c377010000090037f69df10499",
+    "pages": 60,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1724.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1724.pdf",
+    "origin": "telegram",
+    "oid": "1724",
+    "orig_name": "21b9dd8e_292c_4f7f_b54d_c12eac0453e2_8f5991c477010000090037f69df42f2e",
+    "pages": 48,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1773.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1773.pdf",
+    "origin": "telegram",
+    "oid": "1773",
+    "orig_name": "a4ed4839_ebd6_4173_bcce_aa7741837d8b_7477e41078010000090037f69e2346eb",
+    "pages": 44,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1778.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1778.pdf",
+    "origin": "telegram",
+    "oid": "1778",
+    "orig_name": "0d48ccdf_6ba5_4a67_9518_12f71ff8f5dd_3989951678010000090037f69e293621",
+    "pages": 39,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1794.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1794.pdf",
+    "origin": "telegram",
+    "oid": "1794",
+    "orig_name": "יומן-נתניהו",
+    "pages": 360,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1798.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1798.pdf",
+    "origin": "telegram",
+    "oid": "1798",
+    "orig_name": "db253bb3_d4e0_49e2_b4cb_580e565c071d_3873113f78010000090037f69e42fc0d",
+    "pages": 29,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1812.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1812.pdf",
+    "origin": "telegram",
+    "oid": "1812",
+    "orig_name": "4b24fc5a_a915_4c8b_a059_f670458e2f09_661a5c5878010000090037f69e500ab6",
+    "pages": 118,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1868.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1868.pdf",
+    "origin": "telegram",
+    "oid": "1868",
+    "orig_name": "750e2a35_afe2_45bc_8e98_cda41dddd4d9_570e30c078010000090037f69e7d8f21",
+    "pages": 62,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1884.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1884.pdf",
+    "origin": "telegram",
+    "oid": "1884",
+    "orig_name": "f018a5d1_9d99_42d0_a52a_ab1e77e0d60f_4b51bfe378010000090037f69e8dbc8f",
+    "pages": 90,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1901.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1901.pdf",
+    "origin": "telegram",
+    "oid": "1901",
+    "orig_name": "ba04e04a_b175_4f07_8edb_f1a578e6cb11_032a8afd78010000090037f69ea4563d",
+    "pages": 33,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1912.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1912.pdf",
+    "origin": "telegram",
+    "oid": "1912",
+    "orig_name": "feedbbf2_23b9_47dd_8832_cd2e173248b4_cc6b9c0d79010000090037f69eac36ba",
+    "pages": 25,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1916.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1916.pdf",
+    "origin": "telegram",
+    "oid": "1916",
+    "orig_name": "d1bcff99_0006_4f34_8c8a_59de93038af3_50266c1379010000090037f69eb1f5b7",
+    "pages": 46,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_1971.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_1971.pdf",
+    "origin": "telegram",
+    "oid": "1971",
+    "orig_name": "bb7b94b5_379c_4950_96c7_47ee8e30757a_ae1d4f8379010000090037f69eed1594",
+    "pages": 198,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_2005.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_2005.pdf",
+    "origin": "telegram",
+    "oid": "2005",
+    "orig_name": "f1fc785d_f5b8_4263_87a5_eb6cd6a83eaa_e8ff93a279010000090037f69effeb81",
+    "pages": 110,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_2013.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_2013.pdf",
+    "origin": "telegram",
+    "oid": "2013",
+    "orig_name": "6a716347_a48b_4ceb_a7e4_92fa5c92467a_a5c835bd79010000090037f69f0ee49f",
+    "pages": 29,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  },
+  {
+    "original_path": "d:\\netanyahu_trails\\documents\\05_protocols_verbatim\\0000-00-00__proto_verb__tg_2020.pdf",
+    "quarantine_path": "d:\\netanyahu_trails\\quarantine_rejected\\0000-00-00__proto_verb__tg_2020.pdf",
+    "origin": "telegram",
+    "oid": "2020",
+    "orig_name": "023c5860_d858_44d8_9ff9_0a7b426e103c_7cf6a4c679010000090037f69f1625a7",
+    "pages": 156,
+    "reason": "Visually triaged on page-1 contact sheet: unrelated civil defamation/FOIA suit (not ת\"פ 67104-01-20)"
+  }
+]

@@ -1,0 +1,170 @@
+=== DOC_ID: 2021-03-15__plead__sb_ugc_1270 | DATE: 2021-03-15 | CATEGORY: 01_pleadings | TITLE: תגובה/תשובה ===
+=== PDF_PAGE=1 PROTO_PAGE=? ===
+=== PDF_PAGE=2 PROTO_PAGE=? ===
+[L0001] 1
+[L0002] 2
+[L0003] 1
+[L0004] 2
+=== PDF_PAGE=3 PROTO_PAGE=? ===
+=== PDF_PAGE=4 PROTO_PAGE=? ===
+=== PDF_PAGE=5 PROTO_PAGE=? ===
+=== PDF_PAGE=6 PROTO_PAGE=? ===
+=== PDF_PAGE=7 PROTO_PAGE=? ===
+=== PDF_PAGE=8 PROTO_PAGE=? ===
+=== PDF_PAGE=9 PROTO_PAGE=? ===
+=== PDF_PAGE=10 PROTO_PAGE=? ===
+=== PDF_PAGE=11 PROTO_PAGE=? ===
+[L0005] Amit Hadad, Adv.
+[L0006] Ariel Roth, Adv.
+[L0007] Ori Shenhar, Adv.
+[L0008] Benzi (Barouch) Liberman, Adv.
+[L0009] Hanoch Ehrlich, Adv.
+[L0010] Tamar Heimowitz-Richter, Adv.
+[L0011] Shay Ben-Nathan, Adv.
+[L0012] Eliyahu Weiss, Adv.
+[L0013] Eyal Sternberg, Adv.
+[L0014] Oded Shahar, Adv.
+[L0015] Nechami Mizlish-Volk, Adv.
+[L0016] Noa Milstein, Adv.
+[L0017] Eldad Tsabari, Adv.
+[L0018] Orit Meizlik, Adv.
+[L0019] Maayan Rossmann, Adv.
+[L0020] Ye'ela Tsaflaui, Adv.
+[L0021] Avichai Yehosef, Adv.
+[L0022] Or Peled, Adv.
+[L0023] Yair Leshem, Adv.
+[L0024] Ran Magar, Adv.
+[L0025] Maya Nouri Shaked, Adv.
+[L0026] Michal Goffer Daphne, Adv.
+[L0027] Efrat Doroni, Adv.
+[L0028] Rona Wolak, Adv.
+[L0029] 1
+=== PDF_PAGE=12 PROTO_PAGE=? ===
+[L0030] 2
+[L0031] 3
+[L0032] 1
+[L0033] 2
+[L0034] 4
+[L0035] 5
+[L0036] 3
+[L0037] 6
+[L0038] 7
+[L0039] 1
+[L0040] 2
+[L0041] 3
+[L0042] 1216116
+[L0043] -
+[L0044] testimony
+[L0045] -
+[L0046] segal
+[L0047] -
+[L0048] investigations/shaya
+[L0049] -
+[L0050] law/netanyahus
+[L0051] -
+[L0052] https://13news.co.il/item/news/domestic/crime
+=== PDF_PAGE=13 PROTO_PAGE=? ===
+[L0053] 8
+[L0054] 9
+[L0055] 10
+=== PDF_PAGE=14 PROTO_PAGE=? ===
+=== PDF_PAGE=15 PROTO_PAGE=? ===
+=== PDF_PAGE=16 PROTO_PAGE=? ===
+=== PDF_PAGE=17 PROTO_PAGE=? ===
+=== PDF_PAGE=18 PROTO_PAGE=? ===
+=== PDF_PAGE=19 PROTO_PAGE=? ===
+=== PDF_PAGE=20 PROTO_PAGE=? ===
+=== PDF_PAGE=21 PROTO_PAGE=? ===
+=== PDF_PAGE=22 PROTO_PAGE=? ===
+=== PDF_PAGE=23 PROTO_PAGE=? ===
+=== PDF_PAGE=24 PROTO_PAGE=? ===
+=== PDF_PAGE=25 PROTO_PAGE=? ===
+=== PDF_PAGE=26 PROTO_PAGE=? ===
+=== PDF_PAGE=27 PROTO_PAGE=? ===
+=== PDF_PAGE=28 PROTO_PAGE=? ===
+=== PDF_PAGE=29 PROTO_PAGE=? ===
+=== PDF_PAGE=30 PROTO_PAGE=? ===
+=== PDF_PAGE=31 PROTO_PAGE=? ===
+=== PDF_PAGE=32 PROTO_PAGE=? ===
+=== PDF_PAGE=33 PROTO_PAGE=? ===
+=== PDF_PAGE=34 PROTO_PAGE=? ===
+=== PDF_PAGE=35 PROTO_PAGE=? ===
+=== PDF_PAGE=36 PROTO_PAGE=? ===
+[L0056] Amit Hadad, Adv.
+[L0057] Ariel Roth, Adv.
+[L0058] Ori Shenhar, Adv.
+[L0059] Benzi (Barouch) Liberman, Adv.
+[L0060] Hanoch Ehrlich, Adv.
+[L0061] Tamar Heimowitz-Richter, Adv.
+[L0062] Shay Ben-Nathan, Adv.
+[L0063] Eliyahu Weiss, Adv.
+[L0064] Eyal Sternberg, Adv.
+[L0065] Oded Shahar, Adv.
+[L0066] Nechami Mizlish-Volk, Adv.
+[L0067] Noa Milstein, Adv.
+[L0068] Eldad Tsabari, Adv.
+[L0069] Orit Meizlik, Adv.
+[L0070] Maayan Rossmann, Adv.
+[L0071] Ye'ela Tsaflaui, Adv.
+[L0072] Avichai Yehosef, Adv.
+[L0073] Or Peled, Adv.
+[L0074] Yair Leshem, Adv.
+[L0075] Ran Magar, Adv.
+[L0076] Maya Nouri Shaked, Adv.
+[L0077] Michal Goffer Daphne, Adv.
+[L0078] Efrat Doroni, Adv.
+[L0079] Rona Wolak, Adv.
+=== PDF_PAGE=37 PROTO_PAGE=? ===
+[L0080] 1
+[L0081] 2
+[L0082] 3
+[L0083] 4
+[L0084] 1
+[L0085] 2
+[L0086] 5
+[L0087] 6
+[L0088] 1
+[L0089] 2
+=== PDF_PAGE=38 PROTO_PAGE=? ===
+=== PDF_PAGE=39 PROTO_PAGE=? ===
+=== PDF_PAGE=40 PROTO_PAGE=? ===
+=== PDF_PAGE=41 PROTO_PAGE=? ===
+=== PDF_PAGE=42 PROTO_PAGE=? ===
+[L0090] Amit Hadad, Adv.
+[L0091] Ariel Roth, Adv.
+[L0092] Ori Shenhar, Adv.
+[L0093] Benzi (Barouch) Liberman, Adv.
+[L0094] Hanoch Ehrlich, Adv.
+[L0095] Tamar Heimowitz-Richter, Adv.
+[L0096] Shay Ben-Nathan, Adv.
+[L0097] Eliyahu Weiss, Adv.
+[L0098] Eyal Sternberg, Adv.
+[L0099] Oded Shahar, Adv.
+[L0100] Nechami Mizlish-Volk, Adv.
+[L0101] Noa Milstein, Adv.
+[L0102] Eldad Tsabari, Adv.
+[L0103] Orit Meizlik, Adv.
+[L0104] Maayan Rossmann, Adv.
+[L0105] Ye'ela Tsaflaui, Adv.
+[L0106] Avichai Yehosef, Adv.
+[L0107] Or Peled, Adv.
+[L0108] Yair Leshem, Adv.
+[L0109] Ran Magar, Adv.
+[L0110] Maya Nouri Shaked, Adv.
+[L0111] Michal Goffer Daphne, Adv.
+[L0112] Efrat Doroni, Adv.
+[L0113] Rona Wolak, Adv.
+[L0114] zeev@zliond.com
+[L0115] 1
+=== PDF_PAGE=43 PROTO_PAGE=? ===
+[L0116] 2
+[L0117] 1
+[L0118] 2
+[L0119] 3
+[L0120] 4
+[L0121] 5
+[L0122] 6
+[L0123] 7
+[L0124] 8
+[L0125] 1
+[L0126] 2
