@@ -745,6 +745,7 @@
     `;
 
     renderCaseCastStrip(state.activeCaseId);
+    renderCasePrecedents(c);
 
     els.caseComponentsCount.textContent = String(c.components.length);
     state.allComponentsExpanded = false;
@@ -808,6 +809,51 @@
     }
   }
 
+  function renderCasePrecedents(caseObj) {
+    if (!els.casePrecedentsContainer) return;
+    const precs = caseObj?.precedents || [];
+    if (!precs.length) {
+      els.casePrecedentsContainer.innerHTML = "";
+      els.casePrecedentsContainer.hidden = true;
+      return;
+    }
+    els.casePrecedentsContainer.hidden = false;
+    els.casePrecedentsContainer.innerHTML = `
+      <div class="case-cast-header">
+        <strong class="heading-with-icon" style="gap:0.45rem;">
+          <img class="heading-inline-icon" src="./assets/images/icons/icon-scales-seal.webp?v=prec1" alt="" width="24" height="24" loading="lazy" />
+          <span>אדני הפסיקה והתקדימים המנחים בתיק זה (<span class="mono-num">${precs.length}</span>)</span>
+        </strong>
+        <span>הלכות בית המשפט העליון והערכאות הקודמות והיישום הדו-צדדי שלהן על הראיות בתיק.</span>
+      </div>
+      <div class="precedents-grid">
+        ${precs
+          .map(
+            (pr) => `
+          <article class="precedent-card">
+            <div class="prec-head">
+              <div class="prec-cite">${escapeHtml(pr.cite)}</div>
+              <div class="prec-note">${escapeHtml(pr.courtNote)}</div>
+            </div>
+            <p class="prec-rule"><strong>הכלל המשפטי:</strong> ${escapeHtml(pr.rule)}</p>
+            <div class="prec-split">
+              <div class="prec-box is-pros">
+                <strong>יישום התביעה / שופט מחמיר:</strong>
+                <span>${escapeHtml(pr.prosecutionUse)}</span>
+              </div>
+              <div class="prec-box is-bench">
+                <strong>יישום הסימולציה / ההגנה:</strong>
+                <span>${escapeHtml(pr.benchApplication)}</span>
+              </div>
+            </div>
+          </article>
+        `
+          )
+          .join("")}
+      </div>
+    `;
+  }
+
   /* ========================================================================
      Dual-Lens Bench Matrix (#dual-lens)
      ======================================================================== */
@@ -866,6 +912,11 @@
               <span style="font-weight:700; color:var(--ink-muted);">אסמכתאות ליבה:</span>
               ${chips}
             </div>
+            ${
+              item.precedentsNote
+                ? `<div class="lens-precedents-strip">${escapeHtml(item.precedentsNote)}</div>`
+                : ""
+            }
           </article>
         `;
       })
@@ -1783,6 +1834,7 @@
     els.caseSwitcherBar = $("case-switcher-bar");
     els.caseHeroContainer = $("case-hero-container");
     els.caseCastContainer = $("case-cast-container");
+    els.casePrecedentsContainer = $("case-precedents-container");
     els.caseComponentsCount = $("case-components-count");
     els.toggleAllBtn = $("toggle-all-components-btn");
     els.caseComponentsStack = $("case-components-stack");

@@ -2719,12 +2719,100 @@ a:hover {
 }
 
 /* Case Cast Strip (#cases) */
-.case-cast-section {
+.case-cast-section,
+.case-precedents-section {
   margin-bottom: 1.5rem;
   background: var(--surface-pure);
   border: 1px solid var(--rule-hairline);
   border-radius: var(--radius-sharp);
   padding: 1rem 1.15rem;
+}
+
+.precedents-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.precedent-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.9rem 1rem;
+  background: var(--surface-elevated);
+  border: 1px solid var(--rule-hairline);
+  border-inline-start: 3px solid var(--seal-bronze);
+  border-radius: var(--radius-sharp);
+}
+
+.prec-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.prec-cite {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--ink-chamber);
+  line-height: 1.3;
+}
+
+.prec-note {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--seal-bronze);
+}
+
+.prec-rule {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--ink-body);
+}
+
+.prec-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-top: auto;
+}
+
+.prec-box {
+  padding: 0.55rem 0.68rem;
+  background: var(--surface-pure);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-chip);
+  font-size: 0.8rem;
+  line-height: 1.44;
+  color: var(--ink-body);
+}
+
+.prec-box strong {
+  display: block;
+  font-size: 0.77rem;
+  color: var(--ink-chamber);
+  margin-bottom: 0.2rem;
+}
+
+.prec-box.is-pros {
+  border-inline-start: 2px solid var(--split-ink);
+}
+
+.prec-box.is-bench {
+  border-inline-start: 2px solid var(--docket-cobalt);
+}
+
+.lens-precedents-strip {
+  margin-top: 0.7rem;
+  padding: 0.55rem 0.78rem;
+  background: var(--seal-bronze-soft);
+  border: 1px solid rgba(148, 109, 54, 0.28);
+  border-inline-start: 3px solid var(--seal-bronze);
+  border-radius: var(--radius-chip);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-chamber);
 }
 
 .case-cast-header {
@@ -3745,6 +3833,8 @@ a:hover {
   .dossier-facts-grid,
   .figures-grid,
   .cast-mini-grid,
+  .precedents-grid,
+  .prec-split,
   .verdict-bench-strip,
   .scorecards-grid,
   .case-switcher-bar,
