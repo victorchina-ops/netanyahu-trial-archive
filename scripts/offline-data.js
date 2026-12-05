@@ -22,7 +22,7 @@
     script.onerror = () => {
       script.remove();
       pending.delete(key);
-      request.reject(new Error("קובץ הנתונים חסר. יש לחלץ את כל תוכן קובץ ה־ZIP ולפתוח שוב את האתר."));
+      request.reject(new Error("קובץ הנתונים חסר. יש לחלץ את כל תוכן קובץ ה-ZIP ולפתוח שוב את האתר."));
     };
     script.src = path;
     document.head.append(script);

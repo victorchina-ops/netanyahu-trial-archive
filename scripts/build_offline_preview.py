@@ -10,13 +10,13 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 
-READ_ME = """ארכיון משפט נתניהו — מהדורה מקומית
+READ_ME = """ארכיון משפט נתניהו - מהדורה מקומית
 
 חלצו את כל הקבצים לאותה תיקייה ופתחו את index.html בדפדפן.
 הקטלוג, טקסט המסמכים, הניתוחים, התמונות והגופנים כלולים במהדורה.
-קישורים לקובצי ה־PDF המקוריים ולמקורות חיצוניים דורשים חיבור לאינטרנט.
+קישורים לקובצי ה-PDF המקוריים ולמקורות חיצוניים דורשים חיבור לאינטרנט.
 
-Netanyahu Trial Archive — offline edition
+Netanyahu Trial Archive - offline edition
 
 Extract the entire ZIP into one folder and open index.html in your browser.
 The catalog, document texts, analysis, images and fonts are included.

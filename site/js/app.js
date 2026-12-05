@@ -55,6 +55,28 @@
       .replace(/"/g, "&quot;");
   }
 
+  function standardHyphens(text) {
+    return text.replace(/[\u05be\u2010-\u2015]/g, "-");
+  }
+
+  function editorialText(text) {
+    // The published analyses mark verbatim testimony with guillemets.
+    return text.replace(/«[^»]*»|[\u05be\u2010-\u2015]/g, match => match.length === 1 ? "-" : match);
+  }
+
+  function renderEditorialProse(container, html) {
+    container.innerHTML = html;
+    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) {
+      const node = walker.currentNode;
+      if (!node.parentElement.closest("blockquote, q, pre")) {
+        const text = editorialText(node.data);
+        if (text !== node.data) node.data = text;
+      }
+    }
+    container.querySelectorAll("a[title]").forEach(link => { link.title = editorialText(link.title); });
+  }
+
   function formatHeDate(dateStr) {
     if (!dateStr || dateStr === "0000-00-00" || dateStr.length < 10) return "תאריך לא צוין";
     return `${dateStr.slice(8, 10)}.${dateStr.slice(5, 7)}.${dateStr.slice(0, 4)}`;
@@ -276,10 +298,10 @@
   }
 
   function normalizePersonKey(name) {
-    return String(name || "")
+    return standardHyphens(String(name || ""))
       .replace(/^(?:כב׳\s+השופטת\s+|כב׳\s+השופט\s+|פרופ׳\s+|עו״ד\s+|ד״ר\s+|רנ״צ\s+\(דימ׳\)\s+)/g, "")
       .replace(/["'׳״]/g, "")
-      .replace(/\s+/g, " ")
+      .replace(/[-\s]+/g, " ")
       .trim();
   }
 
@@ -326,17 +348,17 @@
   });
 
   function timelineDateStamp(label) {
+    label = standardHyphens(label);
     const years = label.match(/(?:19|20)\d{2}/g);
     if (!years) return escapeHtml(label);
     const first = years[0];
     const last = years[years.length - 1];
-    const period = first === last ? first : `${first}–${last}`;
-    const justYears = /^\d{4}(?:[-–]\d{4})?$/.test(label);
+    const period = first === last ? first : `${first}-${last}`;
+    const justYears = /^\d{4}(?:-\d{4})?$/.test(label);
     let detail = "";
     if (!justYears) {
       detail = label
-        .replace(/(\d{4})[-–](?=\d{2}\.)/g, "$1 עד ")
-        .replace(/ו-(?=\d)/g, "ו־")
+        .replace(/(\d{4})-(?=\d{2}\.)/g, "$1 עד ")
         .replace(/(\d{2})\.(\d{2})\.(\d{4})/g, (_, day, month, year) => {
           const date = new Date(Date.UTC(Number(year), Number(month) - 1, Number(day)));
           return `${timelineDayMonth.format(date)} ${year}`;
@@ -365,7 +387,7 @@
           <img class="tl-track-icon" src="./assets/images/icons/icon-${info.icon}.webp?v=engraved" width="44" height="44" alt="" />
           <span class="tl-track-copy">
             <span class="tl-track-title">${info.title}</span>
-            <span class="tl-track-sub"><bdi class="tl-track-period" dir="ltr">${escapeHtml(track.period.replace("-", "–"))}</bdi><span class="tl-track-count">${trackCounts[track.id]} תחנות</span></span>
+            <span class="tl-track-sub"><bdi class="tl-track-period" dir="ltr">${escapeHtml(standardHyphens(track.period))}</bdi><span class="tl-track-count">${trackCounts[track.id]} תחנות</span></span>
           </span>
         </button>`;
     }).join("");
@@ -635,7 +657,7 @@
     els.verdictProbStrip.innerHTML = `
       <div class="verdict-prob-head">
         <strong>הערכת סיכויים אנליטית להכרעות באישומים (%)</strong>
-        <span>המודל מעריך את הסיכוי לכל תוצאה לפי מסמכי ההליך ותקדימי העליון, נכון ל־3 בדצמבר 2026. בתיק 4000 מוצג אומדן נפרד לכל עבירה.</span>
+        <span>המודל מעריך את הסיכוי לכל תוצאה לפי מסמכי ההליך ותקדימי העליון, נכון ל-3 בדצמבר 2026. בתיק 4000 מוצג אומדן נפרד לכל עבירה.</span>
       </div>
       <div class="verdict-prob-cards">
         ${items
@@ -826,7 +848,7 @@
       const syn = state.legalContent[c.synthesisKey];
       els.caseSynthesisTitle.textContent = `סינתזה ראייתית ומשפטית מלאה - ${c.tabLabel}`;
       els.caseSynthesisMeta.textContent = `${syn.toc.length} פרקי ניתוח`;
-      els.caseSynthesisProse.innerHTML = syn.html;
+      renderEditorialProse(els.caseSynthesisProse, syn.html);
     }
   }
 
@@ -957,7 +979,7 @@
     return tocItems
       .map(
         (t) =>
-          `<li><a href="${escapeHtml(verdictHash(key, t.id))}" class="toc-link level-${t.level}" data-toc-target="${escapeHtml(t.id)}">${escapeHtml(t.text)}</a></li>`
+          `<li><a href="${escapeHtml(verdictHash(key, t.id))}" class="toc-link level-${t.level}" data-toc-target="${escapeHtml(t.id)}">${escapeHtml(editorialText(t.text))}</a></li>`
       )
       .join("");
   }
@@ -973,7 +995,7 @@
 
     if (!state.legalContent || !state.legalContent[key]) return;
     const entry = state.legalContent[key];
-    els.verdictProse.innerHTML = entry.html;
+    renderEditorialProse(els.verdictProse, entry.html);
     const tocHtml = buildTocMarkup(entry.toc, key);
     els.verdictTocList.innerHTML = tocHtml;
     els.verdictTocMobile.innerHTML = tocHtml;
@@ -1023,7 +1045,7 @@
      ======================================================================== */
   function renderMissingAndReleases() {
     if (state.legalContent && state.legalContent.missing_report) {
-      els.missingReportProse.innerHTML = state.legalContent.missing_report.html;
+      renderEditorialProse(els.missingReportProse, state.legalContent.missing_report.html);
     }
     const manifest = state.releasesManifest;
     if (!manifest || !manifest.releases) return;
@@ -1066,7 +1088,7 @@
      784-Document Archival Explorer (#archive)
      ======================================================================== */
   function normalizeCatalogQuery(text) {
-    return text.normalize("NFKC").toLowerCase()
+    return standardHyphens(text.normalize("NFKC")).toLowerCase()
       .replace(/[\u05f3'’‘`´]/g, "")
       .replace(/[\u05f4"“”]/g, "")
       .replace(/[\u0591-\u05c7]/g, "")
@@ -1220,7 +1242,7 @@
       els.protoMatchBanner.hidden = false;
       els.protoMatchBanner.textContent = protoMatchesCount === 1
         ? `עמוד ${formatNumber(targetPageNum)} נמצא בתמליל הבא.`
-        : `עמוד ${formatNumber(targetPageNum)} נמצא ב־${formatNumber(protoMatchesCount)} תמלילים.`;
+        : `עמוד ${formatNumber(targetPageNum)} נמצא ב-${formatNumber(protoMatchesCount)} תמלילים.`;
     } else {
       els.protoMatchBanner.hidden = true;
     }
@@ -1258,7 +1280,7 @@
     els.archiveCountLabel.textContent = total === 1 ? "מסמך אחד" : `${formatNumber(total)} מסמכים`;
     els.archivePageLabel.textContent = totalPages > 1 ? `עמוד ${state.currentPage} מתוך ${totalPages}` : "";
     els.pageIndicator.textContent = `${state.currentPage} / ${totalPages}`;
-    els.archiveRangeFooter.textContent = total ? `מסמכים ${startIdx + 1}–${endIdx} מתוך ${formatNumber(total)}` : "";
+    els.archiveRangeFooter.textContent = total ? `מסמכים ${startIdx + 1}-${endIdx} מתוך ${formatNumber(total)}` : "";
     els.pagePrevBtn.disabled = state.currentPage <= 1;
     els.pageNextBtn.disabled = state.currentPage >= totalPages;
     els.pageNextBtn.closest("nav").hidden = totalPages <= 1;
@@ -1278,7 +1300,7 @@
 
     const pageQuery = protocolPageNumber(normalizeCatalogQuery(state.filterText));
     els.archiveRowsContainer.innerHTML = slice.map((doc) => {
-      const title = escapeHtml(doc.display_title || doc.raw_title || doc.doc_id);
+      const title = escapeHtml(editorialText(doc.display_title || doc.raw_title || doc.doc_id));
       const id = escapeHtml(doc.doc_id);
       const pageMatch = containsProtocolPage(doc, pageQuery);
       const target = `#doc/${encodeURIComponent(doc.doc_id)}${pageMatch ? `/page/${pageQuery}` : ""}`;
@@ -1286,7 +1308,7 @@
       const pdfUrl = escapeHtml(window.ARCHIVE_CONFIG.getPdfUrl(doc));
       const date = formatHeDate(doc.date);
       const protocol = doc.proto_page_start != null && doc.proto_page_end != null
-        ? `<span>עמ׳ פרוטוקול <bdi>${formatNumber(doc.proto_page_start)}–${formatNumber(doc.proto_page_end)}</bdi></span>` : "";
+        ? `<span>עמ׳ פרוטוקול <bdi>${formatNumber(doc.proto_page_start)}-${formatNumber(doc.proto_page_end)}</bdi></span>` : "";
       return `
         <article class="catalog-result">
           <div class="catalog-result-meta">
@@ -1299,8 +1321,8 @@
           ${doc.snippet ? `<p>${escapeHtml(doc.snippet)}</p>` : ""}
           ${doc.closed_doors_notice ? '<span class="catalog-closed-note">אזכור דיון בדלתיים סגורות</span>' : ""}
           <div class="catalog-result-actions">
-            <a href="${target}" data-open-doc="${id}" ${pageMatch ? `data-proto-page="${pageQuery}"` : ""} aria-label="${pageLabel} — ${title}">${pageLabel}</a>
-            <a href="${pdfUrl}" target="_blank" rel="noopener" title="פתיחת קובץ המקור באינטרנט" aria-label="PDF מקורי באינטרנט — ${title}">PDF מקורי${window.location.protocol === "file:" ? " (באינטרנט)" : ""}</a>
+            <a href="${target}" data-open-doc="${id}" ${pageMatch ? `data-proto-page="${pageQuery}"` : ""} aria-label="${pageLabel} - ${title}">${pageLabel}</a>
+            <a href="${pdfUrl}" target="_blank" rel="noopener" title="פתיחת קובץ המקור באינטרנט" aria-label="PDF מקורי באינטרנט - ${title}">PDF מקורי${window.location.protocol === "file:" ? " (באינטרנט)" : ""}</a>
           </div>
         </article>`;
     }).join("");
@@ -1357,7 +1379,7 @@
   }
 
   function searchableText(text) {
-    return text.toLowerCase().replace(/[׳’]/g, "'").replace(/[״“”]/g, '"');
+    return standardHyphens(text).toLowerCase().replace(/[׳’]/g, "'").replace(/[״“”]/g, '"');
   }
 
   function renderReaderPage(updateAddress = true) {
@@ -1385,7 +1407,7 @@
       html += escapeHtml(source.slice(start));
       return `<div class="reader-line${item.isPara ? " is-para" : ""}"><span class="reader-line-num" dir="ltr" aria-hidden="true">${escapeHtml(item.num)}</span><p>${html}</p></div>`;
     }).join("");
-    els.drawerBody.innerHTML = `<article class="reader-sheet"><h3>${title}</h3>${lines || "<p>בעמוד זה אין טקסט שחולץ. אפשר לעיין בעמוד ב־PDF המקורי.</p>"}</article>`;
+    els.drawerBody.innerHTML = `<article class="reader-sheet"><h3>${title}</h3>${lines || "<p>בעמוד זה אין טקסט שחולץ. אפשר לעיין בעמוד ב-PDF המקורי.</p>"}</article>`;
     els.drawerBody.scrollTop = 0;
     $("reader-prev-page").disabled = reader.index === 0;
     $("reader-next-page").disabled = reader.index === reader.pages.length - 1;
@@ -1547,11 +1569,11 @@
       showSourceError("המסמך שאליו מפנה הקישור לא נמצא בקטלוג.");
       return;
     }
-    els.drawerTitle.textContent = doc.display_title;
+    els.drawerTitle.textContent = editorialText(doc.display_title || doc.raw_title || doc.doc_id);
     $("reader-context").textContent = `${doc.category_label} · ${formatHeDate(doc.date)}`;
     const facts = [
       ["מזהה", docId], ["עמודי PDF", doc.pages],
-      ["עמודי פרוטוקול", doc.proto_page_start != null && `${doc.proto_page_start}–${doc.proto_page_end}`],
+      ["עמודי פרוטוקול", doc.proto_page_start != null && `${doc.proto_page_start}-${doc.proto_page_end}`],
       ["מקורות", (doc.sources || []).join(", ")], ["SHA-256", doc.sha256],
     ];
     els.drawerMetaStrip.innerHTML = facts.filter(([, v]) => v).map(([k, v]) =>
@@ -1590,7 +1612,7 @@
       if (els.drawerSearchInput.value.trim()) searchReader();
     } catch {
       if (token !== reader.generation || !els.docDialog.open) return;
-      showSourceError("טעינת טקסט המסמך נכשלה. אפשר לנסות שוב או לפתוח את קובץ ה־PDF המקורי.", retry);
+      showSourceError("טעינת טקסט המסמך נכשלה. אפשר לנסות שוב או לפתוח את קובץ ה-PDF המקורי.", retry);
     }
   }
 
