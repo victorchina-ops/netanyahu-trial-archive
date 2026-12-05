@@ -100,7 +100,6 @@
     });
 
     if (viewId === "home" && !els.homeIntroGrid.hasChildNodes()) renderHomeOverview();
-    if (viewId === "dual-lens" && !els.dualLensContainer.hasChildNodes()) renderDualLens();
     if (viewId === "verdict" && !els.verdictBenchStrip.hasChildNodes()) {
       renderVerdictBenchStrip();
       renderVerdictProbStrip();
@@ -197,7 +196,7 @@
     return `<div class="current-forecast${caseId ? "" : " forecast-overview"}">
       <p class="forecast-date">ההערכה המעודכנת ל-<time datetime="2026-12-05">5.12.2026</time> · על סמך המסמכים עד <time datetime="2026-12-03">3.12.2026</time></p>
       <ul>${items}</ul>
-      <p class="forecast-method">${modelRanges}<a href="./methodology-validation.html#forecast">השוואת התחזיות</a> · <a href="./methodology-stage-a.html">בדיקת השיטה בשלב א׳</a></p>
+      <p class="forecast-method">${modelRanges}<a href="./methodology-validation.html#trial-application">יישום השיטה במשפט נתניהו</a> · <a href="./methodology-stage-a.html">בדיקת השיטה בשלב א׳</a></p>
     </div>`;
   }
 
@@ -923,6 +922,19 @@
   /* ========================================================================
      Dual-Lens Bench Matrix (#dual-lens)
      ======================================================================== */
+  function selectMethodologyTab(hash) {
+    const trial = hash === "#dual-lens/trial";
+    const selected = $(trial ? "methodology-trial-tab" : "methodology-backtest-tab");
+    for (const tab of $("methodology-view-tabs").querySelectorAll('[role="tab"]')) {
+      const active = tab === selected;
+      tab.setAttribute("aria-selected", String(active));
+      tab.tabIndex = active ? 0 : -1;
+      $(tab.getAttribute("aria-controls")).hidden = !active;
+    }
+    if (trial && !els.dualLensContainer.hasChildNodes()) renderDualLens();
+    return selected;
+  }
+
   function renderDualLens() {
     const mode = state.lensMode;
     const axes = window.DUAL_LENS_AXES || [];
@@ -1716,14 +1728,25 @@
       return;
     }
 
-    if (rawHash === "#dual-lens" || rawHash === "#dual-lens/backtest") {
-      const showBacktest = rawHash === "#dual-lens/backtest";
+    if (["#dual-lens", "#dual-lens/backtest", "#dual-lens/trial"].includes(rawHash)) {
+      if (state.activeView === "dual-lens") {
+        const tabs = $("methodology-view-tabs");
+        const focusWithin = tabs.contains(document.activeElement) ||
+          document.activeElement?.closest('#view-dual-lens [role="tabpanel"]');
+        const previous = tabs.querySelector('[aria-selected="true"]');
+        const selected = selectMethodologyTab(rawHash);
+        if (focusWithin && selected !== previous) selected.focus();
+        state.lastNonDocHash = rawHash;
+        return;
+      }
       navigateToView("dual-lens", {
         updateHash: false,
         hashOverride: rawHash,
-        scrollTop: !showBacktest,
-        focusHeading: !showBacktest,
-        onTransitionDone: showBacktest ? () => focusReadingHeading($("backtest-heading")) : null,
+        onAfterUpdate: () => selectMethodologyTab(rawHash),
+        focusHeading: rawHash !== "#dual-lens/backtest",
+        onTransitionDone: rawHash === "#dual-lens/backtest"
+          ? () => $("backtest-heading").focus({ preventScroll: true })
+          : null,
       });
       return;
     }
@@ -1805,6 +1828,8 @@
         } else if (target === "figures") {
           state.figureFilter = "all";
           navigateToView(target, { onAfterUpdate: renderHomeFigures });
+        } else if (target === "dual-lens") {
+          navigateToView(target, { onAfterUpdate: () => selectMethodologyTab("#dual-lens") });
         } else {
           navigateToView(target);
         }
@@ -1967,6 +1992,30 @@
     });
 
     // Dual-lens segmented switch
+    const methodologyTabs = $("methodology-view-tabs");
+    methodologyTabs.addEventListener("click", (event) => {
+      const tab = event.target.closest('[role="tab"]');
+      if (tab?.getAttribute("aria-selected") === "true" && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) event.preventDefault();
+    });
+    methodologyTabs.addEventListener("keydown", (event) => {
+      const tab = event.target.closest('[role="tab"]');
+      if (!tab || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const tabs = Array.from(methodologyTabs.querySelectorAll('[role="tab"]'));
+      const index = tabs.indexOf(tab);
+      let target;
+      switch (event.key) {
+        case "ArrowLeft": target = tabs[(index + 1) % tabs.length]; break;
+        case "ArrowRight": target = tabs[(index + tabs.length - 1) % tabs.length]; break;
+        case "Home": target = tabs[0]; break;
+        case "End": target = tabs[tabs.length - 1]; break;
+        case " ": target = tab; break;
+        default: return;
+      }
+      event.preventDefault();
+      target.focus();
+      target.click();
+    });
+
     document.querySelectorAll("[data-lens-mode]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.lensMode = btn.getAttribute("data-lens-mode");

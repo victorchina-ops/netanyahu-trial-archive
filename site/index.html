@@ -49,6 +49,7 @@
   <link rel="stylesheet" href="./css/editorial.css?v=4583601b2e" />
   <link rel="stylesheet" href="./css/case-reading.css?v=8dd4b744bd" />
   <link rel="stylesheet" href="./css/reader-preview.css?v=d973d2768d" />
+  <link rel="stylesheet" href="./css/methodology-tabs.css?v=b00efc22c9" />
 </head>
 <body>
   <a class="editorial-skip" href="#app-main">דילוג לתוכן הראשי</a>
@@ -94,7 +95,7 @@
       <div id="nav-extra" class="nav-extra">
         <a href="#timelines" class="nav-tab" data-nav-view="timelines">צירי זמן</a>
         <a href="#figures" class="nav-tab" data-nav-view="figures">אנשי מפתח</a>
-        <a href="#dual-lens" class="nav-tab" data-nav-view="dual-lens">אימות מתודולוגיה</a>
+        <a href="#dual-lens" class="nav-tab" data-nav-view="dual-lens">מתודולוגיה</a>
         <a href="#verdict" class="nav-tab" data-nav-view="verdict">פסק הדין המדומה</a>
         <a href="#transparency" class="nav-tab" data-nav-view="transparency">שקיפות והורדות</a>
       </div>
@@ -135,7 +136,7 @@
             <div>
               <h2 id="simulation-heading">התחזיות בתיקי נתניהו</h2>
               <p>תחזית ל-<time datetime="2026-12-05">5 בדצמבר 2026</time> להכרעת בית המשפט המחוזי, לפי החומר הפומבי עד <time datetime="2026-12-03">3 בדצמבר</time>. בשלושת התיקים, קצות הטווח הם אומדני המודלים עם הערות השופטים ובלעדיהן. אלה אינם רווחי סמך סטטיסטיים. תחזית הענישה מוצגת בנפרד כהערכת מערכת מעוגלת.</p>
-              <p>בשישה תיקי עבר, המודל ששקל גם את ההערות חזה את התוצאה הכללית ב-5 תיקים ואת הסיווג המדויק בערכאה הראשונה ב-2. <a href="./methodology-validation.html#model-diagram">תרשים המודל ותוצאות הבדיקה</a> · <a href="./methodology-validation.html#forecast">הנימוקים ומה עשוי לשנות את התחזית</a></p>
+              <p>בשישה תיקי עבר, המודל ששקל גם את ההערות חזה את התוצאה הכללית ב-5 תיקים ואת הסיווג המדויק בערכאה הראשונה ב-2. <a href="./methodology-validation.html#trial-application">איך מיושמת השיטה במשפט נתניהו?</a> · <a href="./methodology-validation.html#case-validation">תוצאות הבדיקה בששת התיקים</a></p>
             </div>
             <a href="#verdict" data-nav-view="verdict">לפסק הדין המדומה <span aria-hidden="true">←</span></a>
           </div>
@@ -270,7 +271,7 @@
               </h2>
               <p class="block-subtitle">סיכום הכרעת הסימולציה בכל תיק, הרכב הדעות בין שלושת השופטים, השוואה לבוחן האובייקטיבי וכניסה ישירה לפירוט המרכיבים.</p>
             </div>
-            <button type="button" class="btn btn-secondary btn-sm" data-nav-view="dual-lens">לאימות מתודולוגיה</button>
+            <a href="#dual-lens" class="btn btn-secondary btn-sm" data-nav-view="dual-lens">למתודולוגיה</a>
           </div>
 
           <div id="home-scorecards-grid" class="scorecards-grid"></div>
@@ -428,19 +429,24 @@
     <section id="view-dual-lens" class="view-panel" data-view="dual-lens" aria-labelledby="dual-lens-heading" hidden>
       <div class="view-banner">
         <div class="container view-banner-grid">
-          <h1 id="dual-lens-heading" class="view-banner-title view-heading-focus" tabindex="-1">אימות מתודולוגיה</h1>
+          <h1 id="dual-lens-heading" class="view-banner-title view-heading-focus" tabindex="-1">מתודולוגיה</h1>
           <p class="view-banner-desc">
-            בשישה תיקים שכבר הוכרעו בדקנו שתי תחזיות על בסיס אותן ראיות ואותה פסיקה. באחת נלקחו בחשבון גם הערות השופטים בדיונים. בהמשך אפשר להשוות את התחזיות של שתי השיטות בתיקי נתניהו.
+            איך נבדקו התחזיות מול תוצאות ידועות, ואיך השיטה משמשת לקריאת הראיות במשפט נתניהו?
           </p>
           <span class="view-banner-art" aria-hidden="true"></span>
         </div>
       </div>
 
       <div class="container">
-        <section class="backtest-results" aria-labelledby="backtest-heading">
+        <div id="methodology-view-tabs" class="methodology-tabs" role="tablist" aria-label="מתודולוגיה">
+          <a id="methodology-backtest-tab" class="methodology-tab" role="tab" href="#dual-lens/backtest" aria-controls="methodology-backtest-panel" aria-selected="true" tabindex="0">אימות בתיקים שהוכרעו</a>
+          <a id="methodology-trial-tab" class="methodology-tab" role="tab" href="#dual-lens/trial" aria-controls="methodology-trial-panel" aria-selected="false" tabindex="-1">יישום במשפט נתניהו</a>
+        </div>
+        <section id="methodology-backtest-panel" class="backtest-results" role="tabpanel" aria-labelledby="methodology-backtest-tab" tabindex="0">
           <header>
             <h2 id="backtest-heading" tabindex="-1">מה הראתה הבדיקה בשישה תיקים שהוכרעו?</h2>
             <p class="backtest-date">שלושה תיקים פליליים ושלושה אזרחיים בשני סבבים · <time datetime="2026-12-05">5 בדצמבר 2026</time></p>
+            <p><a class="btn btn-primary btn-sm" href="./methodology-validation.html#case-validation">לתוצאות המלאות ולניתוח של כל ששת התיקים</a></p>
           </header>
           <div class="backtest-columns">
             <div>
@@ -466,10 +472,9 @@
               <h3>ומה לגבי משפט נתניהו?</h3>
               <p>לפי דוח המחקר הפנימי, התחזיות ננעלו לפני ההשוואה לפסקי הדין. הליך זה טרם אומת בבדיקה עצמאית. שישה תיקים בשני סבבים אינם מספיקים כדי לקבוע אם אומדן של <bdi dir="ltr">80%</bdi> מתממש בשמונה מכל עשרה מקרים. בתיקי נתניהו חשוב לקרוא את הערות השופטים לצד הראיות והחלטות הביניים.</p>
               <p><a href="./methodology-validation.html#relevance">אילו מהתיקים דומים למשפט נתניהו, ובמה?</a></p>
-              <p>להמשך העיון אפשר לפתוח את <a href="./methodology-validation.html#model-diagram">תרשים המודל</a>, לקרוא על <a href="./methodology-stage-a.html">השוואת שלוש שיטות החיזוי בשלב א'</a>, ולעיין ב<a href="./methodology-validation.html#judge-history">פסיקת העבר של שופטי ההרכב</a> וב<a href="./methodology-stage-b.html">יישומה בתיקי נתניהו בשלב ב'</a>.</p>
+              <p><a href="./methodology-stage-a.html">מה הוסיפה קריאת פסיקות העבר בבדיקת ההמשך?</a></p>
             </div>
           </div>
-          <p><a class="btn btn-primary" href="./methodology-validation.html">לתוצאות המלאות ולניתוח של כל ששת התיקים</a></p>
           <nav class="backtest-sources" aria-label="פסקי דין ומקורות לתוצאות הבדיקה">
             <strong>מקורות לתוצאות המשפטים</strong>
             <a href="https://img.haarets.co.il/bs/00000181-8f99-d8b7-a1db-afdfd82f0000/74/0e/ac741d554aabbfeccd2f75330508/hhhhhhhhhh.pdf">גואטה - הכרעת הדין בערכאה הראשונה <bdi>(PDF)</bdi></a>
@@ -482,22 +487,26 @@
             <a href="./methodology-validation.html#case-shein">שיין</a>
           </nav>
         </section>
-        <h2>כיצד משתנות התחזיות בתיקי נתניהו?</h2>
-        <div class="dual-lens-controls" role="group" aria-label="מצב תצוגת ההשוואה">
-          <button type="button" class="seg-btn is-active" data-lens-mode="both">השוואה זה לצד זה</button>
-          <button type="button" class="seg-btn" data-lens-mode="bench">סימולציית מותב השופטים</button>
-          <button type="button" class="seg-btn" data-lens-mode="objective">בוחן אובייקטיבי (בניכוי הערות השופטים)</button>
-        </div>
-
-        <div id="dual-lens-container" class="dual-lens-list"></div>
-
-        <div class="view-next-bar">
-          <div>
-            <strong>מעוניינים לקרוא את ההנמקה המלאה של סימולציית המותב?</strong>
-            <div style="font-size:0.88rem; color:var(--ink-muted);">הנוסח המלא של הכרעת הדין וגזר הדין כולל ציטוטים וקישורים חיים לכל המסמכים.</div>
+        <section id="methodology-trial-panel" role="tabpanel" aria-labelledby="methodology-trial-tab" tabindex="0" hidden>
+          <h2>כיצד משתנות התחזיות בתיקי נתניהו?</h2>
+          <p>בכל סעיף אפשר להשוות בין קריאת הראיות עם הערות השופטים ובלעדיהן. ההשוואה מציגה גם את פסיקת העבר הרלוונטית ואת הנסיבות שעשויות לשנות את ההערכה.</p>
+          <p><a class="btn btn-primary btn-sm" href="./methodology-validation.html#trial-application">ליישום המלא של השיטה במשפט נתניהו</a></p>
+          <div class="dual-lens-controls" role="group" aria-label="מצב תצוגת ההשוואה">
+            <button type="button" class="seg-btn is-active" data-lens-mode="both">השוואה זה לצד זה</button>
+            <button type="button" class="seg-btn" data-lens-mode="bench">סימולציית מותב השופטים</button>
+            <button type="button" class="seg-btn" data-lens-mode="objective">בוחן אובייקטיבי (בניכוי הערות השופטים)</button>
           </div>
-          <button type="button" class="btn btn-primary" data-nav-view="verdict">פתיחת פסק הדין המדומה המלא</button>
-        </div>
+
+          <div id="dual-lens-container" class="dual-lens-list"></div>
+
+          <div class="view-next-bar">
+            <div>
+              <strong>מעוניינים לקרוא את ההנמקה המלאה של סימולציית המותב?</strong>
+              <div style="font-size:0.88rem; color:var(--ink-muted);">הנוסח המלא של הכרעת הדין וגזר הדין כולל ציטוטים וקישורים חיים לכל המסמכים.</div>
+            </div>
+            <button type="button" class="btn btn-primary" data-nav-view="verdict">פתיחת פסק הדין המדומה המלא</button>
+          </div>
+        </section>
       </div>
     </section>
 
@@ -624,7 +633,7 @@
       </div>
 
       <div class="container">
-        <p class="backtest-method-link"><a href="./methodology-validation.html">אימות מתודולוגיה - התוצאות המלאות בשישה תיקים וב-17 אישומים ועילות</a></p>
+        <p class="backtest-method-link"><a href="./methodology-validation.html#case-validation">בדיקת התחזיות בשישה תיקים שהוכרעו וב-17 אישומים ועילות</a></p>
         <div class="coverage-grid">
           <div class="metric-box">
             <div class="metric-num mono-num">52,267 + 5,077</div>
@@ -728,7 +737,7 @@
   <script src="./js/key_figures_data.js?v=08be698561"></script>
   <script src="./js/timelines_data.js?v=prec2"></script>
   <script src="./js/text_normalizer.js?v=prec2"></script>
-  <script src="./js/app.js?v=bc23a38b0d"></script>
+  <script src="./js/app.js?v=df6e614519"></script>
   <script src="./js/navigation.js"></script>
 </body>
 </html>

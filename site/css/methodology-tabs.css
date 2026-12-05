@@ -1,0 +1,117 @@
+/* The summary and the full report share the same two topics. */
+.methodology-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .25rem;
+  margin-block: 1.35rem 1.15rem;
+  padding: .3rem;
+  background: var(--report-table-row, var(--surface-ledger));
+  border: 1px solid var(--report-rule, var(--ink-muted));
+  border-radius: .55rem;
+}
+
+.methodology-tabs .methodology-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 0;
+  min-block-size: 2.8rem;
+  padding: .4rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .3rem;
+  background: transparent;
+  color: var(--report-ink, var(--ink-chamber));
+  font: 600 1rem/1.35 var(--font-sans);
+  text-align: center;
+  text-decoration: none;
+  text-wrap: balance;
+  cursor: pointer;
+}
+
+.methodology-tabs .methodology-tab:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.methodology-tabs .methodology-tab[aria-selected="true"] {
+  background: var(--report-ink, var(--ink-chamber));
+  color: var(--report-paper, var(--surface-pure));
+}
+
+.methodology-tabs .methodology-tab:focus-visible {
+  outline: 2px solid var(--report-link, var(--ink-chamber));
+  outline-offset: 1px;
+}
+
+.methodology-page .methodology-tabs[role="tablist"] {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+}
+
+.methodology-panel[role="tabpanel"] > .methodology-panel-title,
+.methodology-panel[hidden] {
+  display: none;
+}
+
+.methodology-panel,
+.methodology-panel [id] {
+  scroll-margin-block-start: 4.75rem;
+}
+
+.methodology-panel > section {
+  margin-block-start: clamp(2.25rem, 5vw, 3.75rem);
+}
+
+.methodology-panel-lead {
+  font-size: 1.12rem;
+  line-height: 1.65;
+}
+
+.methodology-panel .methodology-case-links {
+  margin-block: .5rem 0;
+  border: 0;
+}
+
+.methodology-case-links nav {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1rem;
+}
+
+.methodology-case-links a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+}
+
+@media (max-width: 32rem) {
+  .methodology-tabs .methodology-tab {
+    padding-inline: .3rem;
+  }
+  .methodology-panel,
+  .methodology-panel [id] {
+    scroll-margin-block-start: 5.4rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .methodology-tabs .methodology-tab[aria-selected="true"] {
+    border-color: CanvasText;
+    text-decoration: underline;
+  }
+}
+
+@media print {
+  .methodology-tabs,
+  .methodology-case-links {
+    display: none;
+  }
+  .methodology-panel[role="tabpanel"] > .methodology-panel-title,
+  .methodology-page .methodology-panel[hidden] {
+    display: block;
+  }
+  .methodology-panel > section {
+    margin-block-start: 1.5rem;
+  }
+}
