@@ -46,8 +46,8 @@
   <link rel="stylesheet" href="./assets/fonts/fonts.css" />
   <link rel="stylesheet" href="./css/styles.css?v=0184480f28" />
   <link rel="stylesheet" href="./css/archive-preview.css" />
-  <link rel="stylesheet" href="./css/editorial.css?v=a4d104fa96" />
-  <link rel="stylesheet" href="./css/case-reading.css?v=8b880035dc" />
+  <link rel="stylesheet" href="./css/editorial.css?v=4583601b2e" />
+  <link rel="stylesheet" href="./css/case-reading.css?v=8dd4b744bd" />
   <link rel="stylesheet" href="./css/reader-preview.css?v=d973d2768d" />
 </head>
 <body>
@@ -134,8 +134,8 @@
           <div class="simulation-heading">
             <div>
               <h2 id="simulation-heading">התחזיות בתיקי נתניהו</h2>
-              <p>תחזית ל-<time datetime="2026-12-05">5 בדצמבר 2026</time>, לפי החומר הפומבי עד <time datetime="2026-12-03">3 בדצמבר</time>. כל טווח משתרע בין האומדן המבוסס על הראיות והדין בלבד לבין האומדן שמשקלל גם את הערות השופטים. הטווחים אינם רווחי סמך סטטיסטיים.</p>
-              <p>בשישה תיקי עבר, המודל ששקל גם את ההערות חזה את התוצאה הכללית ב-5 תיקים ואת הסיווג המדויק בערכאה הראשונה ב-2. <a href="./methodology-validation.html">כיצד נבדקו התחזיות?</a> <a href="./methodology-validation.html#forecast">הנימוקים ומה עשוי לשנות את התחזית</a></p>
+              <p>תחזית ל-<time datetime="2026-12-05">5 בדצמבר 2026</time> להכרעת בית המשפט המחוזי, לפי החומר הפומבי עד <time datetime="2026-12-03">3 בדצמבר</time>. בשלושת התיקים, קצות הטווח הם אומדני המודלים עם הערות השופטים ובלעדיהן. אלה אינם רווחי סמך סטטיסטיים. תחזית הענישה מוצגת בנפרד כהערכת מערכת מעוגלת.</p>
+              <p>בשישה תיקי עבר, המודל ששקל גם את ההערות חזה את התוצאה הכללית ב-5 תיקים ואת הסיווג המדויק בערכאה הראשונה ב-2. <a href="./methodology-validation.html#model-diagram">תרשים המודל ותוצאות הבדיקה</a> · <a href="./methodology-validation.html#forecast">הנימוקים ומה עשוי לשנות את התחזית</a></p>
             </div>
             <a href="#verdict" data-nav-view="verdict">לפסק הדין המדומה <span aria-hidden="true">←</span></a>
           </div>
@@ -164,7 +164,7 @@
               <div class="simulation-copy">
                 <span class="simulation-case">תיק 1000</span>
                 <h3>פרשת המתנות</h3>
-                <p><strong>הרשעה מצומצמת</strong> היא התרחיש המוביל. היקף ההרשעה, אם תהיה, עדיין פתוח.</p>
+                <p><strong>הרשעה מצומצמת</strong> היא התרחיש המוביל. הראיות הפומביות אינן מאפשרות לקבוע בביטחון כיצד יצביע כל שופט, לרבות השופט בר-עם.</p>
                 <span class="simulation-estimate"><bdi dir="ltr">69%-73%</bdi> להרשעה מצומצמת בהפרת אמונים ברכיב מילצ׳ן</span>
                 <span class="simulation-link">לניתוח המלא <span aria-hidden="true">←</span></span>
               </div>
@@ -174,8 +174,8 @@
               <div class="simulation-copy">
                 <span class="simulation-case">סוגיה משותפת לתיקים</span>
                 <h3>ענישה והשלכות חוקתיות</h3>
-                <p>תחזית ענישה <strong>בתרחיש אחד</strong></p>
-                <span class="simulation-estimate"><bdi dir="ltr">90%-92%</bdi> לסיום ההליך ללא מאסר בפועל, אם תהיה הרשעה מצומצמת בתיק 1000 וזיכוי בתיקים 2000 ו-4000.</span>
+                <p>רק אם תהיה <strong>הרשעה מצומצמת בתיק 1000</strong> וזיכוי בתיקים 2000 ו-4000.</p>
+                <span class="simulation-estimate"><bdi dir="ltr">85%</bdi> ללא מאסר בפועל<br /><bdi dir="ltr">15%</bdi> בסך הכול למאסר שירוצה בעבודות שירות או בכלא. זו הערכה מעוגלת, ללא כיול סטטיסטי חדש.</span>
                 <span class="simulation-link">לניתוח המלא <span aria-hidden="true">←</span></span>
               </div>
               <span class="simulation-art" aria-hidden="true"></span>
@@ -188,6 +188,7 @@
         <details>
           <summary>על שיטת הניתוח והמקורות</summary>
           <div class="editorial-method">
+            <p><a href="./methodology-validation.html#model-diagram">תרשים המודל</a> מציג את הדרך מחומר הראיות לתחזית. <a href="./methodology-stage-a.html">שלב א'</a> בדק את תרומת ההנמקה בפסקי עבר לעומת שיעורי ההרשעה. <a href="./methodology-stage-b.html">שלב ב'</a> בחן את <a href="./methodology-validation.html#judge-history">פסיקת העבר של שופטי ההרכב</a> ואת משקלה בתיקי נתניהו.</p>
             <p>הפרויקט נבנה מקצה לקצה באמצעות פלטפורמת סוכני ה-<bdi dir="ltr">AI</bdi> <strong><bdi dir="ltr">Google Antigravity</bdi></strong>: <strong>באיסוף הקורפוס</strong> רוכזו אוטומטית, נוקו מכפילויות ואומתו בחתימות <bdi dir="ltr">SHA-256</bdi> כל <span class="mono-num">784</span> מסמכי בית המשפט הפומביים (<span class="mono-num">63,307</span> עמודי <bdi dir="ltr">PDF</bdi> רשמיים עד <span class="mono-num">03.12.2026</span>) וחולץ מהם טקסט מלא ללא מקורות פרשנות או עיתונות; <strong>בהפקת פסק הדין</strong> קראו סוכני מחקר ב-<bdi dir="ltr">Antigravity</bdi> את כלל הפרוטוקולים, כתבי הטענות וההחלטות, גיבשו סינתזה ראייתית ממוסמכת לכל אישום וערכו סימולציה כפולה - של מותב שלושת השופטים מול בוחן פלילי אובייקטיבי בניכוי הערותיהם.</p>
             <p><strong>כיצד השפיעו תקדימי העליון על הסימולציה מ-3 בדצמבר?</strong> בתיק 4000 העריך המודל סיכוי של <bdi>95%</bdi> לזיכוי משוחד לפי הלכת קריאף. בעבירת המרמה והפרת האמונים עלה אומדן ההרשעה מ-<bdi>15%</bdi> ל-<bdi>20%</bdi> בעקבות הלכת שבס, לאחר שנשקלה גם עמדת הדרג המקצועי (נ/2336). בתיק 1000 עלה אומדן ההרשעה המצומצמת מ-<bdi>65%</bdi> ל-<bdi>73%</bdi> בעקבות הלכות תנובה, טגר, מרקדו וטלנסקי. בתיק 2000 עלה אומדן הזיכוי מ-<bdi>82%</bdi> ל-<bdi>88%</bdi> בעקבות הלכת אסד וכלל הפרשנות המקלה שבסעיף 34כא.</p>
             <p>המאגר מכסה <bdi>61,118</bdi> עמודי פרוטוקול. להורדת המסמכים ולבדיקת הכיסוי, עברו אל <a href="#transparency" data-nav-view="transparency">שקיפות והורדות</a>.</p>
@@ -353,7 +354,7 @@
         <div class="container view-banner-grid">
           <h1 id="figures-heading" class="view-banner-title view-heading-focus" tabindex="-1">אנשי המפתח במשפט - השופטים, הנאשמים, התביעה, ההגנה והעדים</h1>
           <p class="view-banner-desc">
-            לכל אחד מ-33 המשתתפים יש דיוקן מאויר וקישור למסמך מהמשפט. אפשר לסנן לפי תפקיד. הדיוקנאות נוצרו בעזרת בינה מלאכותית. מתחת לכל דיוקן מצוין אם זהו איור מקורי או עיבוד של תצלום.
+            לכל אחד מ-33 המשתתפים יש דיוקן מאויר וקישור למסמך מהמשפט. אפשר לסנן לפי תפקיד. בכרטיסי השופטים אפשר לפתוח סקירה של פסיקות קודמות ולראות איך הן נוגעות לראיות במשפט הזה. הדיוקנאות נוצרו בעזרת בינה מלאכותית. מתחת לכל דיוקן מצוין אם זהו איור מקורי או עיבוד של תצלום.
           </p>
           <span class="view-banner-art" aria-hidden="true"></span>
         </div>
@@ -465,6 +466,7 @@
               <h3>ומה לגבי משפט נתניהו?</h3>
               <p>לפי דוח המחקר הפנימי, התחזיות ננעלו לפני ההשוואה לפסקי הדין. הליך זה טרם אומת בבדיקה עצמאית. שישה תיקים בשני סבבים אינם מספיקים כדי לקבוע אם אומדן של <bdi dir="ltr">80%</bdi> מתממש בשמונה מכל עשרה מקרים. בתיקי נתניהו חשוב לקרוא את הערות השופטים לצד הראיות והחלטות הביניים.</p>
               <p><a href="./methodology-validation.html#relevance">אילו מהתיקים דומים למשפט נתניהו, ובמה?</a></p>
+              <p>להמשך העיון אפשר לפתוח את <a href="./methodology-validation.html#model-diagram">תרשים המודל</a>, לקרוא על <a href="./methodology-stage-a.html">השוואת שלוש שיטות החיזוי בשלב א'</a>, ולעיין ב<a href="./methodology-validation.html#judge-history">פסיקת העבר של שופטי ההרכב</a> וב<a href="./methodology-stage-b.html">יישומה בתיקי נתניהו בשלב ב'</a>.</p>
             </div>
           </div>
           <p><a class="btn btn-primary" href="./methodology-validation.html">לתוצאות המלאות ולניתוח של כל ששת התיקים</a></p>
@@ -721,12 +723,12 @@
   </dialog>
 
   <script src="./js/config.js?v=f75f05086d"></script>
-  <script src="./js/dual_lens_data.js?v=43c66423b6"></script>
-  <script src="./js/cases_explorer_data.js?v=648e5de241"></script>
-  <script src="./js/key_figures_data.js?v=66229b03d4"></script>
+  <script src="./js/dual_lens_data.js?v=dcc982b1af"></script>
+  <script src="./js/cases_explorer_data.js?v=510b159d50"></script>
+  <script src="./js/key_figures_data.js?v=08be698561"></script>
   <script src="./js/timelines_data.js?v=prec2"></script>
   <script src="./js/text_normalizer.js?v=prec2"></script>
-  <script src="./js/app.js?v=bea9b8aa23"></script>
+  <script src="./js/app.js?v=bc23a38b0d"></script>
   <script src="./js/navigation.js"></script>
 </body>
 </html>

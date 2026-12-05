@@ -1,0 +1,230 @@
+/* The prediction process and its separate retrospective comparison. */
+.model-diagram-panels {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr);
+  gap: clamp(1.25rem, 3vw, 2rem);
+  margin-block-start: 1.25rem;
+}
+
+.model-flow,
+.model-check {
+  min-inline-size: 0;
+}
+
+.methodology-page .model-diagram-panels h3 {
+  margin: 0 0 .8rem;
+  font-size: 1.23rem;
+  line-height: 1.35;
+}
+
+.methodology-page .model-inputs {
+  max-inline-size: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.methodology-page .model-inputs > li {
+  position: relative;
+  margin: 0;
+  padding: 0 1.35rem 1rem 0;
+}
+
+.model-inputs > li::before {
+  position: absolute;
+  content: "";
+  inline-size: .58rem;
+  block-size: .58rem;
+  inset-inline-start: .1rem;
+  inset-block-start: .48rem;
+  background: var(--report-paper);
+  border: 2px solid var(--report-rule);
+  border-radius: 50%;
+}
+
+.model-inputs > li::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: .35rem;
+  inset-block: 1.03rem -.47rem;
+  border-inline-start: 1px solid var(--report-rule);
+}
+
+.model-inputs > li:last-child::after {
+  inset-block-end: 0;
+}
+
+.model-flow strong,
+.model-flow span {
+  display: block;
+}
+
+.model-flow strong {
+  line-height: 1.45;
+}
+
+.model-inputs span,
+.model-output span,
+.methodology-page .model-finding,
+.methodology-page .model-scores caption {
+  color: var(--report-muted);
+  font-size: .97rem;
+  line-height: 1.55;
+}
+
+.model-output {
+  position: relative;
+  padding: .8rem .95rem;
+  color: var(--report-ink);
+  background: var(--report-table-row);
+  border: 1px solid var(--report-line);
+  border-block-start: 3px double var(--report-rule);
+}
+
+.model-output::before {
+  position: absolute;
+  content: "";
+  inset-inline-start: .1rem;
+  inset-block-start: -.5rem;
+  inline-size: .38rem;
+  block-size: .38rem;
+  border-right: 1px solid var(--report-rule);
+  border-bottom: 1px solid var(--report-rule);
+  transform: rotate(45deg);
+}
+
+.model-conditional {
+  position: relative;
+  margin-block-start: .65rem;
+  padding-inline-start: 1.15rem;
+}
+
+.model-conditional::before {
+  content: "";
+  position: absolute;
+  inline-size: .75rem;
+  block-size: .75rem;
+  inset-inline-start: .05rem;
+  inset-block-start: 0;
+  border-inline-start: 1px solid var(--report-rule);
+  border-block-end: 1px solid var(--report-rule);
+}
+
+.model-check {
+  border-inline-start: 1px solid var(--report-line);
+  padding-inline-start: clamp(1.25rem, 3vw, 2rem);
+}
+
+.methodology-page .model-scores {
+  width: 100%;
+  min-inline-size: 0;
+  table-layout: fixed;
+  color: var(--report-ink);
+  font-size: .95rem;
+}
+
+.methodology-page .model-scores caption {
+  padding-block: 0 .85rem;
+  font-weight: 400;
+}
+
+.methodology-page .model-scores :is(th, td) {
+  padding: .6rem .42rem;
+  vertical-align: middle;
+}
+
+.methodology-page .model-scores thead th {
+  color: var(--report-muted);
+  background: var(--report-table-head);
+  font-size: .87rem;
+  line-height: 1.35;
+}
+
+.model-scores th:first-child {
+  width: 45%;
+}
+
+.methodology-page .model-scores tbody :is(th, td) {
+  background: transparent;
+}
+
+.methodology-page .model-scores tbody th {
+  line-height: 1.4;
+}
+
+.methodology-page .model-scores .model-test-only > * {
+  border-block-start: 1px dashed var(--report-rule);
+}
+
+.model-scores bdi {
+  font-family: var(--font-mono);
+  font-size: .96rem;
+  white-space: nowrap;
+}
+
+.model-meter {
+  display: block;
+  margin-block-start: .22rem;
+  inline-size: 100%;
+  block-size: .29rem;
+  background: var(--report-line);
+}
+
+.model-meter::before {
+  content: "";
+  display: block;
+  inline-size: calc(100% * var(--matches) / 12);
+  block-size: 100%;
+  background: var(--report-rule);
+}
+
+.model-scores td:last-child .model-meter::before {
+  background: var(--report-link);
+}
+
+.methodology-page .model-finding {
+  margin-block: .85rem .15rem;
+}
+
+.model-source {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  margin-block-start: .25rem;
+  font-size: .95rem;
+}
+
+@media (max-width: 46rem) {
+  .model-diagram-panels {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
+  }
+
+  .model-check {
+    padding-block-start: 1rem;
+    padding-inline-start: 0;
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--report-line);
+  }
+}
+
+@media print {
+  .model-diagram-panels {
+    display: block;
+  }
+
+  .model-check,
+  .model-flow {
+    break-inside: avoid;
+  }
+
+  .model-check {
+    border-inline-start: 0;
+    padding: .65rem 0 0;
+  }
+
+  .model-meter {
+    display: none;
+  }
+}

@@ -159,28 +159,45 @@
   /* ========================================================================
      HOME VIEW: Intro, 4 Executive Scorecards, Infographics, Timeline
      ======================================================================== */
+  function renderForecastItem(axis, includeEvidence, showCaseName) {
+    const f = axis.forecast;
+    const reasoningLink = `<a href="./methodology-stage-b.html#${escapeHtml(f.stageBSection)}">לפסיקה ולהשוואה לתיק</a>`;
+    if (f.editorialPct !== undefined) {
+      return `<li>
+        <strong>${escapeHtml(f.label)} · <bdi>${f.editorialPct}%</bdi></strong>
+        <p>${escapeHtml(f.reading)} <bdi>${100 - f.editorialPct}%</bdi> למאסר לריצוי בעבודות שירות או בכלא, במשותף.</p>
+        <p>${escapeHtml(f.condition)} ${reasoningLink}</p>
+        <p class="forecast-method">זו הערכת מערכת מעוגלת. השינוי משקף שיקול דעת בעקבות העיון בפסיקה, ללא הרצה חדשה של המודלים או אימות סטטיסטי.</p>
+        <p class="forecast-method">האומדנים המקוריים מ-3.12.2026: עם הערות ההרכב <bdi>${axis.benchProbs.acqPct}%</bdi> ללא מאסר לריצוי ו-<bdi>${axis.benchProbs.convPct}%</bdi> למאסר לריצוי. בלעדיהן <bdi>${axis.objProbs.acqPct}%</bdi> ו-<bdi>${axis.objProbs.convPct}%</bdi>, בהתאמה.</p>
+      </li>`;
+    }
+    const bench = axis.benchProbs[f.field];
+    const objective = axis.objProbs[f.field];
+    const low = Math.min(bench, objective);
+    const high = Math.max(bench, objective);
+    const gap = f.showGap ? ` פער של ${high - low} נקודות אחוז בין המסלולים.` : "";
+    const caseName = showCaseName ? `תיק ${f.caseId.slice(5)} · ` : "";
+    const links = includeEvidence ? (f.documents || []).map(doc =>
+      `<a class="cite-chip" href="#doc/${escapeHtml(doc.doc_id)}" data-doc-id="${escapeHtml(doc.doc_id)}">${escapeHtml(doc.label)}</a>`
+    ).join(" ") : "";
+    return `<li>
+      <strong>${escapeHtml(caseName + f.label)} <bdi dir="ltr">${low}%-${high}%</bdi></strong>
+      <p>${escapeHtml(f.reading + gap)} ${reasoningLink}</p>
+      ${includeEvidence ? `<p>${escapeHtml(f.condition)}</p>` : ""}
+      ${links ? `<div class="forecast-docs">${links}</div>` : ""}
+    </li>`;
+  }
+
   function renderUpdatedForecast(caseId, includeEvidence = false) {
     const axes = window.DUAL_LENS_AXES.filter(axis => axis.forecast && (!caseId || axis.forecast.caseId === caseId));
-    const items = axes.map(axis => {
-      const f = axis.forecast;
-      const endpoints = [axis.benchProbs[f.field], axis.objProbs[f.field]];
-      const low = Math.min(...endpoints);
-      const high = Math.max(...endpoints);
-      const gap = f.showGap ? ` פער של ${high - low} נקודות אחוז בין המסלולים.` : "";
-      const caseName = !caseId && f.caseId !== "case_preliminary" ? `תיק ${f.caseId.slice(5)} · ` : "";
-      const links = includeEvidence ? (f.documents || []).map(doc =>
-        `<a class="cite-chip" href="#doc/${escapeHtml(doc.doc_id)}" data-doc-id="${escapeHtml(doc.doc_id)}">${escapeHtml(doc.label)}</a>`
-      ).join(" ") : "";
-      return `<li>
-        <strong>${escapeHtml(caseName + f.label)} <bdi dir="ltr">${low}%-${high}%</bdi></strong>
-        <p>${escapeHtml(f.reading + gap)}${includeEvidence ? " " + escapeHtml(f.condition) : ""}</p>
-        ${links ? `<div class="forecast-docs">${links}</div>` : ""}
-      </li>`;
-    }).join("");
+    const items = axes.map(axis => renderForecastItem(axis, includeEvidence, !caseId)).join("");
+    const modelRanges = axes.some(axis => axis.forecast.field)
+      ? "הטווח בכל אישום מציג את שתי הערכות המודל, עם הערות השופטים ובלעדיהן. הוא אינו רווח סמך סטטיסטי. "
+      : "";
     return `<div class="current-forecast${caseId ? "" : " forecast-overview"}">
       <p class="forecast-date">ההערכה המעודכנת ל-<time datetime="2026-12-05">5.12.2026</time> · על סמך המסמכים עד <time datetime="2026-12-03">3.12.2026</time></p>
       <ul>${items}</ul>
-      <p class="forecast-method">הטווח מציג את האומדנים עם הערות השופטים ובלעדיהן. הוא אינו רווח סמך סטטיסטי. <a href="./methodology-validation.html#forecast">כיצד גובשה ההערכה?</a></p>
+      <p class="forecast-method">${modelRanges}<a href="./methodology-validation.html#forecast">השוואת התחזיות</a> · <a href="./methodology-stage-a.html">בדיקת השיטה בשלב א׳</a></p>
     </div>`;
   }
 
@@ -536,6 +553,27 @@
     return `<a class="person-credit" href="./illustration-credits.html#${encodeURIComponent(person.id)}">${escapeHtml(person.creditText)}</a>`;
   }
 
+  function renderJudicialProfile(person) {
+    const profile = person.judicialProfile;
+    if (!profile) return "";
+    const sources = profile.decisions.map(decision => `
+      <li>
+        <a href="${escapeHtml(decision.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(decision.label)}</a>
+        <p>${escapeHtml(decision.reading)}</p>
+      </li>`).join("");
+    return `
+      <details class="judge-profile" id="profile-${escapeHtml(profile.slug)}">
+        <summary>פסיקות קודמות והקשר לתחזית</summary>
+        <ul class="judge-profile-decisions">${sources}</ul>
+        <h4>כיצד האתר קורא את הראיות</h4>
+        <p>${escapeHtml(profile.application)}</p>
+        <div class="judge-profile-links">
+          <a href="#cases/${escapeHtml(profile.caseId)}/evidence">${escapeHtml(profile.caseLabel)}</a>
+          <a href="./methodology-stage-b.html#${escapeHtml(profile.slug)}">להשוואה המלאה בשלב ב׳</a>
+        </div>
+      </details>`;
+  }
+
   function renderHomeFigures() {
     const kf = window.KEY_FIGURES_DATA;
     if (!kf || !els.figuresFilterBar || !els.homeFiguresContainer) return;
@@ -572,6 +610,7 @@
             <button type="button" class="btn btn-quiet btn-sm" data-open-case="${escapeHtml(p.primaryCase)}">לתיק הרלוונטי</button>
           </div>
         </div>
+        ${renderJudicialProfile(p)}
       </article>
     `;
 
@@ -644,7 +683,7 @@
         <article class="bench-judge-card">
           ${renderPersonMedia(j, "bench-judge-portrait")}
           <div class="bench-judge-body">
-            <div class="bench-judge-name">${escapeHtml(j.name)}</div>
+            <a class="bench-judge-name" href="#figures/judges/${escapeHtml(j.judicialProfile.slug)}">${escapeHtml(j.name)}</a>
             <div class="bench-judge-role">${escapeHtml(j.role)}</div>
             <div class="bench-judge-note">${escapeHtml(j.verdictNote || "")}</div>
             <a href="#doc/${escapeHtml(j.docId)}" class="cite-chip" data-doc-id="${escapeHtml(j.docId)}">${escapeHtml(j.docLabel)}</a>
@@ -831,7 +870,7 @@
     if (state.legalContent && state.legalContent[c.synthesisKey]) {
       const syn = state.legalContent[c.synthesisKey];
       els.caseSynthesisTitle.textContent = `סינתזה ראייתית ומשפטית מלאה - ${c.tabLabel}`;
-      els.caseSynthesisMeta.textContent = `${syn.toc.length} פרקי ניתוח`;
+      els.caseSynthesisMeta.textContent = `הניתוח המקורי מ-3.12.2026 · ${syn.toc.length} פרקים`;
       renderEditorialProse(els.caseSynthesisProse, syn.html);
     }
   }
@@ -851,7 +890,7 @@
           <img class="heading-inline-icon" src="./assets/images/icons/icon-scales-seal.webp?v=engraved" alt="" width="24" height="24" loading="lazy" />
           <span>אדני הפסיקה והתקדימים המנחים בתיק זה (<span class="mono-num">${precs.length}</span>)</span>
         </strong>
-        <span>הלכות בית המשפט העליון והערכאות הקודמות והיישום הדו-צדדי שלהן על הראיות בתיק.</span>
+        <span>התקדימים שעליהם נשענה הסימולציה המקורית מ-3.12.2026 והיישום שלהם על ראיות התיק.</span>
       </div>
       <div class="precedents-grid">
         ${precs
@@ -869,7 +908,7 @@
                 <span>${escapeHtml(pr.prosecutionUse)}</span>
               </div>
               <div class="prec-box is-bench">
-                <strong>יישום הסימולציה / ההגנה:</strong>
+                <strong>יישום התקדים בסימולציה מ-3.12.2026</strong>
                 <span>${escapeHtml(pr.benchApplication)}</span>
               </div>
             </div>
@@ -927,6 +966,7 @@
               </div>
               <span class="lens-divergence-note">${escapeHtml(item.divergenceNote)}</span>
             </div>
+            ${item.forecast ? `<div class="current-forecast"><p class="forecast-date">ההערכה המעודכנת ל-5.12.2026</p><ul>${renderForecastItem(item, true, false)}</ul></div>` : ""}
             <div class="${colsClass}">
               ${benchPane}
               ${objPane}
@@ -1651,10 +1691,27 @@
       return;
     }
 
-    if (rawHash === "#figures") {
+    if (rawHash === "#figures" || rawHash.startsWith("#figures/")) {
+      if (state.activeView === "figures" && rawHash === state.lastNonDocHash &&
+          event?.oldURL && new URL(event.oldURL).hash.startsWith("#doc/")) return;
+      const [, category, slug] = rawHash.split("/");
+      const directory = window.KEY_FIGURES_DATA;
+      state.figureFilter = directory.categories.some(item => item.id === category) ? category : "all";
+      const profile = state.figureFilter === "judges" && slug &&
+        directory.figures.find(person => person.judicialProfile?.slug === slug);
       navigateToView("figures", {
         updateHash: false,
-        onAfterUpdate: () => renderHomeFigures(),
+        hashOverride: rawHash,
+        scrollTop: !profile,
+        focusHeading: !profile,
+        onAfterUpdate: () => {
+          renderHomeFigures();
+          if (profile) $(`profile-${slug}`).open = true;
+        },
+        onTransitionDone: profile ? () => {
+          const card = $(`profile-${slug}`)?.closest(".person-card");
+          focusReadingHeading(card?.querySelector(".person-name"));
+        } : null,
       });
       return;
     }
@@ -1746,6 +1803,7 @@
         } else if (target === "timelines") {
           navigateToView(target, { hashOverride: `#timelines/${state.timelineTrack}`, onAfterUpdate: renderHomeTimeline });
         } else if (target === "figures") {
+          state.figureFilter = "all";
           navigateToView(target, { onAfterUpdate: renderHomeFigures });
         } else {
           navigateToView(target);
@@ -1769,7 +1827,11 @@
       if (figCatBtn) {
         e.preventDefault();
         state.figureFilter = figCatBtn.getAttribute("data-figure-cat") || "all";
+        const nextHash = state.figureFilter === "all" ? "#figures" : `#figures/${state.figureFilter}`;
+        if (location.hash !== nextHash) history.pushState(null, "", nextHash);
+        state.lastNonDocHash = nextHash;
         renderHomeFigures();
+        els.figuresFilterBar.querySelector(".is-active")?.focus({ preventScroll: true });
         return;
       }
 
