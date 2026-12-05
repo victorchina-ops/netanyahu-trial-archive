@@ -1,0 +1,481 @@
+/* Standalone Hebrew methodology report. */
+.methodology-page {
+  --report-paper: #fcf9f2;
+  --report-ink: #172c42;
+  --report-muted: #4b5864;
+  --report-link: #214c6b;
+  --report-line: #d5d1c8;
+  --report-rule: #596d79;
+  --report-table-head: #eae9e2;
+  --report-table-row: #f4f1e9;
+  color-scheme: light;
+  background: var(--report-paper);
+  color: var(--report-ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.72;
+  text-align: start;
+}
+
+/* The archive's stored preference takes precedence over the device setting. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .methodology-page {
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] .methodology-page {
+  color-scheme: dark;
+}
+
+@supports (color: light-dark(black, white)) {
+  .methodology-page {
+    --report-paper: light-dark(#fcf9f2, #16202b);
+    --report-ink: light-dark(#172c42, #f4f1e9);
+    --report-muted: light-dark(#4b5864, #becbd3);
+    --report-link: light-dark(#214c6b, #acd8f2);
+    --report-line: light-dark(#d5d1c8, #465561);
+    --report-rule: light-dark(#596d79, #96adbc);
+    --report-table-head: light-dark(#eae9e2, #2b3a47);
+    --report-table-row: light-dark(#f4f1e9, #1c2935);
+  }
+}
+
+.methodology-wrap {
+  width: min(100% - 2rem, 54rem);
+  margin-inline: auto;
+}
+
+.methodology-page a {
+  color: var(--report-link);
+  text-decoration-thickness: .08em;
+  text-underline-offset: .19em;
+}
+
+.methodology-page a:hover {
+  text-decoration-thickness: .15em;
+}
+
+.methodology-page :focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.methodology-page :is(.methodology-skip, .skip-link) {
+  position: fixed;
+  inset-block-start: .6rem;
+  inset-inline-start: .6rem;
+  z-index: 2;
+  padding: .65rem .9rem;
+  color: var(--report-ink);
+  background: var(--report-paper);
+  transform: translateY(calc(-100% - 1rem));
+}
+
+.methodology-page :is(.methodology-skip, .skip-link):focus {
+  transform: none;
+}
+
+.methodology-masthead {
+  background: #162939;
+  color: #f5f5ed;
+  border-block-end: 3px double #95a8b5;
+}
+
+.methodology-masthead .methodology-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .1rem 1rem;
+  padding-block: .45rem;
+}
+
+.methodology-masthead a,
+.methodology-footer a {
+  display: inline-flex;
+  min-block-size: 2.75rem;
+  align-items: center;
+}
+
+.methodology-masthead a {
+  color: #e0eaf0;
+  font-size: .96rem;
+}
+
+.methodology-masthead a:first-child {
+  gap: .55rem;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.methodology-masthead a:first-child:hover {
+  text-decoration: underline;
+}
+
+.methodology-masthead img {
+  inline-size: 2rem;
+  block-size: 2rem;
+}
+
+main.methodology-wrap {
+  padding-block: clamp(1.8rem, 5vw, 3.8rem) clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.methodology-page :is(h1, h2, h3) {
+  font-family: var(--font-serif);
+  line-height: 1.23;
+  text-wrap: balance;
+}
+
+.methodology-intro h1 {
+  margin-block: 0 .65rem;
+  font-size: clamp(2.05rem, 5vw, 3.5rem);
+  letter-spacing: -.035em;
+}
+
+.methodology-page main :is(p, dl, ul, ol) {
+  max-inline-size: 70ch;
+}
+
+.methodology-intro p {
+  margin-block: .7rem;
+  font-size: clamp(1.06rem, 1.6vw, 1.18rem);
+  line-height: 1.65;
+}
+
+.methodology-intro time,
+.methodology-intro .methodology-kicker {
+  color: var(--report-muted);
+  font-size: .94rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.methodology-intro .methodology-kicker {
+  margin-block: 0 .65rem;
+  font-weight: 600;
+}
+
+.methodology-contents {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  margin-block-start: 1.4rem;
+  padding-block: .55rem;
+  border-block: 1px solid var(--report-line);
+}
+
+.methodology-contents h2 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.methodology-contents :is(ul, ol) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.methodology-contents a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  font-size: .97rem;
+}
+
+.methodology-page main > section {
+  margin-block-start: clamp(2.25rem, 5vw, 3.75rem);
+  scroll-margin-block-start: 1rem;
+}
+
+.methodology-page section h2 {
+  margin-block: 0 .6rem;
+  padding-block-start: .8rem;
+  border-block-start: 3px double var(--report-rule);
+  font-size: clamp(1.48rem, 3.5vw, 2.15rem);
+  letter-spacing: -.02em;
+}
+
+.methodology-page section h3 {
+  margin-block: 1.35rem .35rem;
+  font-size: clamp(1.12rem, 2vw, 1.35rem);
+}
+
+.methodology-page section p {
+  margin-block: .5rem .8rem;
+}
+
+.methodology-page section :is(ul, ol) {
+  margin-block: .5rem 1rem;
+  padding-inline-start: 1.4em;
+}
+
+.methodology-page section li + li {
+  margin-block-start: .3rem;
+}
+
+.methodology-page dl {
+  margin-block: .75rem 1rem;
+}
+
+.methodology-page dt {
+  margin-block-start: .8rem;
+  font-weight: 700;
+}
+
+.methodology-page dd {
+  margin: .1rem 0 0;
+}
+
+.methodology-scroll-hint {
+  display: none;
+}
+
+.methodology-page :is(.methodology-table-scroll, .table-scroll) {
+  max-inline-size: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-color: var(--report-rule) var(--report-table-row);
+  margin-block: 1rem 1.4rem;
+}
+
+.methodology-page table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-block-end: 1px solid var(--report-rule);
+  text-align: start;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.methodology-page :is(.methodology-table-scroll, .table-scroll) table {
+  min-inline-size: 39rem;
+}
+
+.methodology-page caption {
+  padding-block: 0 .55rem;
+  font-weight: 700;
+  text-align: start;
+}
+
+.methodology-page :is(th, td) {
+  padding: .62rem .7rem;
+  border-block-start: 1px solid var(--report-line);
+  vertical-align: top;
+  text-align: start;
+}
+
+.methodology-page thead th {
+  border-block-start: 1px solid var(--report-rule);
+  background: var(--report-table-head);
+  font-size: .96rem;
+}
+
+.methodology-page tbody tr > * {
+  background: var(--report-paper);
+}
+
+.methodology-page tbody tr:nth-child(even) > * {
+  background: var(--report-table-row);
+}
+
+.methodology-page tbody th {
+  font-weight: 600;
+}
+
+.methodology-tables {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  align-items: start;
+  gap: .85rem 1.5rem;
+  margin-block: 1.1rem 1.5rem;
+}
+
+.methodology-tables > * {
+  min-inline-size: 0;
+}
+
+.methodology-tables :is(.methodology-table-scroll, .table-scroll) {
+  margin-block: 0;
+}
+
+.methodology-page .methodology-tables table {
+  min-inline-size: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.methodology-tables bdi {
+  white-space: nowrap;
+}
+
+.methodology-sources a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+}
+
+.methodology-page details {
+  max-inline-size: 70ch;
+  margin-block: 1rem;
+  border-block: 1px solid var(--report-line);
+}
+
+.methodology-page summary {
+  min-block-size: 2.75rem;
+  padding-block: .6rem;
+  color: var(--report-link);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.methodology-footer {
+  border-block-start: 1px solid var(--report-line);
+  padding-block: .9rem 2.2rem;
+  color: var(--report-muted);
+  font-size: .98rem;
+}
+
+.methodology-footer p {
+  margin-block: .3rem;
+}
+
+@media (max-width: 41rem) {
+  .methodology-scroll-hint {
+    display: block;
+    color: var(--report-muted);
+    font-size: .95rem;
+  }
+
+  .methodology-page :is(.methodology-table-scroll, .table-scroll) tr > :first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    width: 7rem;
+    max-width: 7rem;
+    border-inline-end: 1px solid var(--report-line);
+  }
+
+  .methodology-page .methodology-tables tr > :first-child {
+    position: static;
+    width: auto;
+    max-width: none;
+    border-inline-end: 0;
+  }
+}
+
+@media (max-width: 32rem) {
+  .methodology-wrap {
+    width: calc(100% - 1.75rem);
+  }
+
+  .methodology-page {
+    font-size: 1rem;
+  }
+
+  .methodology-masthead .methodology-wrap,
+  .methodology-contents,
+  .methodology-contents :is(ul, ol) {
+    column-gap: .8rem;
+  }
+
+  .methodology-page :is(th, td) {
+    padding: .55rem .6rem;
+  }
+}
+
+@media (max-width: 24rem) {
+  .methodology-tables bdi {
+    white-space: normal;
+  }
+
+  .methodology-page .methodology-tables :is(th, td) {
+    padding-inline: .4rem;
+  }
+}
+
+@media print {
+  .methodology-page {
+    color-scheme: light;
+    --report-paper: white;
+    --report-ink: black;
+    --report-muted: #333;
+    --report-link: #172c42;
+    --report-line: #bbb;
+    --report-rule: #555;
+    --report-table-head: #eee;
+    --report-table-row: white;
+    font-size: 10.5pt;
+    line-height: 1.5;
+  }
+
+  .methodology-page :is(.methodology-skip, .skip-link, .methodology-masthead, .methodology-contents, .methodology-scroll-hint, .methodology-footer) {
+    display: none;
+  }
+
+  main.methodology-wrap {
+    width: 100%;
+    padding: 0;
+  }
+
+  .methodology-page main > section {
+    margin-block-start: 1.5rem;
+  }
+
+  .methodology-intro h1 {
+    font-size: 24pt;
+  }
+
+  .methodology-page section h2 {
+    font-size: 17pt;
+  }
+
+  .methodology-page section h3 {
+    font-size: 12pt;
+  }
+
+  .methodology-page :is(h1, h2, h3, caption, dt) {
+    break-after: avoid;
+  }
+
+  .methodology-page tr {
+    break-inside: avoid;
+  }
+
+  .methodology-page details::details-content {
+    display: contents;
+    content-visibility: visible;
+  }
+
+  .methodology-page :is(.methodology-table-scroll, .table-scroll) {
+    overflow: visible;
+  }
+
+  .methodology-page :is(.methodology-table-scroll, .table-scroll) table {
+    min-inline-size: 0;
+    font-size: 9pt;
+  }
+
+  .methodology-tables {
+    display: block;
+  }
+
+  .methodology-tables > * + * {
+    margin-block-start: 1rem;
+  }
+
+  .methodology-page :is(.methodology-table-scroll, .table-scroll) tr > :first-child {
+    position: static;
+  }
+
+  .methodology-page :is(thead th, tbody th, td) {
+    padding: .3rem;
+    font-size: inherit;
+  }
+}
