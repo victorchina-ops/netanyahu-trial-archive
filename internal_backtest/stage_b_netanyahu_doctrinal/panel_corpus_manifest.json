@@ -1,0 +1,2070 @@
+{
+  "generated_at": "2026-12-05T12:56:04Z",
+  "anti_circular_excluded_dockets": [
+    "67104-01-20",
+    "8489-05-26"
+  ],
+  "kept_count": 50,
+  "excluded_count": 49,
+  "summary_by_judge": {
+    "friedman_feldman": {
+      "total_kept": 22,
+      "direct_panel_or_sole_count": 14,
+      "supreme_court_review_count": 8,
+      "doc_ids": [
+        "7Nzmz4v7",
+        "2b9q8KAV",
+        "v7jM5vqZ",
+        "Z3wnmKzZ",
+        "71Y91JW7",
+        "VqAk6aWV",
+        "7pgXn4NZ",
+        "XZzAavO2",
+        "v7j1DobZ",
+        "e7xXe9x7",
+        "R7pv5GR2",
+        "J2XrjWN7",
+        "B2dpybn2",
+        "ZzlyBBmV",
+        "VqA5OeAV",
+        "kZ6wWn97",
+        "ZzlgzGOV",
+        "6Z08nkyZ",
+        "Z0JDnXwV",
+        "2Q1JxX12",
+        "V8BxedbZ",
+        "2eY3Wrl2"
+      ]
+    },
+    "bar_am": {
+      "total_kept": 13,
+      "direct_panel_or_sole_count": 10,
+      "supreme_court_review_count": 3,
+      "doc_ids": [
+        "ZrjrPx1Z",
+        "2GBO964V",
+        "pVKopMoV",
+        "qVgOPP1V",
+        "Z0RlaAaV",
+        "2oEbJEW7",
+        "v7j1DobZ",
+        "Y71XkxgZ",
+        "kZ6wWn97",
+        "ZzlgzGOV",
+        "6Z08nkyZ",
+        "Z0JDnXwV",
+        "2Q1JxX12"
+      ]
+    },
+    "shaham": {
+      "total_kept": 21,
+      "direct_panel_or_sole_count": 19,
+      "supreme_court_review_count": 2,
+      "doc_ids": [
+        "ZPBWAGKV",
+        "VKJOaQz7",
+        "ZEzpBrr7",
+        "ZkP60b57",
+        "ZPWyKxy2",
+        "ZzlzeEBV",
+        "Z5mb9jBZ",
+        "VKJ5AXg7",
+        "74GB1gQZ",
+        "qVgJ9Jm7",
+        "Z3w6RR0Z",
+        "2JXlGoN7",
+        "Z9LoQRE2",
+        "ZkggbOKZ",
+        "7OWlPPm7",
+        "7yQwr0A7",
+        "VBRJj51V",
+        "VgKzv01V",
+        "Z94oGRx2",
+        "7xrwaMR2",
+        "2oEppWX7"
+      ]
+    }
+  },
+  "kept_documents": [
+    {
+      "id": "7Nzmz4v7",
+      "filename": "friedman_feldman__2015-03-30__426_09__7Nzmz4v7.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman__2015-03-30__426_09__7Nzmz4v7.txt",
+      "sha256": "394f854584674a689cd0dcca908fd82b34cd417a78ce6aa1cb14509f27365d7d",
+      "chars": 114206,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "426/09",
+      "decision_date": "2015-03-30",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "יעקב צבן, משה סובל, רבקה פרידמן פלדמן",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": true,
+        "conflict_of_interest": true,
+        "palginan_credibility": true,
+        "recordings_intent": true,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:Olmert Talansky retrial HD 426/09 (2015-03-30)",
+        "query:RFF_bribery_hd",
+        "query:RFF_284_hd"
+      ]
+    },
+    {
+      "id": "2b9q8KAV",
+      "filename": "friedman_feldman__2015-05-25__426_09__2b9q8KAV.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman__2015-05-25__426_09__2b9q8KAV.txt",
+      "sha256": "33f74da5eea4afdf2c54c702df34f0c1c95c60423203e5ba8320d92b6227440c",
+      "chars": 18246,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "426/09",
+      "decision_date": "2015-05-25",
+      "decision_type": "גזר דין",
+      "meta_judge": "יעקב צבן, תייפ, משה סובל, רבקה פרידמן פלדמן",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": true,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:Olmert Talansky retrial GD 426/09 (2015-05-25)",
+        "query:RFF_284_hd"
+      ]
+    },
+    {
+      "id": "v7jM5vqZ",
+      "filename": "friedman_feldman__2023-07-20__61682-12-14__v7jM5vqZ.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman__2023-07-20__61682-12-14__v7jM5vqZ.txt",
+      "sha256": "2bf97a36b7708c69456a00cb4d9c9c9268b2a43556b3832eedb18f6d945af021",
+      "chars": 180913,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "61682-12-14",
+      "decision_date": "2023-07-20",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "רבקה פרידמן פלדמן",
+      "case_matter": "איסור הלבנת הון, התש\"ס-2000 - חוקחוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ו: מרמה, סחיטה ועושק, י\"א: פגיעות ברכוש ; א: גניבה, י\"א: פגיעות ברכוש ; ו: מרמה, סחיטה ועושק, ט: פגיעות בסדרי השלטון והמשפט ; א: שיבוש עשיית משפט, י\"א: פגיעות ברכוש ; ו: מרמה, ס",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": false,
+        "conflict_of_interest": true,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:61682-12-14 Friedman-Feldman HD fraud/AML/obstruction (2023-07-20)",
+        "query:RFF_284_hd"
+      ]
+    },
+    {
+      "id": "Z3wnmKzZ",
+      "filename": "friedman_feldman__2019-10-02__47085-06-18__Z3wnmKzZ.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman__2019-10-02__47085-06-18__Z3wnmKzZ.txt",
+      "sha256": "f6535c0d4ebf4c1372c8d87a912f20612cc40ea3bdedf16f7166b90a957f8634",
+      "chars": 28683,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "47085-06-18",
+      "decision_date": "2019-10-02",
+      "decision_type": "פסק דין",
+      "meta_judge": "רבקה פרידמן פלדמן, אלי אברבנאל",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:47085-06-18 Friedman-Feldman & Abravanel PD (2019-10-02)",
+        "query:RFF_284_hd"
+      ]
+    },
+    {
+      "id": "71Y91JW7",
+      "filename": "friedman_feldman__2015-04-28__34088-10-11__71Y91JW7.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman__2015-04-28__34088-10-11__71Y91JW7.txt",
+      "sha256": "25579c21861a80c4d771992a21f0e8b1846b9b1c0be67296e84f7eaff2f6bda1",
+      "chars": 23087,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "34088-10-11",
+      "decision_date": "2015-04-28",
+      "decision_type": "גזר דין",
+      "meta_judge": "רבקה פרידמן פלדמן",
+      "case_matter": "חוק העונשין, התשל\"ז-1977",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": true,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:34088-10-11 Friedman-Feldman bribery GD (2015-04-28)",
+        "query:RFF_284_hd"
+      ]
+    },
+    {
+      "id": "VqAk6aWV",
+      "filename": "friedman_feldman__2012-12-31__4070-07__VqAk6aWV.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman__2012-12-31__4070-07__VqAk6aWV.txt",
+      "sha256": "bc81ee818ad3875f8b23cc9fa86045de5b87d7f82d979f8f6f72bfb782f05053",
+      "chars": 62537,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית משפט השלום - ירושלים",
+      "case_number": "4070-07",
+      "decision_date": "2012-12-31",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": true,
+        "conflict_of_interest": true,
+        "palginan_credibility": true,
+        "recordings_intent": true,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:4070-07 Danon bribery/s.284 HD (2012-12-31)",
+        "query:RFF_bribery_hd",
+        "query:RFF_284_hd"
+      ]
+    },
+    {
+      "id": "7pgXn4NZ",
+      "filename": "friedman_feldman__2013-05-05__21099-03-13__7pgXn4NZ.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman__2013-05-05__21099-03-13__7pgXn4NZ.txt",
+      "sha256": "6902ba4628fd55ae2e7742afa8975c758030e51102f4a30c72c446340569c0aa",
+      "chars": 11230,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "21099-03-13",
+      "decision_date": "2013-05-05",
+      "decision_type": "פסק דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": true,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:21099-03-13 Zaban/Carmel/Friedman-Feldman appeal PD (2013-05-05)",
+        "query:RFF_284_hd"
+      ]
+    },
+    {
+      "id": "ZrjrPx1Z",
+      "filename": "bar_am__2015-02-05__37896-07-12__ZrjrPx1Z.txt",
+      "relpath": ".raw_panel_corpus/bar_am__2015-02-05__37896-07-12__ZrjrPx1Z.txt",
+      "sha256": "54de3d31c74d7fa726aa512d7a520e0f1e3ab3d5053ab8856d7ec74a6a118501",
+      "chars": 79843,
+      "matched_judges": [
+        "bar_am"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "37896-07-12",
+      "decision_date": "2015-02-05",
+      "decision_type": "פסק דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": true,
+        "conflict_of_interest": true,
+        "palginan_credibility": true,
+        "recordings_intent": true,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:10895-10-12 District criminal appeal PD (Noam, Mosk, M. Bar-Am, 79.8k)"
+      ]
+    },
+    {
+      "id": "2GBO964V",
+      "filename": "bar_am__2020-11-11__51468-08-20__2GBO964V.txt",
+      "relpath": ".raw_panel_corpus/bar_am__2020-11-11__51468-08-20__2GBO964V.txt",
+      "sha256": "1327b8e89d44304d5bab69091a767517a282b5ff4a4c7bc4f3e71cac9d5ec0a5",
+      "chars": 13352,
+      "matched_judges": [
+        "bar_am"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי בירושלים",
+      "case_number": "51468-08-20",
+      "decision_date": "2020-11-11",
+      "decision_type": "החלטה",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:51468-08-20 Cohen v Civil Service Comm. PD/Decision (Moshe Bar-Am, 2020-11-11)"
+      ]
+    },
+    {
+      "id": "pVKopMoV",
+      "filename": "bar_am__2021-01-25__60667-01-20__pVKopMoV.txt",
+      "relpath": ".raw_panel_corpus/bar_am__2021-01-25__60667-01-20__pVKopMoV.txt",
+      "sha256": "c7a99d1fbf89cbebddbe845c71da12c6c22e0e85378b7b2322597101cf915fb4",
+      "chars": 16508,
+      "matched_judges": [
+        "bar_am"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי בירושלים",
+      "case_number": "60667-01-20",
+      "decision_date": "2021-01-25",
+      "decision_type": "פסק דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:60667-01-20 Artoul appeal PD (Moshe Bar-Am, 2021-01-25)"
+      ]
+    },
+    {
+      "id": "qVgOPP1V",
+      "filename": "bar_am__2021-01-07__53619-09-20__qVgOPP1V.txt",
+      "relpath": ".raw_panel_corpus/bar_am__2021-01-07__53619-09-20__qVgOPP1V.txt",
+      "sha256": "76e88588a9e45670cae847de68005ebf0a519fde3c0ed1bc4e55d16f1c2dd342",
+      "chars": 23741,
+      "matched_judges": [
+        "bar_am"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי בירושלים בשבתו כבית-משפט לערע",
+      "case_number": "53619-09-20",
+      "decision_date": "2021-01-07",
+      "decision_type": "פסק דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:53619-09-20 Maor appeal PD (Moshe Bar-Am, 2021-01-07)"
+      ]
+    },
+    {
+      "id": "Z0RlaAaV",
+      "filename": "bar_am__2020-02-09__40271-08-19__Z0RlaAaV.txt",
+      "relpath": ".raw_panel_corpus/bar_am__2020-02-09__40271-08-19__Z0RlaAaV.txt",
+      "sha256": "1b8067eab41e55b409cb7d5e2629cb07cc0244a2fdd95335690e6c66ea6ad190",
+      "chars": 8220,
+      "matched_judges": [
+        "bar_am"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי בירושלים בשבתו כבית-משפט לערע",
+      "case_number": "40271-08-19",
+      "decision_date": "2020-02-09",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:40271-08-19 Betzalel v Civil Service Comm. PD (Moshe Bar-Am, 2020-02-09)"
+      ]
+    },
+    {
+      "id": "2oEbJEW7",
+      "filename": "bar_am__2019-05-05__81007-01-19__2oEbJEW7.txt",
+      "relpath": ".raw_panel_corpus/bar_am__2019-05-05__81007-01-19__2oEbJEW7.txt",
+      "sha256": "dde8a2f606bcda18e6f4da9b973f2458413b3460257e572a83a8ee9ca33dd18c",
+      "chars": 11887,
+      "matched_judges": [
+        "bar_am"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי בירושלים בשבתו כבית-משפט לערע",
+      "case_number": "81007-01-19",
+      "decision_date": "2019-05-05",
+      "decision_type": "פסק דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:81007-01-19 Awawda appeal PD (Moshe Bar-Am, 2019-05-05)"
+      ]
+    },
+    {
+      "id": "ZPBWAGKV",
+      "filename": "shaham__2010-11-09__4063_06__ZPBWAGKV.txt",
+      "relpath": ".raw_panel_corpus/shaham__2010-11-09__4063_06__ZPBWAGKV.txt",
+      "sha256": "7035b232a8c33a103fab9ad5e570f0088df2bf943c0324f560659dbc77fe2f79",
+      "chars": 105288,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית משפט השלום - ירושלים",
+      "case_number": "4063/06",
+      "decision_date": "2010-11-09",
+      "decision_type": "גזר דין",
+      "meta_judge": "יואל צור, אבייד",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": true,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:Hanegbi 4063/06 GD & Kalon summarizing 3-judge split incl Shaham conviction on s.284",
+        "query:OS_gd_p3"
+      ]
+    },
+    {
+      "id": "VKJOaQz7",
+      "filename": "shaham__2007-03-05__UNKNOWN__VKJOaQz7.txt",
+      "relpath": ".raw_panel_corpus/shaham__2007-03-05__UNKNOWN__VKJOaQz7.txt",
+      "sha256": "f0e2b58f34d07d949402f10701ae59b15217e77733033478650d4af435ba6ba6",
+      "chars": 11458,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית משפט השלום ירושלים פ 004063/06",
+      "case_number": "UNKNOWN",
+      "decision_date": "2007-03-05",
+      "decision_type": "החלטה",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": true,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:Hanegbi 4063/06 pre-trial decision (Tzur, Romanov, Shaham, 2007-03-05)"
+      ]
+    },
+    {
+      "id": "ZEzpBrr7",
+      "filename": "shaham__2018-02-25__28192-08-12__ZEzpBrr7.txt",
+      "relpath": ".raw_panel_corpus/shaham__2018-02-25__28192-08-12__ZEzpBrr7.txt",
+      "sha256": "5d6627354639fd062bdf8862721e4bfe8ed5e3da36273af1c948a81ba33972e3",
+      "chars": 50941,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "28192-08-12",
+      "decision_date": "2018-02-25",
+      "decision_type": "גזר דין",
+      "meta_judge": "עודד שחם",
+      "case_matter": "הגבלים עסקיים, התשמ\"ח-1988 - חוקחוק העונשין, התשל\"ז-1977",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:28192-08-12 Oded Shaham Jerusalem District GD (2018-02-25, 50.9k)",
+        "query:cnum_28192_08_12",
+        "query:OS_gd_p2"
+      ]
+    },
+    {
+      "id": "ZkP60b57",
+      "filename": "shaham__2018-01-02__49529-12-11__ZkP60b57.txt",
+      "relpath": ".raw_panel_corpus/shaham__2018-01-02__49529-12-11__ZkP60b57.txt",
+      "sha256": "57a648b3921cffdd5b0635a40e90feb20215118fc93d7b1fb99f7d423f382f7f",
+      "chars": 119370,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "49529-12-11",
+      "decision_date": "2018-01-02",
+      "decision_type": "גזר דין",
+      "meta_judge": "עודד שחם",
+      "case_matter": "הגבלים עסקיים, התשמ\"ח-1988 - חוקחוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ו: מרמה, סחיטה ועושק",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": true,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:49529-12-11 Oded Shaham Jerusalem District GD (2018-01-02, 119.4k)",
+        "query:cnum_49529_12_11",
+        "query:OS_gd_p2"
+      ]
+    },
+    {
+      "id": "ZPWyKxy2",
+      "filename": "shaham__2016-01-13__28192-08-12__ZPWyKxy2.txt",
+      "relpath": ".raw_panel_corpus/shaham__2016-01-13__28192-08-12__ZPWyKxy2.txt",
+      "sha256": "dc875f7138a7a2c1cdc856515f9607524173b99b775877e1b116bf69a7683840",
+      "chars": 55187,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "28192-08-12",
+      "decision_date": "2016-01-13",
+      "decision_type": "גזר דין",
+      "meta_judge": "עודד שחם",
+      "case_matter": "הגבלים עסקיים, התשמ\"ח-1988 - חוקחוק העונשין, התשל\"ז-1977",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:28192-08-12 Oded Shaham Jerusalem District GD/PD (2016-01-13, 55.2k)",
+        "query:OS_gd_p2"
+      ]
+    },
+    {
+      "id": "ZzlzeEBV",
+      "filename": "shaham__2014-10-07__9890-10-12__ZzlzeEBV.txt",
+      "relpath": ".raw_panel_corpus/shaham__2014-10-07__9890-10-12__ZzlzeEBV.txt",
+      "sha256": "d5ba6d0903175da436bf33c058b1c777b35ca8f988fe7570d48ee23e17b04c01",
+      "chars": 30360,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "9890-10-12",
+      "decision_date": "2014-10-07",
+      "decision_type": "גזר דין",
+      "meta_judge": "עודד שחם",
+      "case_matter": "הגבלים עסקיים, התשמ\"ח-1988 - חוקחוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ו: מרמה, סחיטה ועושק",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:9890-10-12 Oded Shaham Jerusalem District GD (2014-10-07, 30.4k)",
+        "query:cnum_9890_10_12",
+        "query:OS_gd_p2"
+      ]
+    },
+    {
+      "id": "Z5mb9jBZ",
+      "filename": "shaham__2014-06-01__4016-06-12__Z5mb9jBZ.txt",
+      "relpath": ".raw_panel_corpus/shaham__2014-06-01__4016-06-12__Z5mb9jBZ.txt",
+      "sha256": "2ad82ee135453d9770ac0f09c5e7ece8bb89dc952ada8286157a80c76bca3d7c",
+      "chars": 14365,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "4016-06-12",
+      "decision_date": "2014-06-01",
+      "decision_type": "גזר דין",
+      "meta_judge": "עודד שחם",
+      "case_matter": "הגבלים עסקיים, התשמ\"ח-1988 - חוק",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:4016-06-12 Oded Shaham Jerusalem District GD (2014-06-01, 14.4k)",
+        "query:OS_gd_p2"
+      ]
+    },
+    {
+      "id": "VKJ5AXg7",
+      "filename": "shaham__2026-11-30__21887-06-26__VKJ5AXg7.txt",
+      "relpath": ".raw_panel_corpus/shaham__2026-11-30__21887-06-26__VKJ5AXg7.txt",
+      "sha256": "c21c17c9cc08f7abc2d006105c62aff3c419d1fc40e632e963956175ab802255",
+      "chars": 13596,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "21887-06-26",
+      "decision_date": "2026-11-30",
+      "decision_type": "פסק דין",
+      "meta_judge": "עודד שחם, אברהם רובין, דוד גדעוני",
+      "case_matter": "ערעור על בית משפט השלום - הרכב",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:21887-06-26 Shaham/Rubin/Gidoni Jerusalem District appeal PD (13.6k)",
+        "query:OS_rubin_gd_p1"
+      ]
+    },
+    {
+      "id": "74GB1gQZ",
+      "filename": "shaham__2012-06-24__UNKNOWN__74GB1gQZ.txt",
+      "relpath": ".raw_panel_corpus/shaham__2012-06-24__UNKNOWN__74GB1gQZ.txt",
+      "sha256": "2b6c067c09d4d7d25544863f41ad9a6baaa4b8522ee5dcd2ed1240bf2f6dab13",
+      "chars": 36956,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית משפט השלום בירושלים",
+      "case_number": "UNKNOWN",
+      "decision_date": "2012-06-24",
+      "decision_type": "פסק דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": true,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:3443-07 Shuki Mishol v Civil Service Commissioner (Shaham, 2012-06-24)"
+      ]
+    },
+    {
+      "id": "XZzAavO2",
+      "filename": "SC_REVIEW__friedman_feldman__2016-09-28__8080_12__XZzAavO2.txt",
+      "relpath": ".raw_panel_corpus/SC_REVIEW__friedman_feldman__2016-09-28__8080_12__XZzAavO2.txt",
+      "sha256": "eefd744a7ddf6a6a8850d3a9e36fc13274c82b580fa01bf472b91d653723286a",
+      "chars": 255106,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "SUPREME_COURT_REVIEW_OF_JUDGE",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט העליון",
+      "case_number": "8080/12",
+      "decision_date": "2016-09-28",
+      "decision_type": "פסק דין",
+      "meta_judge": "סלים ג'ובראן, ניל הנדל, עוזי פוגלמן, יצחק עמית, צבי זילברטל",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": true,
+        "conflict_of_interest": true,
+        "palginan_credibility": true,
+        "recordings_intent": true,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:SC 8080/12 + 4624/15 reviewing Olmert 426/09 (incl 2015 Friedman-Feldman retrial)",
+        "query:RFF_284_hd"
+      ]
+    },
+    {
+      "id": "v7j1DobZ",
+      "filename": "SC_REVIEW__friedman_feldman_bar_am__2021-03-17__4039_19__v7j1DobZ.txt",
+      "relpath": ".raw_panel_corpus/SC_REVIEW__friedman_feldman_bar_am__2021-03-17__4039_19__v7j1DobZ.txt",
+      "sha256": "a3bd0d705e618ff73f852d58b6c3e1b958e2f2daf6a436100567e48880326894",
+      "chars": 140268,
+      "matched_judges": [
+        "friedman_feldman",
+        "bar_am"
+      ],
+      "role_classification": "SUPREME_COURT_REVIEW_OF_JUDGE",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט העליון",
+      "case_number": "4039/19",
+      "decision_date": "2021-03-17",
+      "decision_type": "פסק דין",
+      "meta_judge": "יצחק עמית, דפנה ברק-ארז, עופר גרוסקופף",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:SC 4039/19 reviewing TPH 28279-11-14 (Noam, Friedman-Feldman, Bar-Am)",
+        "query:MBA_m_baram_panel"
+      ]
+    },
+    {
+      "id": "e7xXe9x7",
+      "filename": "SC_REVIEW__friedman_feldman__2014-05-08__1324_23__e7xXe9x7.txt",
+      "relpath": ".raw_panel_corpus/SC_REVIEW__friedman_feldman__2014-05-08__1324_23__e7xXe9x7.txt",
+      "sha256": "f46a6d15f563e88d04454e4701397bca8cf7b4addcd8dee943e350f5d8f6c3a8",
+      "chars": 208579,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "SUPREME_COURT_REVIEW_OF_JUDGE",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט העליון",
+      "case_number": "1324/23",
+      "decision_date": "2014-05-08",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:SC 1324/23 reviewing TPH 36614-03-18 (Friedman-Feldman, Abravanel, Zandberg)"
+      ]
+    },
+    {
+      "id": "R7pv5GR2",
+      "filename": "SC_REVIEW__friedman_feldman__2019-01-29__2973_21__R7pv5GR2.txt",
+      "relpath": ".raw_panel_corpus/SC_REVIEW__friedman_feldman__2019-01-29__2973_21__R7pv5GR2.txt",
+      "sha256": "f6fb85b66f2796a912e69b380edc10d6e467055b3ac4df1709aa2e5e8756591f",
+      "chars": 38711,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "SUPREME_COURT_REVIEW_OF_JUDGE",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט העליון",
+      "case_number": "2973/21",
+      "decision_date": "2019-01-29",
+      "decision_type": "פסק דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:SC 2973/21 reviewing TPH 48074-04-19 (Friedman-Feldman, Abravanel, Zandberg)"
+      ]
+    },
+    {
+      "id": "J2XrjWN7",
+      "filename": "SC_REVIEW__friedman_feldman__2014-12-30__8444_15__J2XrjWN7.txt",
+      "relpath": ".raw_panel_corpus/SC_REVIEW__friedman_feldman__2014-12-30__8444_15__J2XrjWN7.txt",
+      "sha256": "68d52cb61f6ecb11b0d25754fcfc0d1912f83aff6144d9a79df999acab540c16",
+      "chars": 30456,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "SUPREME_COURT_REVIEW_OF_JUDGE",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט העליון",
+      "case_number": "8444/15",
+      "decision_date": "2014-12-30",
+      "decision_type": "פסק דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:SC 8444/15 reviewing TPH 44298-02-14 (Zaban, Carmel, Friedman-Feldman)"
+      ]
+    },
+    {
+      "id": "B2dpybn2",
+      "filename": "SC_REVIEW__friedman_feldman__2014-03-18__2661_13__B2dpybn2.txt",
+      "relpath": ".raw_panel_corpus/SC_REVIEW__friedman_feldman__2014-03-18__2661_13__B2dpybn2.txt",
+      "sha256": "edce4f0a351710cc70cd928ff69cd85597814f3dd852e193e140212c8a03e834",
+      "chars": 63665,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "SUPREME_COURT_REVIEW_OF_JUDGE",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט העליון",
+      "case_number": "2661/13",
+      "decision_date": "2014-03-18",
+      "decision_type": "מסמך",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "seed:SC 2661/13 reviewing TP 25714-10-11 (Friedman-Feldman)"
+      ]
+    },
+    {
+      "id": "qVgJ9Jm7",
+      "filename": "SC_REVIEW__shaham__2015-02-12__3997_14__qVgJ9Jm7.txt",
+      "relpath": ".raw_panel_corpus/SC_REVIEW__shaham__2015-02-12__3997_14__qVgJ9Jm7.txt",
+      "sha256": "f2d7d2d7e7bad67206827159f2fa3263c095ccd04f9c67f4bb2fef3115e9830d",
+      "chars": 66964,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "SUPREME_COURT_REVIEW_OF_JUDGE",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט העליון",
+      "case_number": "3997/14",
+      "decision_date": "2015-02-12",
+      "decision_type": "מסמך",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:Bagatz 3997/14 reviewing Hanegbi 4063/06 kalon/verdict"
+      ]
+    },
+    {
+      "id": "Z3w6RR0Z",
+      "filename": "SC_REVIEW__shaham__2009-03-22__52987-12-10__Z3w6RR0Z.txt",
+      "relpath": ".raw_panel_corpus/SC_REVIEW__shaham__2009-03-22__52987-12-10__Z3w6RR0Z.txt",
+      "sha256": "8cd6fe093b79a202913fa748bd49b1f6d7402fa9df649d27150e5a97c4586c18",
+      "chars": 18001,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "SUPREME_COURT_REVIEW_OF_JUDGE",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט העליון",
+      "case_number": "52987-12-10",
+      "decision_date": "2009-03-22",
+      "decision_type": "פסק דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": true,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "seed:SC 731/11 Hanegbi appeal/review"
+      ]
+    },
+    {
+      "id": "2JXlGoN7",
+      "filename": "shaham__2014-05-04__9890-10-12__2JXlGoN7.txt",
+      "relpath": ".raw_panel_corpus/shaham__2014-05-04__9890-10-12__2JXlGoN7.txt",
+      "sha256": "2f78c54ffe3eda14d6f4cd05f3fe11d038f82dc09bbe2c3894c91cf6ca6427ca",
+      "chars": 94600,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "9890-10-12",
+      "decision_date": "2014-05-04",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "עודד שחם",
+      "case_matter": "הגבלים עסקיים, התשמ\"ח-1988 - חוקחוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ו: מרמה, סחיטה ועושק",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": true,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "query:cnum_9890_10_12",
+        "query:OS_hd_p2"
+      ]
+    },
+    {
+      "id": "ZzlyBBmV",
+      "filename": "friedman_feldman__2013-04-03__25714-10-11__ZzlyBBmV.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman__2013-04-03__25714-10-11__ZzlyBBmV.txt",
+      "sha256": "f32d83404996d0a3c519a58b36d0b0723113ef9e1815f0b51dbecbdb5546e5d6",
+      "chars": 11181,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "25714-10-11",
+      "decision_date": "2013-04-03",
+      "decision_type": "גזר דין",
+      "meta_judge": "רבקה פרידמן פלדמן",
+      "case_matter": "פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973 חוק העונשין, התשל\"ז-1977 י\"ד: עבירות הכנה וקשר",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "query:cnum_25714_10_11"
+      ]
+    },
+    {
+      "id": "VqA5OeAV",
+      "filename": "friedman_feldman__2012-12-02__25714-10-11__VqA5OeAV.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman__2012-12-02__25714-10-11__VqA5OeAV.txt",
+      "sha256": "db71a0d951bdc9722b73c34f6e8a583181e1c45a317e7f3c863a07bac72288b3",
+      "chars": 73078,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "25714-10-11",
+      "decision_date": "2012-12-02",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "רבקה פרידמן פלדמן",
+      "case_matter": "פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973 חוק העונשין, התשל\"ז-1977 י\"ד: עבירות הכנה וקשר",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:cnum_25714_10_11"
+      ]
+    },
+    {
+      "id": "Z9LoQRE2",
+      "filename": "shaham__2017-04-30__49529-12-11__Z9LoQRE2.txt",
+      "relpath": ".raw_panel_corpus/shaham__2017-04-30__49529-12-11__Z9LoQRE2.txt",
+      "sha256": "1bd50eb806470aebeb1ce00cc985d6a11173b73e994df1080b3f401ab560401b",
+      "chars": 945042,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "49529-12-11",
+      "decision_date": "2017-04-30",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "עודד שחם",
+      "case_matter": "הגבלים עסקיים, התשמ\"ח-1988 - חוקחוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ו: מרמה, סחיטה ועושק",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": true,
+        "palginan_credibility": true,
+        "recordings_intent": true,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "query:OS_hd_p2"
+      ]
+    },
+    {
+      "id": "ZkggbOKZ",
+      "filename": "shaham__2011-02-28__101_09__ZkggbOKZ.txt",
+      "relpath": ".raw_panel_corpus/shaham__2011-02-28__101_09__ZkggbOKZ.txt",
+      "sha256": "e88b205586d4673d309bc6e3a294feb4e071fd4512dad726eef9d10bc2f6e4c8",
+      "chars": 17285,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית משפט השלום - ירושלים",
+      "case_number": "101/09",
+      "decision_date": "2011-02-28",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "עודד שחם",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:OS_hd_p3"
+      ]
+    },
+    {
+      "id": "7OWlPPm7",
+      "filename": "shaham__2009-09-08__2598_06__7OWlPPm7.txt",
+      "relpath": ".raw_panel_corpus/shaham__2009-09-08__2598_06__7OWlPPm7.txt",
+      "sha256": "2c60f4a2661ee1991ecbb55c27e4ff23d87932d0304d946ba3086e4f161e964b",
+      "chars": 21697,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית משפט השלום - ירושלים",
+      "case_number": "2598/06",
+      "decision_date": "2009-09-08",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "עודד שחם",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:OS_hd_p3"
+      ]
+    },
+    {
+      "id": "7yQwr0A7",
+      "filename": "shaham__2009-08-05__1266_05__7yQwr0A7.txt",
+      "relpath": ".raw_panel_corpus/shaham__2009-08-05__1266_05__7yQwr0A7.txt",
+      "sha256": "8895ca95a93ef4bc1106397e17ba2e7dab8a499f5822f82a0aeb7ce79dd76f87",
+      "chars": 66536,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית משפט השלום - ירושלים",
+      "case_number": "1266/05",
+      "decision_date": "2009-08-05",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:OS_hd_p3"
+      ]
+    },
+    {
+      "id": "VBRJj51V",
+      "filename": "shaham__2009-07-05__3686_05__VBRJj51V.txt",
+      "relpath": ".raw_panel_corpus/shaham__2009-07-05__3686_05__VBRJj51V.txt",
+      "sha256": "eb9faf43aa5d4be6cb11a2616b1aa2151be64f346971340ab56fcf172f30eee7",
+      "chars": 38650,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית משפט השלום - ירושלים",
+      "case_number": "3686/05",
+      "decision_date": "2009-07-05",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "עודד שחם",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": true,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:OS_hd_p3"
+      ]
+    },
+    {
+      "id": "VgKzv01V",
+      "filename": "shaham__2009-03-19__1596_05__VgKzv01V.txt",
+      "relpath": ".raw_panel_corpus/shaham__2009-03-19__1596_05__VgKzv01V.txt",
+      "sha256": "dce94a0f64dc9867df1b663144a4c5e2ea97ad95f392e0950db2613f931b0618",
+      "chars": 64834,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית משפט השלום - ירושלים",
+      "case_number": "1596/05",
+      "decision_date": "2009-03-19",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:OS_hd_p3"
+      ]
+    },
+    {
+      "id": "Z94oGRx2",
+      "filename": "shaham__2009-02-03__1807_05__Z94oGRx2.txt",
+      "relpath": ".raw_panel_corpus/shaham__2009-02-03__1807_05__Z94oGRx2.txt",
+      "sha256": "a5fd92a83ae1e9a53e831213a6b79f2e20801c823d2ee9930edd5d7ca4b3d69e",
+      "chars": 107602,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית משפט השלום - ירושלים",
+      "case_number": "1807/05",
+      "decision_date": "2009-02-03",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": true,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": true,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:OS_hd_p3"
+      ]
+    },
+    {
+      "id": "7xrwaMR2",
+      "filename": "shaham__2008-07-14__4778_05__7xrwaMR2.txt",
+      "relpath": ".raw_panel_corpus/shaham__2008-07-14__4778_05__7xrwaMR2.txt",
+      "sha256": "8d85815930892b9b3db41a4210d7202535ba147ae4ba5aa5f2da74068a7e68ad",
+      "chars": 47087,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית משפט השלום - ירושלים",
+      "case_number": "4778/05",
+      "decision_date": "2008-07-14",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "עודד שחם",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:OS_hd_p3"
+      ]
+    },
+    {
+      "id": "2oEppWX7",
+      "filename": "shaham__2014-09-21__59863-03-14__2oEppWX7.txt",
+      "relpath": ".raw_panel_corpus/shaham__2014-09-21__59863-03-14__2oEppWX7.txt",
+      "sha256": "94bce76e67110be8eca118d3e9f885a85ce3542917c1c25020d5fcab3e19a991",
+      "chars": 11686,
+      "matched_judges": [
+        "shaham"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "59863-03-14",
+      "decision_date": "2014-09-21",
+      "decision_type": "גזר דין",
+      "meta_judge": "דוד חשין",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": true
+      },
+      "sources": [
+        "query:OS_gd_p2"
+      ]
+    },
+    {
+      "id": "Y71XkxgZ",
+      "filename": "bar_am__2022-11-11__38588-03-22__Y71XkxgZ.txt",
+      "relpath": ".raw_panel_corpus/bar_am__2022-11-11__38588-03-22__Y71XkxgZ.txt",
+      "sha256": "cb0af769972c816048b1d393e7abb20ed0bf67d3442ef48c0f85169833b0fa2c",
+      "chars": 36353,
+      "matched_judges": [
+        "bar_am"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "38588-03-22",
+      "decision_date": "2022-11-11",
+      "decision_type": "פסק דין",
+      "meta_judge": "לומפ, נחלון",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:MBA_m_baram_panel"
+      ]
+    },
+    {
+      "id": "kZ6wWn97",
+      "filename": "SC_REVIEW__friedman_feldman_bar_am__2019-04-16__9882_17__kZ6wWn97.txt",
+      "relpath": ".raw_panel_corpus/SC_REVIEW__friedman_feldman_bar_am__2019-04-16__9882_17__kZ6wWn97.txt",
+      "sha256": "9a60d78b16eb4b00029f8815d8fe013377c713761a6873d61f8237dcd8fe06b7",
+      "chars": 31844,
+      "matched_judges": [
+        "friedman_feldman",
+        "bar_am"
+      ],
+      "role_classification": "SUPREME_COURT_REVIEW_OF_JUDGE",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט העליון",
+      "case_number": "9882/17",
+      "decision_date": "2019-04-16",
+      "decision_type": "פסק דין",
+      "meta_judge": "ענת ברון, דוד מינץ, אלכס שטיין",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:MBA_m_baram_panel"
+      ]
+    },
+    {
+      "id": "ZzlgzGOV",
+      "filename": "friedman_feldman_bar_am__2018-11-26__20705-07-14__ZzlgzGOV.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman_bar_am__2018-11-26__20705-07-14__ZzlgzGOV.txt",
+      "sha256": "a4b390ddc005ad1f6d609faf86d8a031bd1c2ff216e1c107069d1b60be1d0c34",
+      "chars": 198689,
+      "matched_judges": [
+        "friedman_feldman",
+        "bar_am"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "20705-07-14",
+      "decision_date": "2018-11-26",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "יורם נועם, רבקה פרידמן פלדמן, משה בר-עם",
+      "case_matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; א: גרימת מוות, י\"א: פגיעות ברכוש ; ט: היזק",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": true,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:MBA_m_baram_panel"
+      ]
+    },
+    {
+      "id": "6Z08nkyZ",
+      "filename": "SC_REVIEW__friedman_feldman_bar_am__2017-08-10__10025_16__6Z08nkyZ.txt",
+      "relpath": ".raw_panel_corpus/SC_REVIEW__friedman_feldman_bar_am__2017-08-10__10025_16__6Z08nkyZ.txt",
+      "sha256": "40f32e2172baf2ccdc86409d33c86b81581a9d1b462cc19638457f2ec5de9b40",
+      "chars": 42738,
+      "matched_judges": [
+        "friedman_feldman",
+        "bar_am"
+      ],
+      "role_classification": "SUPREME_COURT_REVIEW_OF_JUDGE",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט העליון",
+      "case_number": "10025/16",
+      "decision_date": "2017-08-10",
+      "decision_type": "פסק דין",
+      "meta_judge": "אסתר חיות, ענת ברון, דוד מינץ",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": false,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:MBA_m_baram_panel"
+      ]
+    },
+    {
+      "id": "Z0JDnXwV",
+      "filename": "friedman_feldman_bar_am__2016-12-06__18257-03-16__Z0JDnXwV.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman_bar_am__2016-12-06__18257-03-16__Z0JDnXwV.txt",
+      "sha256": "bc3e3733de855f30dc90ce40869948d8f62415d521f1ba81edfa4bf3cc946b48",
+      "chars": 24711,
+      "matched_judges": [
+        "friedman_feldman",
+        "bar_am"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "18257-03-16",
+      "decision_date": "2016-12-06",
+      "decision_type": "פסק דין",
+      "meta_judge": "יורם נועם, רבקה פרידמן פלדמן, משה בר-עם",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:MBA_m_baram_panel"
+      ]
+    },
+    {
+      "id": "2Q1JxX12",
+      "filename": "friedman_feldman_bar_am__2016-06-13__19668-11-15__2Q1JxX12.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman_bar_am__2016-06-13__19668-11-15__2Q1JxX12.txt",
+      "sha256": "bc0c60b660493c313e660b93f4e6d9f45b5f6588c3b331837defb12351454c4d",
+      "chars": 24663,
+      "matched_judges": [
+        "friedman_feldman",
+        "bar_am"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "19668-11-15",
+      "decision_date": "2016-06-13",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "יורם נועם, ר' פרידמן-פלדמן ו-מ' בר-עם",
+      "case_matter": "חוק העונשין, התשל\"ז-1977",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": false,
+        "conflict_of_interest": false,
+        "palginan_credibility": false,
+        "recordings_intent": false,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:MBA_m_baram_panel"
+      ]
+    },
+    {
+      "id": "V8BxedbZ",
+      "filename": "friedman_feldman__2015-02-05__34088-10-11__V8BxedbZ.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman__2015-02-05__34088-10-11__V8BxedbZ.txt",
+      "sha256": "3f01c057b0a936bb56401e87906067c46ee6016fea5100ad5dda5c9642a2df48",
+      "chars": 99577,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "SOLE_JUDGE",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "case_number": "34088-10-11",
+      "decision_date": "2015-02-05",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "רבקה פרידמן פלדמן",
+      "case_matter": "חוק העונשין, התשל\"ז-1977",
+      "topic_flags": {
+        "s284_breach_trust": false,
+        "s290_bribery": true,
+        "conflict_of_interest": false,
+        "palginan_credibility": true,
+        "recordings_intent": true,
+        "borovitz_issacharov": true,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:RFF_bribery_hd"
+      ]
+    },
+    {
+      "id": "2eY3Wrl2",
+      "filename": "friedman_feldman__2010-03-03__2229_07__2eY3Wrl2.txt",
+      "relpath": ".raw_panel_corpus/friedman_feldman__2010-03-03__2229_07__2eY3Wrl2.txt",
+      "sha256": "fe0a82e0210212a467ea31a2882d3f4ba5fa112ae5a53791ccfdc7973621f79d",
+      "chars": 71027,
+      "matched_judges": [
+        "friedman_feldman"
+      ],
+      "role_classification": "DIRECT_PANEL_OR_SOLE_RULING",
+      "panel_type": "PANEL_MULTI_JUDGE",
+      "court": "בית משפט השלום - ירושלים",
+      "case_number": "2229/07",
+      "decision_date": "2010-03-03",
+      "decision_type": "הכרעת דין",
+      "meta_judge": "רבקה פרידמן פלדמן ס",
+      "case_matter": "",
+      "topic_flags": {
+        "s284_breach_trust": true,
+        "s290_bribery": true,
+        "conflict_of_interest": true,
+        "palginan_credibility": false,
+        "recordings_intent": true,
+        "borovitz_issacharov": false,
+        "sentencing_kalon": false
+      },
+      "sources": [
+        "query:RFF_bribery_hd"
+      ]
+    }
+  ],
+  "excluded_candidates_sample": [
+    {
+      "id": "2JDen9X7",
+      "case_number": "37896-07-12",
+      "reason": "DUPLICATE_('37896_07_12', 'פסק דין', '2015-02-05')",
+      "sources": [
+        "seed:37896-07-12 consolidated District criminal appeal PD (Noam, Mosk, M. Bar-Am)"
+      ]
+    },
+    {
+      "id": "7abw53WV",
+      "case_number": "86981-08-26",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "decision_type": "פסק דין",
+      "reason": "NON_CRIMINAL_NON_INTEGRITY",
+      "sources": [
+        "seed:86981-08-26 Shaham/Rubin/Gidoni Jerusalem District appeal PD (11.7k)",
+        "query:OS_rubin_gd_p1"
+      ]
+    },
+    {
+      "id": "ZPBwDPaV",
+      "case_number": "53855-06-23",
+      "court": "בית המשפט המחוזי - תל אביב",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p1"
+      ]
+    },
+    {
+      "id": "ZrjKzn8Z",
+      "case_number": "51532-10-23",
+      "court": "בית המשפט המחוזי - תל אביב",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p1"
+      ]
+    },
+    {
+      "id": "2wjBBwJV",
+      "case_number": "42317-11-19",
+      "court": "בית משפט השלום - תל אביב",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p1"
+      ]
+    },
+    {
+      "id": "2Y84vdzV",
+      "case_number": "10227-09-19",
+      "court": "בית המשפט המחוזי - מרכז - לוד",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p1"
+      ]
+    },
+    {
+      "id": "2Gop5zM2",
+      "case_number": "53805-04-19",
+      "court": "בית המשפט לעניינים מקומיים - פתח תקווה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p1"
+      ]
+    },
+    {
+      "id": "7j3jd1LV",
+      "case_number": "67347-12-18",
+      "court": "בית משפט השלום - פתח תקווה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p1"
+      ]
+    },
+    {
+      "id": "2XYlgDkZ",
+      "case_number": "47870-12-17",
+      "court": "בית משפט השלום - נתניה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p1"
+      ]
+    },
+    {
+      "id": "7OW8oDo7",
+      "case_number": "13761-07-17",
+      "court": "בית המשפט המחוזי - תל אביב",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p1"
+      ]
+    },
+    {
+      "id": "7OW8OKr7",
+      "case_number": "43629-10-16",
+      "court": "בית משפט השלום - טבריה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p1"
+      ]
+    },
+    {
+      "id": "Z94qlyw2",
+      "case_number": "18291-12-12",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p1"
+      ]
+    },
+    {
+      "id": "2JDBRaw7",
+      "case_number": "57260-07-15",
+      "court": "בית משפט השלום - פתח תקווה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p2"
+      ]
+    },
+    {
+      "id": "2QWeKMB7",
+      "case_number": "37665-05-14",
+      "court": "בית המשפט המחוזי - חיפה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p2"
+      ]
+    },
+    {
+      "id": "2daDoOlZ",
+      "case_number": "38784-03-14",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p2"
+      ]
+    },
+    {
+      "id": "Z6peE6eV",
+      "case_number": "40507-01-11",
+      "court": "בית משפט השלום - כפר סבא",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p2"
+      ]
+    },
+    {
+      "id": "7OWm3DD7",
+      "case_number": "687-08-12",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p2"
+      ]
+    },
+    {
+      "id": "2oEWkOX7",
+      "case_number": "1400-09",
+      "court": "בית משפט השלום - ירושלים",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p2"
+      ]
+    },
+    {
+      "id": "VgdM0O42",
+      "case_number": "52003-02-11",
+      "court": "בית משפט השלום - באר שבע",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p2"
+      ]
+    },
+    {
+      "id": "Z3wMm0EZ",
+      "case_number": "19932-01-10",
+      "court": "בית המשפט המחוזי - חיפה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p2"
+      ]
+    },
+    {
+      "id": "2b93ERxV",
+      "case_number": "5676/08",
+      "court": "בית המשפט לתעבורה - ירושלים",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_hd_p3"
+      ]
+    },
+    {
+      "id": "VK0Agg42",
+      "case_number": "24926-07-16",
+      "court": "בית משפט השלום - רמלה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_gd_p2"
+      ]
+    },
+    {
+      "id": "2da6adXZ",
+      "case_number": "23069-08-09",
+      "court": "בית המשפט המחוזי - חיפה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_gd_p3"
+      ]
+    },
+    {
+      "id": "Z6Gknd07",
+      "case_number": "2709/08",
+      "court": "בית משפט השלום - פתח תקווה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:OS_gd_p3"
+      ]
+    },
+    {
+      "id": "VDo55oB7",
+      "case_number": "44693-11-26",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "decision_type": "פסק דין",
+      "reason": "NON_CRIMINAL_NON_INTEGRITY",
+      "sources": [
+        "query:OS_rubin_gd_p1"
+      ]
+    },
+    {
+      "id": "7apyXJbZ",
+      "case_number": "19153-10-26",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "decision_type": "פסק דין",
+      "reason": "NON_CRIMINAL_NON_INTEGRITY",
+      "sources": [
+        "query:OS_rubin_gd_p1"
+      ]
+    },
+    {
+      "id": "ZPWlEXl2",
+      "case_number": "86054-08-26 6704-08-26",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "decision_type": "פסק דין",
+      "reason": "NON_CRIMINAL_NON_INTEGRITY",
+      "sources": [
+        "query:OS_rubin_gd_p1"
+      ]
+    },
+    {
+      "id": "2n5mwmXV",
+      "case_number": "71149-12-25",
+      "court": "בית משפט השלום - עכו",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p1"
+      ]
+    },
+    {
+      "id": "Zm18kNwZ",
+      "case_number": "76074-12-19",
+      "court": "בית משפט השלום - קצרין",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p1"
+      ]
+    },
+    {
+      "id": "2XBRbvy7",
+      "case_number": "10189-10-24",
+      "court": "בית המשפט לתעבורה מחוז מרכז",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p1"
+      ]
+    },
+    {
+      "id": "VlgqvOl7",
+      "case_number": "62779-08-25",
+      "court": "בית משפט השלום - חדרה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p1"
+      ]
+    },
+    {
+      "id": "2dNJOMn7",
+      "case_number": "86092-10-26",
+      "court": "בית משפט השלום - ראשון לציון",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p1"
+      ]
+    },
+    {
+      "id": "VR8pzEwZ",
+      "case_number": "2823-06-23",
+      "court": "בית המשפט המחוזי - באר שבע",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p1"
+      ]
+    },
+    {
+      "id": "2WYEed67",
+      "case_number": "42980-08-18",
+      "court": "בית המשפט המחוזי - חיפה",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p2"
+      ]
+    },
+    {
+      "id": "VKJL3vo7",
+      "case_number": "56487-10-19",
+      "court": "בית משפט השלום - כפר סבא",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p2"
+      ]
+    },
+    {
+      "id": "2XA6GD4Z",
+      "case_number": "8785/14",
+      "court": "בית המשפט העליון",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p2"
+      ]
+    },
+    {
+      "id": "2ojJeA5V",
+      "case_number": "1402-08",
+      "court": "בית משפט השלום - אשקלון",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p2"
+      ]
+    },
+    {
+      "id": "2Y6RzpqZ",
+      "case_number": "1162-09",
+      "court": "בית משפט השלום - אשדוד",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p2"
+      ]
+    },
+    {
+      "id": "7xjWM4B2",
+      "case_number": "1146-07",
+      "court": "בית משפט השלום - אשקלון",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p2"
+      ]
+    },
+    {
+      "id": "Zm1Jb3pZ",
+      "case_number": "910/07",
+      "court": "בית משפט השלום - אשקלון",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_hd_p3"
+      ]
+    },
+    {
+      "id": "VRnRYmJV",
+      "case_number": "28843-11-14",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_panel_mosk_pd"
+      ]
+    },
+    {
+      "id": "2Q1YBde2",
+      "case_number": "8732-10-13",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "decision_type": "פסק דין",
+      "reason": "NON_CRIMINAL_NON_INTEGRITY",
+      "sources": [
+        "query:MBA_panel_mosk_pd"
+      ]
+    },
+    {
+      "id": "7pgyrgxZ",
+      "case_number": "8614-10-13",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "decision_type": "פסק דין",
+      "reason": "NON_CRIMINAL_NON_INTEGRITY",
+      "sources": [
+        "query:MBA_panel_mosk_pd"
+      ]
+    },
+    {
+      "id": "2oE4BwX7",
+      "case_number": "1272-02-14",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "decision_type": "פסק דין",
+      "reason": "NON_CRIMINAL_NON_INTEGRITY",
+      "sources": [
+        "query:MBA_panel_mosk_pd"
+      ]
+    },
+    {
+      "id": "Vl1nAQ82",
+      "case_number": "4942/07",
+      "court": "בית משפט השלום - ירושלים",
+      "decision_type": "פסק דין",
+      "reason": "NON_CRIMINAL_NON_INTEGRITY",
+      "sources": [
+        "query:MBA_panel_mosk_pd"
+      ]
+    },
+    {
+      "id": "VAzMmzY2",
+      "case_number": "40191-04-14",
+      "court": "בית המשפט המחוזי - ירושלים",
+      "decision_type": "פסק דין",
+      "reason": "NON_CRIMINAL_NON_INTEGRITY",
+      "sources": [
+        "query:MBA_panel_mosk_pd"
+      ]
+    },
+    {
+      "id": "Z3wvAgzZ",
+      "case_number": "43825-02-11",
+      "court": "בית משפט השלום - ירושלים",
+      "decision_type": "פסק דין",
+      "reason": "NON_CRIMINAL_NON_INTEGRITY",
+      "sources": [
+        "query:MBA_panel_mosk_pd"
+      ]
+    },
+    {
+      "id": "2JXJ8vR7",
+      "case_number": "38366-08-13",
+      "court": "בית משפט השלום - ירושלים",
+      "reason": "EXCLUDED_MERE_CITATION",
+      "sources": [
+        "query:MBA_gd_jer"
+      ]
+    },
+    {
+      "id": "2e35LX17",
+      "case_number": "8080-12",
+      "reason": "DUPLICATE_('8080_12', 'פסק דין', '2016-09-28')",
+      "sources": [
+        "query:RFF_284_hd"
+      ]
+    }
+  ]
+}

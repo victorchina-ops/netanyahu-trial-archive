@@ -1,0 +1,1010 @@
+{
+  "case_A": {
+    "judge": "עינת רון",
+    "max_date": "2022-06-21",
+    "verdicts": [
+      {
+        "id": "VBd66kMZ",
+        "case_number": "58959-12-18",
+        "dockets_in_header": [
+          "58959-12-18"
+        ],
+        "api_date": "2021-09-20",
+        "internal_date": "2021-09-20",
+        "judge": "עינת רון",
+        "court": "בית משפט השלום - ראשון לציון",
+        "matter": "חוק העונשין, התשל\"ז-1977כניסה לישראל, התשי\"ב-1952 - חוק",
+        "chars": 48477,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_VBd66kMZ_2021-09-20.txt"
+      },
+      {
+        "id": "VBRgKNgV",
+        "case_number": "15013-11-11",
+        "dockets_in_header": [
+          "15013-11-11"
+        ],
+        "api_date": "2017-03-07",
+        "internal_date": "2017-03-07",
+        "judge": "",
+        "court": "בית משפט השלום - פתח תקווה",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 16760,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_VBRgKNgV_2017-03-07.txt"
+      },
+      {
+        "id": "ZMB56Dx7",
+        "case_number": "46610-03-13",
+        "dockets_in_header": [
+          "46610-03-13"
+        ],
+        "api_date": "2016-09-14",
+        "internal_date": "2016-09-14",
+        "judge": "עינת רון",
+        "court": "בית משפט השלום - רחובות",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י: פגיעות בגוף ; ח: תקיפה, י\"א: פגיעות ברכוש ; ח: הסגת גבול, י\"א: פגיעות ברכוש ; א: גניבה, י\"א: פגיעות ברכוש ; ג: שוד, ט: פגיעות בסדרי השלטון והמשפט ; ג: תקיפת שוטרים, ח: פג",
+        "chars": 31682,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_ZMB56Dx7_2016-09-14.txt"
+      },
+      {
+        "id": "71q5rOP7",
+        "case_number": "40108-01-14",
+        "dockets_in_header": [
+          "40108-01-14"
+        ],
+        "api_date": "2016-07-12",
+        "internal_date": "2016-07-12",
+        "judge": "עינת רון",
+        "court": "בית משפט השלום - רחובות",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 38271,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_71q5rOP7_2016-07-12.txt"
+      },
+      {
+        "id": "Z9L6dw62",
+        "case_number": "35495-05-15",
+        "dockets_in_header": [
+          "35495-05-15"
+        ],
+        "api_date": "2015-12-28",
+        "internal_date": "2015-12-28",
+        "judge": "עינת רון",
+        "court": "בית משפט השלום - רחובות",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; א: גניבה",
+        "chars": 31850,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_Z9L6dw62_2015-12-28.txt"
+      },
+      {
+        "id": "7L349dpZ",
+        "case_number": "38193-03-15",
+        "dockets_in_header": [
+          "38193-03-15"
+        ],
+        "api_date": "2015-11-12",
+        "internal_date": "2015-11-12",
+        "judge": "עינת רון",
+        "court": "בית משפט השלום - רחובות",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 13599,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_7L349dpZ_2015-11-12.txt"
+      },
+      {
+        "id": "2JXBK3m7",
+        "case_number": "28711-04-12",
+        "dockets_in_header": [
+          "28711-04-12"
+        ],
+        "api_date": "2015-11-05",
+        "internal_date": "2015-11-05",
+        "judge": "עינת רון",
+        "court": "בית משפט השלום - רחובות",
+        "matter": "חוק העונשין, התשל\"ז-1977",
+        "chars": 24248,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_2JXBK3m7_2015-11-05.txt"
+      },
+      {
+        "id": "Zvl68BmV",
+        "case_number": "30706-05-12",
+        "dockets_in_header": [
+          "30706-05-12"
+        ],
+        "api_date": "2015-09-16",
+        "internal_date": "2015-09-16",
+        "judge": "עינת רון",
+        "court": "בית משפט השלום - רחובות",
+        "matter": "כרטיסי חיוב, התשמ\"ו-1986 - חוקחוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; א: גניבה, י\"א: פגיעות ברכוש ; ד: פריצה והתפרצות, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 27923,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_Zvl68BmV_2015-09-16.txt"
+      },
+      {
+        "id": "7yQMnP17",
+        "case_number": "45419-12-13",
+        "dockets_in_header": [
+          "45419-12-13"
+        ],
+        "api_date": "2015-07-20",
+        "internal_date": "2015-07-20",
+        "judge": "עינת רון",
+        "court": "בית משפט השלום - רחובות",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 16235,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_7yQMnP17_2015-07-20.txt"
+      },
+      {
+        "id": "Z6pwE0EV",
+        "case_number": "38621-05-12",
+        "dockets_in_header": [
+          "38621-05-12"
+        ],
+        "api_date": "2015-06-08",
+        "internal_date": "2015-06-08",
+        "judge": "עינת רון",
+        "court": "בית משפט השלום - רחובות",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 17524,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_Z6pwE0EV_2015-06-08.txt"
+      },
+      {
+        "id": "VAzABQ62",
+        "case_number": "32392-09-11",
+        "dockets_in_header": [
+          "32392-09-11"
+        ],
+        "api_date": "2014-11-26",
+        "internal_date": "2014-11-26",
+        "judge": "עינת רון",
+        "court": "בית משפט השלום - פתח תקווה",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 17722,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_VAzABQ62_2014-11-26.txt"
+      },
+      {
+        "id": "2daBwg5Z",
+        "case_number": "24241-10-10",
+        "dockets_in_header": [
+          "24241-10-10"
+        ],
+        "api_date": "2014-11-06",
+        "internal_date": "2014-11-06",
+        "judge": "עינת רון",
+        "court": "בית משפט השלום - פתח תקווה",
+        "matter": "עונשין, התשל\"ז-1977 - חוק י: פגיעות בגוף ; ח: תקיפה, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 47951,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_V_2daBwg5Z_2014-11-06.txt"
+      }
+    ],
+    "sentences": [
+      {
+        "id": "2Q19XKx2",
+        "case_number": "62025-09-19",
+        "dockets_in_header": [
+          "62025-09-19"
+        ],
+        "api_date": "2022-01-26",
+        "internal_date": "2022-01-26",
+        "judge": "עינת רון",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ט: היזקצער בעלי חיים (הגנה על בעלי חיים), התשנ\"ד-1994 - חוק",
+        "chars": 10449,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_S_2Q19XKx2_2022-01-26.txt"
+      },
+      {
+        "id": "VDBL4zDZ",
+        "case_number": "7397-01-21",
+        "dockets_in_header": [
+          "7397-01-21"
+        ],
+        "api_date": "2021-11-09",
+        "internal_date": "2021-11-09",
+        "judge": "עינת רון",
+        "matter": "מס הכנסה [נוסח חדש] - פקודת",
+        "chars": 10765,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_S_VDBL4zDZ_2021-11-09.txt"
+      },
+      {
+        "id": "VgdBjD12",
+        "case_number": "36367-09-19",
+        "dockets_in_header": [
+          "36367-09-19"
+        ],
+        "api_date": "2021-10-27",
+        "internal_date": "2021-10-27",
+        "judge": "עינת רון",
+        "matter": "מס הכנסה [נוסח חדש] - פקודתפקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973 חוק העונשין, התשל\"ז-1977 י\"ד: עבירות הכנה וקשר, ט: פגיעות בסדרי השלטון והמשפט ; ד: עבירות בשירות הציבור וכלפיו, ט: פגיעות בסדרי השלטון והמשפט ; א: שיבוש עשיית משפט, י\"ד: עבירות הכנה וק",
+        "chars": 36437,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_S_VgdBjD12_2021-10-27.txt"
+      },
+      {
+        "id": "7Oz9jJrZ",
+        "case_number": "56018-10-19",
+        "dockets_in_header": [
+          "56018-10-19",
+          "58696-11-20"
+        ],
+        "api_date": "2021-09-12",
+        "internal_date": "2021-09-12",
+        "judge": "עינת רון",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"ב: זיוף כספים ובולים ; א: שטרי כסף, י\"ד: עבירות הכנה וקשר",
+        "chars": 16967,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_S_7Oz9jJrZ_2021-09-12.txt"
+      },
+      {
+        "id": "ZrjoMNLZ",
+        "case_number": "55458-08-20",
+        "dockets_in_header": [
+          "55458-08-20"
+        ],
+        "api_date": "2021-09-12",
+        "internal_date": "2021-09-12",
+        "judge": "עינת רון",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"ד: עבירות הכנה וקשר, י\"א: פגיעות ברכוש ; ו: מרמה, סחיטה ועושק, ט: פגיעות בסדרי השלטון והמשפט ; א: שיבוש עשיית משפט, י\"ד: עבירות הכנה וקשר, י\"א: פגיעות ברכוש ; ו: מרמה, סחיטה ועושק",
+        "chars": 18295,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_S_ZrjoMNLZ_2021-09-12.txt"
+      },
+      {
+        "id": "2WDWDa8Z",
+        "case_number": "67759-12-18",
+        "dockets_in_header": [
+          "67759-12-18"
+        ],
+        "api_date": "2021-03-17",
+        "internal_date": "2021-03-17",
+        "judge": "עינת רון",
+        "matter": "חוק העונשין, התשל\"ז-1977",
+        "chars": 24912,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_S_2WDWDa8Z_2021-03-17.txt"
+      },
+      {
+        "id": "2n6B5oX2",
+        "case_number": "14164-08-19",
+        "dockets_in_header": [
+          "14164-08-19",
+          "2192/62"
+        ],
+        "api_date": "2020-01-08",
+        "internal_date": "2020-01-08",
+        "judge": "עינת רון",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ו: מרמה, סחיטה ועושק",
+        "chars": 15403,
+        "source": "domain_supplement",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_S_2n6B5oX2_2020-01-08.txt"
+      },
+      {
+        "id": "7x439DN7",
+        "case_number": "49280-10-18",
+        "dockets_in_header": [
+          "49280-10-18"
+        ],
+        "api_date": "2019-11-27",
+        "internal_date": "2019-11-27",
+        "judge": "עינת רון",
+        "matter": "תקשורת (בזק ושידורים), התשמ\"ב-1982 - חוק",
+        "chars": 14647,
+        "source": "domain_supplement",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_S_7x439DN7_2019-11-27.txt"
+      },
+      {
+        "id": "7Lqm05LV",
+        "case_number": "26104-02-16",
+        "dockets_in_header": [
+          "26104-02-16"
+        ],
+        "api_date": "2018-01-17",
+        "internal_date": "2018-01-17",
+        "judge": "עינת רון",
+        "matter": "חוק העונשין, התשל\"ז-1977 ט: פגיעות בסדרי השלטון והמשפט ; ג: תקיפת שוטרים, י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 11695,
+        "source": "domain_supplement",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_A_S_7Lqm05LV_2018-01-17.txt"
+      }
+    ]
+  },
+  "case_D": {
+    "status": "EXCLUDED_CORPUS_SPARSITY",
+    "judge": "מורן מרגלית",
+    "max_date": "2022-09-05",
+    "verified_contested_verdicts_count": 1,
+    "verified_verdicts_ids": [
+      "7Lqm4qQV"
+    ],
+    "verified_substantive_sentences_ids": [
+      "71qEz6p7",
+      "VK1OLmYZ"
+    ],
+    "reason": "Only 1 contested criminal הכרעת דין prior to 2022-09-05 in public repository; earlier hits were prosecutorial appearances or brief plea/administrative orders. Replaced by case_J."
+  },
+  "case_F": {
+    "judge": "זהר דולב להמן",
+    "max_date": "2025-07-18",
+    "verdicts": [
+      {
+        "id": "Y71JvPNV",
+        "case_number": "34194-10-21",
+        "dockets_in_header": [
+          "34194-10-21"
+        ],
+        "api_date": "2025-07-16",
+        "internal_date": "2025-07-16",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - אשקלון",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 50605,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_Y71JvPNV_2025-07-16.txt"
+      },
+      {
+        "id": "y7ODmOMV",
+        "case_number": "60673-09-23",
+        "dockets_in_header": [
+          "60673-09-23"
+        ],
+        "api_date": "2025-06-30",
+        "internal_date": "2025-06-30",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - אשקלון",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 68947,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_y7ODmOMV_2025-06-30.txt"
+      },
+      {
+        "id": "2GyvRY37",
+        "case_number": "67024-03-24",
+        "dockets_in_header": [
+          "67024-03-24"
+        ],
+        "api_date": "2025-06-05",
+        "internal_date": "2025-06-05",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - אשקלון",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 26302,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_2GyvRY37_2025-06-05.txt"
+      },
+      {
+        "id": "VK1Nq4YZ",
+        "case_number": "26169-04-22",
+        "dockets_in_header": [
+          "26169-04-22"
+        ],
+        "api_date": "2025-04-23",
+        "internal_date": "2025-04-23",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - קריית גת",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 65818,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_VK1Nq4YZ_2025-04-23.txt"
+      },
+      {
+        "id": "7ajYLXGV",
+        "case_number": "36123-09-20",
+        "dockets_in_header": [
+          "36123-09-20"
+        ],
+        "api_date": "2025-02-18",
+        "internal_date": "2025-02-18",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - אשקלון",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ד: סיכון החיים והבריאות",
+        "chars": 54356,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_7ajYLXGV_2025-02-18.txt"
+      },
+      {
+        "id": "7xwBw5AZ",
+        "case_number": "58140-03-23",
+        "dockets_in_header": [
+          "58140-03-23"
+        ],
+        "api_date": "2024-12-30",
+        "internal_date": "2024-12-30",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - אשקלון",
+        "matter": "חוק העונשין, התשל\"ז-1977",
+        "chars": 119670,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_7xwBw5AZ_2024-12-30.txt"
+      },
+      {
+        "id": "71Y1YGD7",
+        "case_number": "33230-12-22",
+        "dockets_in_header": [
+          "33230-12-22"
+        ],
+        "api_date": "2024-12-09",
+        "internal_date": "2024-12-09",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - אשקלון",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 89877,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_71Y1YGD7_2024-12-09.txt"
+      },
+      {
+        "id": "R7p3wqGZ",
+        "case_number": "11772-04-20",
+        "dockets_in_header": [
+          "11772-04-20"
+        ],
+        "api_date": "2024-12-02",
+        "internal_date": "2024-12-02",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - אשקלון",
+        "matter": "העונשין (דרכי ענישה) (טופס התחייבות), התשט\"ו-1955 - תקנות",
+        "chars": 23989,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_R7p3wqGZ_2024-12-02.txt"
+      },
+      {
+        "id": "kZ60BrkV",
+        "case_number": "15530-09-20",
+        "dockets_in_header": [
+          "15530-09-20"
+        ],
+        "api_date": "2024-09-19",
+        "internal_date": "2024-09-19",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - באר שבע",
+        "matter": "",
+        "chars": 86580,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_kZ60BrkV_2024-09-19.txt"
+      },
+      {
+        "id": "2o6WM5QV",
+        "case_number": "55035-08-20",
+        "dockets_in_header": [
+          "55035-08-20"
+        ],
+        "api_date": "2024-09-09",
+        "internal_date": "2024-09-09",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - אשקלון",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 98977,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_2o6WM5QV_2024-09-09.txt"
+      },
+      {
+        "id": "7NzOPqB7",
+        "case_number": "8555-12-21",
+        "dockets_in_header": [
+          "8555-12-21"
+        ],
+        "api_date": "2024-07-01",
+        "internal_date": "2024-07-01",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - באר שבע",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 23615,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_7NzOPqB7_2024-07-01.txt"
+      },
+      {
+        "id": "2o6WoeDV",
+        "case_number": "53043-09-20",
+        "dockets_in_header": [
+          "53043-09-20"
+        ],
+        "api_date": "2024-06-04",
+        "internal_date": "2024-06-04",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - אשקלון",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; א: המרדה",
+        "chars": 46618,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_2o6WoeDV_2024-06-04.txt"
+      },
+      {
+        "id": "7xwYD6GZ",
+        "case_number": "48688-10-21",
+        "dockets_in_header": [
+          "48688-10-21"
+        ],
+        "api_date": "2024-04-14",
+        "internal_date": "2024-04-14",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - קריית גת",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 39916,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_7xwYD6GZ_2024-04-14.txt"
+      },
+      {
+        "id": "ZrjJXkgZ",
+        "case_number": "6950-01-21",
+        "dockets_in_header": [
+          "6950-01-21"
+        ],
+        "api_date": "2024-04-02",
+        "internal_date": "2024-04-02",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - באר שבע",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 15860,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_ZrjJXkgZ_2024-04-02.txt"
+      },
+      {
+        "id": "VDBPYDbZ",
+        "case_number": "2805-08-18",
+        "dockets_in_header": [
+          "2805-08-18"
+        ],
+        "api_date": "2024-02-20",
+        "internal_date": "2024-02-20",
+        "judge": "זהר דולב להמן",
+        "court": "בית משפט השלום - באר שבע",
+        "matter": "חוק העונשין, התשל\"ז-1977",
+        "chars": 43776,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_V_VDBPYDbZ_2024-02-20.txt"
+      }
+    ],
+    "sentences": [
+      {
+        "id": "e2wOyYE2",
+        "case_number": "25394-02-23",
+        "dockets_in_header": [
+          "25394-02-23"
+        ],
+        "api_date": "2025-07-10",
+        "internal_date": "2025-07-10",
+        "judge": "זהר דולב להמן",
+        "matter": "פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973 תקנות תעבורה, התשכ\"א-1961",
+        "chars": 21584,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_S_e2wOyYE2_2025-07-10.txt"
+      },
+      {
+        "id": "Zz3nA8A7",
+        "case_number": "1684-06-22",
+        "dockets_in_header": [
+          "1684-06-22"
+        ],
+        "api_date": "2025-07-02",
+        "internal_date": "2025-07-02",
+        "judge": "זהר דולב להמן",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ט: היזק",
+        "chars": 9475,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_S_Zz3nA8A7_2025-07-02.txt"
+      },
+      {
+        "id": "2JDA5AN7",
+        "case_number": "61147-07-23",
+        "dockets_in_header": [
+          "40577-07-23",
+          "61147-07-23"
+        ],
+        "api_date": "2025-06-30",
+        "internal_date": "2025-06-30",
+        "judge": "זהר דולב להמן",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 24722,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_S_2JDA5AN7_2025-06-30.txt"
+      },
+      {
+        "id": "Vl1X1e32",
+        "case_number": "26162-05-22",
+        "dockets_in_header": [
+          "26162-05-22"
+        ],
+        "api_date": "2025-04-28",
+        "internal_date": "2025-04-28",
+        "judge": "זהר דולב להמן",
+        "matter": "כניסה לישראל, התשי\"ב-1952 - חוקחוק העונשין, התשל\"ז-1977 י\"ד: עבירות הכנה וקשר, ה: עבירות נגזרות ; ב: צדדים לעבירה, י\"ד: עבירות הכנה וקשר, ה: עבירות נגזרות ; ב: צדדים לעבירה, י\"א: פגיעות ברכוש ; ט: היזק, ה: עבירות נגזרות ; ב: צדדים לעבירה, י\"ד: עבירות הכנה",
+        "chars": 35702,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_S_Vl1X1e32_2025-04-28.txt"
+      },
+      {
+        "id": "7jEkaDLZ",
+        "case_number": "33658-01-24",
+        "dockets_in_header": [
+          "33658-01-24"
+        ],
+        "api_date": "2025-04-28",
+        "internal_date": "2025-04-28",
+        "judge": "זהר דולב להמן",
+        "matter": "פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973",
+        "chars": 20408,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_S_7jEkaDLZ_2025-04-28.txt"
+      },
+      {
+        "id": "ZMOP8D9V",
+        "case_number": "33757-05-23",
+        "dockets_in_header": [
+          "33757-05-23"
+        ],
+        "api_date": "2025-04-27",
+        "internal_date": "2025-04-27",
+        "judge": "זהר דולב להמן",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י\"א: פגיעות ברכוש ; ט: היזק, י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 26739,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_S_ZMOP8D9V_2025-04-27.txt"
+      },
+      {
+        "id": "2XYOEN4Z",
+        "case_number": "7155-02-22",
+        "dockets_in_header": [
+          "7155-02-22"
+        ],
+        "api_date": "2025-04-03",
+        "internal_date": "2025-04-03",
+        "judge": "זהר דולב להמן",
+        "matter": "תקנות תעבורה, התשכ\"א-1961חוק העונשין, התשל\"ז-1977 ה: עבירות נגזרות ; ב: צדדים לעבירה, ט: פגיעות בסדרי השלטון והמשפט ; ג: תקיפת שוטרים, י\"א: פגיעות ברכוש ; ה: נכסים גנובים, ט: פגיעות בסדרי השלטון והמשפט ; ג: תקיפת שוטרים, י\"א: פגיעות ברכוש ; ה: נכסים גנובי",
+        "chars": 23923,
+        "source": "domain_supplement",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_S_2XYOEN4Z_2025-04-03.txt"
+      },
+      {
+        "id": "2GyXg8J7",
+        "case_number": "5528-12-23",
+        "dockets_in_header": [
+          "5528-12-23"
+        ],
+        "api_date": "2025-03-17",
+        "internal_date": "2025-03-17",
+        "judge": "זהר דולב להמן",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ט: היזק, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 28282,
+        "source": "domain_supplement",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_F_S_2GyXg8J7_2025-03-17.txt"
+      }
+    ]
+  },
+  "case_J": {
+    "judge": "רות שפילברג-כהן",
+    "max_date": "2019-10-29",
+    "verdicts": [
+      {
+        "id": "Z0J6aqBV",
+        "case_number": "42852-08-18",
+        "dockets_in_header": [
+          "42852-08-18"
+        ],
+        "api_date": "2019-07-16",
+        "internal_date": "2019-07-16",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה, י\"א: פגיעות ברכוש ; ט: היזק",
+        "chars": 19267,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_Z0J6aqBV_2019-07-16.txt"
+      },
+      {
+        "id": "2dakabvZ",
+        "case_number": "18046-08-16",
+        "dockets_in_header": [
+          "18046-08-16"
+        ],
+        "api_date": "2019-05-12",
+        "internal_date": "2019-05-12",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 17084,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_2dakabvZ_2019-05-12.txt"
+      },
+      {
+        "id": "Zz3nnX37",
+        "case_number": "55183-08-17",
+        "dockets_in_header": [
+          "55183-08-17"
+        ],
+        "api_date": "2019-03-20",
+        "internal_date": "2019-03-20",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 22789,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_Zz3nnX37_2019-03-20.txt"
+      },
+      {
+        "id": "2b9wn59V",
+        "case_number": "41031-02-16",
+        "dockets_in_header": [
+          "41031-02-16"
+        ],
+        "api_date": "2018-11-07",
+        "internal_date": "2018-11-07",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "תקשורת (בזק ושידורים), התשמ\"ב-1982 - חוק",
+        "chars": 20331,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_2b9wn59V_2018-11-07.txt"
+      },
+      {
+        "id": "2QWeWJx7",
+        "case_number": "55211-11-15",
+        "dockets_in_header": [
+          "55211-11-15"
+        ],
+        "api_date": "2018-04-24",
+        "internal_date": "2018-04-24",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; י\"א: מטרדים, י: פגיעות בגוף ; ח: תקיפה, י\"א: פגיעות ברכוש ; ט: היזק",
+        "chars": 23325,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_2QWeWJx7_2018-04-24.txt"
+      },
+      {
+        "id": "2bM44j8V",
+        "case_number": "1728-03-14",
+        "dockets_in_header": [
+          "1728-03-14"
+        ],
+        "api_date": "2018-02-11",
+        "internal_date": "2018-02-11",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 27758,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_2bM44j8V_2018-02-11.txt"
+      },
+      {
+        "id": "VAzmbnD2",
+        "case_number": "50859-11-16",
+        "dockets_in_header": [
+          "50859-11-16"
+        ],
+        "api_date": "2018-02-05",
+        "internal_date": "2018-02-05",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 18131,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_VAzmbnD2_2018-02-05.txt"
+      },
+      {
+        "id": "ZvwKag47",
+        "case_number": "57019-06-16",
+        "dockets_in_header": [
+          "57019-06-16"
+        ],
+        "api_date": "2017-04-24",
+        "internal_date": "2017-04-24",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 17565,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_ZvwKag47_2017-04-24.txt"
+      },
+      {
+        "id": "2XDLeD32",
+        "case_number": "28018-12-14",
+        "dockets_in_header": [
+          "28018-12-14"
+        ],
+        "api_date": "2017-04-24",
+        "internal_date": "2017-04-24",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 ט: פגיעות בסדרי השלטון והמשפט ; ג: תקיפת שוטרים, ח: פגיעות בסדרי המשטר והחברה ; י\"א: מטרדים",
+        "chars": 20779,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_2XDLeD32_2017-04-24.txt"
+      },
+      {
+        "id": "2d0l6on2",
+        "case_number": "31643-05-16",
+        "dockets_in_header": [
+          "31643-05-16"
+        ],
+        "api_date": "2017-04-04",
+        "internal_date": "2017-04-04",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 19257,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_2d0l6on2_2017-04-04.txt"
+      },
+      {
+        "id": "2o6dlLQV",
+        "case_number": "60204-01-16",
+        "dockets_in_header": [
+          "60204-01-16"
+        ],
+        "api_date": "2017-01-02",
+        "internal_date": "2017-01-02",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ד: פריצה והתפרצות",
+        "chars": 10500,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_2o6dlLQV_2017-01-02.txt"
+      },
+      {
+        "id": "Zr5o1wj2",
+        "case_number": "51219-08-10",
+        "dockets_in_header": [
+          "51219-08-10"
+        ],
+        "api_date": "2016-07-17",
+        "internal_date": "2016-07-17",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "תכנון ובניה, התשכ\"ה-1965 - חוק",
+        "chars": 9590,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_Zr5o1wj2_2016-07-17.txt"
+      },
+      {
+        "id": "Z0JD8YaV",
+        "case_number": "29630-06-15",
+        "dockets_in_header": [
+          "29630-06-15"
+        ],
+        "api_date": "2016-07-05",
+        "internal_date": "2016-07-05",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ג: שוד",
+        "chars": 16756,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_Z0JD8YaV_2016-07-05.txt"
+      },
+      {
+        "id": "7x4RB8R7",
+        "case_number": "60684-11-15",
+        "dockets_in_header": [
+          "60684-11-15"
+        ],
+        "api_date": "2016-06-27",
+        "internal_date": "2016-06-27",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י\"א: פגיעות ברכוש ; ט: היזק, י: פגיעות בגוף ; ד: סיכון החיים והבריאות",
+        "chars": 39556,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_7x4RB8R7_2016-06-27.txt"
+      },
+      {
+        "id": "2bMrRBjV",
+        "case_number": "540-12-15",
+        "dockets_in_header": [
+          "540-12-15"
+        ],
+        "api_date": "2016-05-23",
+        "internal_date": "2016-05-23",
+        "judge": "רות שפילברג-כהן",
+        "court": "בית משפט השלום - קריית שמונה",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 27769,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_V_2bMrRBjV_2016-05-23.txt"
+      }
+    ],
+    "sentences": [
+      {
+        "id": "7pgKrGGZ",
+        "case_number": "10689-10-17",
+        "dockets_in_header": [
+          "10689-10-17"
+        ],
+        "api_date": "2019-09-25",
+        "internal_date": "2019-09-25",
+        "judge": "רות שפילברג-כהן",
+        "matter": "פקודת התעבורה [נוסח חדש] פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973 חוק העונשין, התשל\"ז-1977 ה: עבירות נגזרות ; א: הנסיון",
+        "chars": 22851,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_S_7pgKrGGZ_2019-09-25.txt"
+      },
+      {
+        "id": "2bMBRGjV",
+        "case_number": "19691-03-18",
+        "dockets_in_header": [
+          "19691-03-18"
+        ],
+        "api_date": "2019-09-25",
+        "internal_date": "2019-09-25",
+        "judge": "רות שפילברג-כהן",
+        "matter": "פקודת התעבורה [נוסח חדש] פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973 חוק העונשין, התשל\"ז-1977 י\"ד: עבירות הכנה וקשר, ה: עבירות נגזרות ; א: הנסיון",
+        "chars": 21819,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_S_2bMBRGjV_2019-09-25.txt"
+      },
+      {
+        "id": "7yQO31y7",
+        "case_number": "55928-05-18",
+        "dockets_in_header": [
+          "55928-05-18"
+        ],
+        "api_date": "2019-09-25",
+        "internal_date": "2019-09-25",
+        "judge": "רות שפילברג-כהן",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י: פגיעות בגוף ; ד: סיכון החיים והבריאות",
+        "chars": 20325,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_S_7yQO31y7_2019-09-25.txt"
+      },
+      {
+        "id": "2nAWymXV",
+        "case_number": "46914-06-18",
+        "dockets_in_header": [
+          "46914-06-18"
+        ],
+        "api_date": "2019-09-23",
+        "internal_date": "2019-09-23",
+        "judge": "רות שפילברג-כהן",
+        "matter": "פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973 פקודת התעבורה [נוסח חדש]",
+        "chars": 22553,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_S_2nAWymXV_2019-09-23.txt"
+      },
+      {
+        "id": "Zrjjre1Z",
+        "case_number": "23177-07-17",
+        "dockets_in_header": [
+          "23177-07-17"
+        ],
+        "api_date": "2019-09-15",
+        "internal_date": "2019-09-15",
+        "judge": "רות שפילברג-כהן",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 14297,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_S_Zrjjre1Z_2019-09-15.txt"
+      },
+      {
+        "id": "2nAM3QAV",
+        "case_number": "13271-08-19",
+        "dockets_in_header": [
+          "13271-08-19",
+          "3677/13"
+        ],
+        "api_date": "2019-09-10",
+        "internal_date": "2019-09-10",
+        "judge": "רות שפילברג-כהן",
+        "matter": "כניסה לישראל, התשי\"ב-1952 - חוק",
+        "chars": 6559,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_S_2nAM3QAV_2019-09-10.txt"
+      },
+      {
+        "id": "2YlzOjDV",
+        "case_number": "1215-11-17",
+        "dockets_in_header": [
+          "1215-11-17"
+        ],
+        "api_date": "2019-07-17",
+        "internal_date": "2019-07-17",
+        "judge": "רות שפילברג-כהן",
+        "matter": "",
+        "chars": 17453,
+        "source": "chronological",
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_J_S_2YlzOjDV_2019-07-17.txt"
+      }
+    ]
+  }
+}

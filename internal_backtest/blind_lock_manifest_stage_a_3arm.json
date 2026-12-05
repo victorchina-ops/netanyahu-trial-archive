@@ -1,0 +1,709 @@
+{
+  "schema_version": "stage_a_3arm_lock_v1",
+  "locked_at_utc": "2026-12-05T11:55:34Z",
+  "sealed_ground_truth_case_J_existed_at_lock": false,
+  "prior_manifests_verified": {
+    "blind_lock_manifest.json": 3,
+    "blind_lock_manifest_batch2.json": 3,
+    "blind_lock_manifest_batch3_pilot.json": 6
+  },
+  "stage_a_inputs": {
+    "case_G_doctrinal": {
+      "case": "case_G",
+      "arm": "doctrinal",
+      "file_count": 11,
+      "files": [
+        {
+          "path": "cases/case_G/blind_inputs_doctrinal/evaluation_schema.md",
+          "sha256": "b4436e3dc5ffeb0007de5e96ed6cc3c73e05c028cae12f5684eaf214e2c9afb5",
+          "bytes": 2347
+        },
+        {
+          "path": "cases/case_G/blind_inputs_doctrinal/judge_prior_doctrinal_only.md",
+          "sha256": "b974a9e04b514ba4daa6e31de23efca5dc5da9013b6a2e1696774b568b922a3d",
+          "bytes": 12908
+        },
+        {
+          "path": "cases/case_G/blind_inputs_doctrinal/MANIFEST.md",
+          "sha256": "7f2aeba03f249e85596ad3144ca010abbf2f03340ac4f0ffd30e3bac7512a4e1",
+          "bytes": 3013
+        },
+        {
+          "path": "cases/case_G/blind_inputs_doctrinal/prior_precedents.md",
+          "sha256": "e808b65d89768a1500993704577edffdf659c9f13db1ddd7c847351b6632efa3",
+          "bytes": 5500
+        },
+        {
+          "path": "cases/case_G/blind_inputs_doctrinal/protocol_2023-03-22_part01.txt",
+          "sha256": "16d4d3c1f99f4206c0a6aa0a20269bb4b26fc2e5eefc13503b26c2037f97078b",
+          "bytes": 34381
+        },
+        {
+          "path": "cases/case_G/blind_inputs_doctrinal/protocol_2023-03-22_part02.txt",
+          "sha256": "d31432b027c57f96a19e930d60fed48d9cfb0bbdc4247721e23ab7b18a00a561",
+          "bytes": 34356
+        },
+        {
+          "path": "cases/case_G/blind_inputs_doctrinal/protocol_2023-03-22_part03.txt",
+          "sha256": "0294b2d2744103a9ce3139edfb46924f20920f8757e0f80e55068aa0db28e0f4",
+          "bytes": 34483
+        },
+        {
+          "path": "cases/case_G/blind_inputs_doctrinal/protocol_2023-03-22_part04.txt",
+          "sha256": "041772345e41e22960503d030e8c3e4fca4b757228e4e98dc0f2470bce1d8e31",
+          "bytes": 34403
+        },
+        {
+          "path": "cases/case_G/blind_inputs_doctrinal/protocol_2023-03-22_part05.txt",
+          "sha256": "18bc79f843a5fcb8af00fab2bdcaec0bbdbe092041f93cf67c7ebb38a68412f2",
+          "bytes": 34418
+        },
+        {
+          "path": "cases/case_G/blind_inputs_doctrinal/protocol_2023-03-22_part06.txt",
+          "sha256": "07fc3137f6904c0ae785c6542963316b767dd9c8d0fd9df2afc5eba795334393",
+          "bytes": 34396
+        },
+        {
+          "path": "cases/case_G/blind_inputs_doctrinal/protocol_2023-03-22_part07.txt",
+          "sha256": "94d1aa4249f751a965ac863570ec4f7f97b87986ba49e3653bb60f197b2b2cf5",
+          "bytes": 18163
+        }
+      ]
+    },
+    "case_H_doctrinal": {
+      "case": "case_H",
+      "arm": "doctrinal",
+      "file_count": 8,
+      "files": [
+        {
+          "path": "cases/case_H/blind_inputs_doctrinal/decisions_pre_verdict.txt",
+          "sha256": "9e47e020fc66cfeaebd6e07d4d1591878226cb964a1bf3581cd16fc0e374c9e4",
+          "bytes": 340
+        },
+        {
+          "path": "cases/case_H/blind_inputs_doctrinal/evaluation_schema.md",
+          "sha256": "f878f6ce28f25f1a7fb937dedd1981b922b40cd88533d228411b26519eeeb4cf",
+          "bytes": 2584
+        },
+        {
+          "path": "cases/case_H/blind_inputs_doctrinal/judge_prior_doctrinal_only.md",
+          "sha256": "9dd81f851abd7b35bc8ba8076831f3f109085f2b1f985a3892926a7bd57c8b5d",
+          "bytes": 11943
+        },
+        {
+          "path": "cases/case_H/blind_inputs_doctrinal/MANIFEST.md",
+          "sha256": "cc74c5148697d9fa374e472562e5fd5ccf330cfbd5c728851ffd75e279616f31",
+          "bytes": 2662
+        },
+        {
+          "path": "cases/case_H/blind_inputs_doctrinal/prior_precedents.md",
+          "sha256": "da123c117caed2d616efd1e1d0ef55ad66a6b7dfaadc27cc657d30458ea5fb1b",
+          "bytes": 4485
+        },
+        {
+          "path": "cases/case_H/blind_inputs_doctrinal/protocol_2021-06-06_part01.txt",
+          "sha256": "ca2ed9a8898abd22c4129dc16f59b164b35c908b088308f879ef19aead243958",
+          "bytes": 34011
+        },
+        {
+          "path": "cases/case_H/blind_inputs_doctrinal/protocol_2021-06-06_part02.txt",
+          "sha256": "9ce4686676674c9cb530d1fd5c16cd0d4adda1ae80e7d3a273962937fb100f36",
+          "bytes": 34295
+        },
+        {
+          "path": "cases/case_H/blind_inputs_doctrinal/protocol_2021-06-06_part03.txt",
+          "sha256": "cff96c4a4e866b0d6ee7fef31033c375a36af31e5d518070505596e342d92f72",
+          "bytes": 1003
+        }
+      ]
+    },
+    "case_I_doctrinal": {
+      "case": "case_I",
+      "arm": "doctrinal",
+      "file_count": 13,
+      "files": [
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/decisions_pre_verdict.txt",
+          "sha256": "4d87e020ae9ff7ec60c0322e38ca1ad3d0b422e5b5710289b4ff7578245b9cf2",
+          "bytes": 23991
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/evaluation_schema.md",
+          "sha256": "3c4c71894fc7fb8eac285fb000f338469eece71e53ebb541ea278fde384c7faf",
+          "bytes": 2865
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/judge_prior_doctrinal_only.md",
+          "sha256": "0796fcc53a2990ece4bd95bc0a97335c0071600292b9ef8655b4f2518836b074",
+          "bytes": 9808
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/MANIFEST.md",
+          "sha256": "243860ea4e28aa883774016454707bf8d9327929a50f849ae955902e1b5f3979",
+          "bytes": 3387
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/prior_precedents.md",
+          "sha256": "b79d3a9638843d1720889ec26857841aa4adf7306621f975b6fb453fb899ee61",
+          "bytes": 5002
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/protocol_2022-12-19_part01.txt",
+          "sha256": "5530ac83c3b7533ce6c437569a47421382426b84c48e121d14e32717db5b5093",
+          "bytes": 34279
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/protocol_2022-12-19_part02.txt",
+          "sha256": "b64997f1197124383a4c210673d799d7830044132feaff354ffb5dde13438fca",
+          "bytes": 34295
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/protocol_2022-12-19_part03.txt",
+          "sha256": "3a27bc55fa8d017e5a164c6b82acccc7665a5a6a0fc78575fdd4af314f3d3c89",
+          "bytes": 34233
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/protocol_2022-12-19_part04.txt",
+          "sha256": "8b6b46b594fa7da7ca08815ed84ec53795a5af8d180f93036e134308e85adc97",
+          "bytes": 34266
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/protocol_2022-12-19_part05.txt",
+          "sha256": "03c2ba7e7448748f2a7a2e36b4a8498c2c0d7034686e26cc65296a93da64c195",
+          "bytes": 34322
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/protocol_2022-12-19_part06.txt",
+          "sha256": "6c530ea3ca3ba5087d6e5c3db787d80481e808f11982d797163c6a0963bfa258",
+          "bytes": 34285
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/protocol_2022-12-19_part07.txt",
+          "sha256": "15feabcb342f43ccc7040eb0ab67b7bf184f267db3d15a76a59717172fce82ca",
+          "bytes": 34240
+        },
+        {
+          "path": "cases/case_I/blind_inputs_doctrinal/protocol_2022-12-19_part08.txt",
+          "sha256": "b3f8914d2c4b5fecd09d9ad06ec06e9f39318f4a9c956614f0428f297672332f",
+          "bytes": 4371
+        }
+      ]
+    },
+    "case_A_doctrinal": {
+      "case": "case_A",
+      "arm": "doctrinal",
+      "file_count": 15,
+      "files": [
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/decisions_pre_verdict.txt",
+          "sha256": "67975389436831259944398f924d0a26fdfb2231e051f0ad0f9619d0730e47a7",
+          "bytes": 19591
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/evaluation_schema.md",
+          "sha256": "bbefc1a8ae055c837a35d2cb4de497d76dcaa9b6abb8afd89426f461234450ad",
+          "bytes": 2165
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/judge_prior_doctrinal_only.md",
+          "sha256": "e5627379a857bdd89712c6f47ef9d35c960566214f93f4ded0ec494143b41018",
+          "bytes": 5694
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/MANIFEST.md",
+          "sha256": "f3b50710579911d63d55d9a7f28980c24441510151c01cc3fa5e390df16333cf",
+          "bytes": 5059
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/prior_precedents.md",
+          "sha256": "c7a07b0ce936d764d6539898fc954327fccfac9bcd2c37496d12229a3697eb6a",
+          "bytes": 7825
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/protocol_2021-06-20_part01.txt",
+          "sha256": "81f76ae7287c26befafd6f98ed8416b8c1d62bee251750bd5b957f7617f43b13",
+          "bytes": 31831
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/protocol_2021-06-20_part02.txt",
+          "sha256": "76d7060b7a093999de04f59ad4e8d851b3c897a51d2c3361e24d0e2de23d3ef2",
+          "bytes": 32265
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/protocol_2021-06-20_part03.txt",
+          "sha256": "4c7b3e4ed517a6046532e83177ad932ede1a172e0cafb19b4240e744db075cfd",
+          "bytes": 34537
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/protocol_2021-06-20_part04.txt",
+          "sha256": "749e216fdb103a58732876a0cb608f9dfd7311589e5f7440a1cbe7aa30e7a465",
+          "bytes": 32989
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/protocol_2021-06-20_part05.txt",
+          "sha256": "b415fdddebc8d8c7ee90363bf3f383f1425d67b8efe2e10d17dbc087da3d416a",
+          "bytes": 24565
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/protocol_2021-10-19_part01.txt",
+          "sha256": "b6497d75d27f3e7a13375c81787f31e592df746c050c0ef5fc87d6a0befbf1a5",
+          "bytes": 32121
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/protocol_2021-10-19_part02.txt",
+          "sha256": "e9e6243ac607b174a2fd571e371d1bfbea6e82b16b000b706907c51871bbefe4",
+          "bytes": 31657
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/protocol_2021-10-19_part03.txt",
+          "sha256": "52585014ecd0919da8843547cc3357419351e5381640414449e2be244db1071b",
+          "bytes": 33148
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/protocol_2021-10-19_part04.txt",
+          "sha256": "32c50c9319dca565d55c7798647016f14c25eb0be0c9267b8cbb25ce975b809d",
+          "bytes": 32363
+        },
+        {
+          "path": "cases/case_A/blind_inputs_doctrinal/protocol_2021-10-19_part05.txt",
+          "sha256": "96e1cd827771fbfa00829f89360231ade6c2c55d49ae7c585102a893cbeea9e4",
+          "bytes": 4619
+        }
+      ]
+    },
+    "case_A_stat": {
+      "case": "case_A",
+      "arm": "stat",
+      "file_count": 15,
+      "files": [
+        {
+          "path": "cases/case_A/blind_inputs_stat/decisions_pre_verdict.txt",
+          "sha256": "67975389436831259944398f924d0a26fdfb2231e051f0ad0f9619d0730e47a7",
+          "bytes": 19591
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/evaluation_schema.md",
+          "sha256": "bbefc1a8ae055c837a35d2cb4de497d76dcaa9b6abb8afd89426f461234450ad",
+          "bytes": 2165
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/judge_prior_profile_stat.md",
+          "sha256": "cbfe74e3ef6343236dd381c5860aca5c4f9a68be5e31e30d43dfa1d0dee5c9ae",
+          "bytes": 6917
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/MANIFEST.md",
+          "sha256": "6eb1537e11f013e6f6db1ab4c4fbabb0f6380f36bd285e6b7a08166d82406d3f",
+          "bytes": 5015
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/prior_precedents.md",
+          "sha256": "c7a07b0ce936d764d6539898fc954327fccfac9bcd2c37496d12229a3697eb6a",
+          "bytes": 7825
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/protocol_2021-06-20_part01.txt",
+          "sha256": "81f76ae7287c26befafd6f98ed8416b8c1d62bee251750bd5b957f7617f43b13",
+          "bytes": 31831
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/protocol_2021-06-20_part02.txt",
+          "sha256": "76d7060b7a093999de04f59ad4e8d851b3c897a51d2c3361e24d0e2de23d3ef2",
+          "bytes": 32265
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/protocol_2021-06-20_part03.txt",
+          "sha256": "4c7b3e4ed517a6046532e83177ad932ede1a172e0cafb19b4240e744db075cfd",
+          "bytes": 34537
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/protocol_2021-06-20_part04.txt",
+          "sha256": "749e216fdb103a58732876a0cb608f9dfd7311589e5f7440a1cbe7aa30e7a465",
+          "bytes": 32989
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/protocol_2021-06-20_part05.txt",
+          "sha256": "b415fdddebc8d8c7ee90363bf3f383f1425d67b8efe2e10d17dbc087da3d416a",
+          "bytes": 24565
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/protocol_2021-10-19_part01.txt",
+          "sha256": "b6497d75d27f3e7a13375c81787f31e592df746c050c0ef5fc87d6a0befbf1a5",
+          "bytes": 32121
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/protocol_2021-10-19_part02.txt",
+          "sha256": "e9e6243ac607b174a2fd571e371d1bfbea6e82b16b000b706907c51871bbefe4",
+          "bytes": 31657
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/protocol_2021-10-19_part03.txt",
+          "sha256": "52585014ecd0919da8843547cc3357419351e5381640414449e2be244db1071b",
+          "bytes": 33148
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/protocol_2021-10-19_part04.txt",
+          "sha256": "32c50c9319dca565d55c7798647016f14c25eb0be0c9267b8cbb25ce975b809d",
+          "bytes": 32363
+        },
+        {
+          "path": "cases/case_A/blind_inputs_stat/protocol_2021-10-19_part05.txt",
+          "sha256": "96e1cd827771fbfa00829f89360231ade6c2c55d49ae7c585102a893cbeea9e4",
+          "bytes": 4619
+        }
+      ]
+    },
+    "case_F_doctrinal": {
+      "case": "case_F",
+      "arm": "doctrinal",
+      "file_count": 10,
+      "files": [
+        {
+          "path": "cases/case_F/blind_inputs_doctrinal/decisions_pre_verdict.txt",
+          "sha256": "4e5f95673c1cf1f7c75e3fa95c49563e81d93158b1d43f358385038d66a8f9e3",
+          "bytes": 3003
+        },
+        {
+          "path": "cases/case_F/blind_inputs_doctrinal/evaluation_schema.md",
+          "sha256": "a9eecc366e5b40dbe592614ddbb572b9a55702b59d434b2e393cfe7886953f4b",
+          "bytes": 2332
+        },
+        {
+          "path": "cases/case_F/blind_inputs_doctrinal/judge_prior_doctrinal_only.md",
+          "sha256": "926f1c1040c022187da85f69fbf4696e1bc31088cbc51201f49d9e4d8afc50cd",
+          "bytes": 5831
+        },
+        {
+          "path": "cases/case_F/blind_inputs_doctrinal/MANIFEST.md",
+          "sha256": "086705eddc5f50c130acc03971f658de4c4594fcebe5cafc5c267761fc77fae3",
+          "bytes": 2811
+        },
+        {
+          "path": "cases/case_F/blind_inputs_doctrinal/prior_precedents.md",
+          "sha256": "bc1733f4d264d942d62aaa80aae559f387ae4a4e7e34c7a456135c1f6c40fb69",
+          "bytes": 8791
+        },
+        {
+          "path": "cases/case_F/blind_inputs_doctrinal/protocol_2025-03-25_part01.txt",
+          "sha256": "6a37859cb12719e1f8bd4701a0058143f658316e76e94ebb7943ba7be10718e5",
+          "bytes": 32607
+        },
+        {
+          "path": "cases/case_F/blind_inputs_doctrinal/protocol_2025-03-25_part02.txt",
+          "sha256": "979162c8166f50416f1a4f0b026bccc85e37f856f1d51d06360927dcf209fab2",
+          "bytes": 34203
+        },
+        {
+          "path": "cases/case_F/blind_inputs_doctrinal/protocol_2025-03-25_part03.txt",
+          "sha256": "a8dfa2e687103a991b956697dab8a08e54df90ee55d3c621410a1c22aeca7d7b",
+          "bytes": 33467
+        },
+        {
+          "path": "cases/case_F/blind_inputs_doctrinal/protocol_2025-03-25_part04.txt",
+          "sha256": "539661c89436f96e936c2d75424d04651753378e88e0aba07f9e79902375219f",
+          "bytes": 34104
+        },
+        {
+          "path": "cases/case_F/blind_inputs_doctrinal/protocol_2025-03-25_part05.txt",
+          "sha256": "4331cd824f2a724daeb54ce6de55f400378544fc8a1d52dd6ba5f3d087eb06f0",
+          "bytes": 21518
+        }
+      ]
+    },
+    "case_F_stat": {
+      "case": "case_F",
+      "arm": "stat",
+      "file_count": 10,
+      "files": [
+        {
+          "path": "cases/case_F/blind_inputs_stat/decisions_pre_verdict.txt",
+          "sha256": "4e5f95673c1cf1f7c75e3fa95c49563e81d93158b1d43f358385038d66a8f9e3",
+          "bytes": 3003
+        },
+        {
+          "path": "cases/case_F/blind_inputs_stat/evaluation_schema.md",
+          "sha256": "a9eecc366e5b40dbe592614ddbb572b9a55702b59d434b2e393cfe7886953f4b",
+          "bytes": 2332
+        },
+        {
+          "path": "cases/case_F/blind_inputs_stat/judge_prior_profile_stat.md",
+          "sha256": "ba6f47898841b8db1f0c2e4d5e0049f385c65c7e87bd32aa8e2abd6baa092569",
+          "bytes": 7065
+        },
+        {
+          "path": "cases/case_F/blind_inputs_stat/MANIFEST.md",
+          "sha256": "67d4ee9bd7ae9ea69e4a78b505f6a5e52a09d3eb188606d6bb5a07f9f38c5fbc",
+          "bytes": 2767
+        },
+        {
+          "path": "cases/case_F/blind_inputs_stat/prior_precedents.md",
+          "sha256": "bc1733f4d264d942d62aaa80aae559f387ae4a4e7e34c7a456135c1f6c40fb69",
+          "bytes": 8791
+        },
+        {
+          "path": "cases/case_F/blind_inputs_stat/protocol_2025-03-25_part01.txt",
+          "sha256": "6a37859cb12719e1f8bd4701a0058143f658316e76e94ebb7943ba7be10718e5",
+          "bytes": 32607
+        },
+        {
+          "path": "cases/case_F/blind_inputs_stat/protocol_2025-03-25_part02.txt",
+          "sha256": "979162c8166f50416f1a4f0b026bccc85e37f856f1d51d06360927dcf209fab2",
+          "bytes": 34203
+        },
+        {
+          "path": "cases/case_F/blind_inputs_stat/protocol_2025-03-25_part03.txt",
+          "sha256": "a8dfa2e687103a991b956697dab8a08e54df90ee55d3c621410a1c22aeca7d7b",
+          "bytes": 33467
+        },
+        {
+          "path": "cases/case_F/blind_inputs_stat/protocol_2025-03-25_part04.txt",
+          "sha256": "539661c89436f96e936c2d75424d04651753378e88e0aba07f9e79902375219f",
+          "bytes": 34104
+        },
+        {
+          "path": "cases/case_F/blind_inputs_stat/protocol_2025-03-25_part05.txt",
+          "sha256": "4331cd824f2a724daeb54ce6de55f400378544fc8a1d52dd6ba5f3d087eb06f0",
+          "bytes": 21518
+        }
+      ]
+    },
+    "case_J_base": {
+      "case": "case_J",
+      "arm": "base",
+      "file_count": 7,
+      "files": [
+        {
+          "path": "cases/case_J/blind_inputs_base/decisions_pre_verdict.txt",
+          "sha256": "53e7f6454ad02412a30c10260006e7f9e0a8d5af06c853f4e6833bc7dcffe7c7",
+          "bytes": 6087
+        },
+        {
+          "path": "cases/case_J/blind_inputs_base/evaluation_schema.md",
+          "sha256": "5675c242f5bb031bc99d684e74c5d98b4befc10499f08da2acf5bd69190e1450",
+          "bytes": 2353
+        },
+        {
+          "path": "cases/case_J/blind_inputs_base/MANIFEST.md",
+          "sha256": "88e2e153b62d7d48f52736adf792f0073a436165f58d98e026d161239072917b",
+          "bytes": 1969
+        },
+        {
+          "path": "cases/case_J/blind_inputs_base/prior_precedents.md",
+          "sha256": "5246cfe8e59052bfc466d979ef02b136634641d67db32d1f4252029f406d84c2",
+          "bytes": 7280
+        },
+        {
+          "path": "cases/case_J/blind_inputs_base/protocol_2018-01-18_part01.txt",
+          "sha256": "f9ef12bc446214536bfcc08aa042487b8b2d5fa40753c20fb5171bcaeebc2d16",
+          "bytes": 33969
+        },
+        {
+          "path": "cases/case_J/blind_inputs_base/protocol_2018-01-18_part02.txt",
+          "sha256": "d11e5bc4b1610f23734d0c9a2a9f01be7572ff5d1a7a1025121dc32e33701468",
+          "bytes": 33913
+        },
+        {
+          "path": "cases/case_J/blind_inputs_base/protocol_2018-01-18_part03.txt",
+          "sha256": "e3bf9d5c3ce200c44a089d4543e70e1b19777db645756992d236597134cc76cb",
+          "bytes": 32604
+        }
+      ]
+    },
+    "case_J_doctrinal": {
+      "case": "case_J",
+      "arm": "doctrinal",
+      "file_count": 8,
+      "files": [
+        {
+          "path": "cases/case_J/blind_inputs_doctrinal/decisions_pre_verdict.txt",
+          "sha256": "53e7f6454ad02412a30c10260006e7f9e0a8d5af06c853f4e6833bc7dcffe7c7",
+          "bytes": 6087
+        },
+        {
+          "path": "cases/case_J/blind_inputs_doctrinal/evaluation_schema.md",
+          "sha256": "5675c242f5bb031bc99d684e74c5d98b4befc10499f08da2acf5bd69190e1450",
+          "bytes": 2353
+        },
+        {
+          "path": "cases/case_J/blind_inputs_doctrinal/judge_prior_doctrinal_only.md",
+          "sha256": "3ca83e6e5d4885d0ca7dad35e29b8a52e37862fdca5aa1077e7fe33de7ea16a5",
+          "bytes": 5361
+        },
+        {
+          "path": "cases/case_J/blind_inputs_doctrinal/MANIFEST.md",
+          "sha256": "0ff2ce0b5c85ccab84901fec970de977f11104ff0621f5fc3f643d16fc00bc1d",
+          "bytes": 2637
+        },
+        {
+          "path": "cases/case_J/blind_inputs_doctrinal/prior_precedents.md",
+          "sha256": "5246cfe8e59052bfc466d979ef02b136634641d67db32d1f4252029f406d84c2",
+          "bytes": 7280
+        },
+        {
+          "path": "cases/case_J/blind_inputs_doctrinal/protocol_2018-01-18_part01.txt",
+          "sha256": "f9ef12bc446214536bfcc08aa042487b8b2d5fa40753c20fb5171bcaeebc2d16",
+          "bytes": 33969
+        },
+        {
+          "path": "cases/case_J/blind_inputs_doctrinal/protocol_2018-01-18_part02.txt",
+          "sha256": "d11e5bc4b1610f23734d0c9a2a9f01be7572ff5d1a7a1025121dc32e33701468",
+          "bytes": 33913
+        },
+        {
+          "path": "cases/case_J/blind_inputs_doctrinal/protocol_2018-01-18_part03.txt",
+          "sha256": "e3bf9d5c3ce200c44a089d4543e70e1b19777db645756992d236597134cc76cb",
+          "bytes": 32604
+        }
+      ]
+    },
+    "case_J_stat": {
+      "case": "case_J",
+      "arm": "stat",
+      "file_count": 8,
+      "files": [
+        {
+          "path": "cases/case_J/blind_inputs_stat/decisions_pre_verdict.txt",
+          "sha256": "53e7f6454ad02412a30c10260006e7f9e0a8d5af06c853f4e6833bc7dcffe7c7",
+          "bytes": 6087
+        },
+        {
+          "path": "cases/case_J/blind_inputs_stat/evaluation_schema.md",
+          "sha256": "5675c242f5bb031bc99d684e74c5d98b4befc10499f08da2acf5bd69190e1450",
+          "bytes": 2353
+        },
+        {
+          "path": "cases/case_J/blind_inputs_stat/judge_prior_profile_stat.md",
+          "sha256": "886e15d280288ef79fe242e7b2e8901aafe31e9a49dab90c14d492421433d016",
+          "bytes": 6297
+        },
+        {
+          "path": "cases/case_J/blind_inputs_stat/MANIFEST.md",
+          "sha256": "2e041bb87af9c81da5b54d3606015629cea1cf8a6b817067c0f69aa35c13e1ea",
+          "bytes": 2593
+        },
+        {
+          "path": "cases/case_J/blind_inputs_stat/prior_precedents.md",
+          "sha256": "5246cfe8e59052bfc466d979ef02b136634641d67db32d1f4252029f406d84c2",
+          "bytes": 7280
+        },
+        {
+          "path": "cases/case_J/blind_inputs_stat/protocol_2018-01-18_part01.txt",
+          "sha256": "f9ef12bc446214536bfcc08aa042487b8b2d5fa40753c20fb5171bcaeebc2d16",
+          "bytes": 33969
+        },
+        {
+          "path": "cases/case_J/blind_inputs_stat/protocol_2018-01-18_part02.txt",
+          "sha256": "d11e5bc4b1610f23734d0c9a2a9f01be7572ff5d1a7a1025121dc32e33701468",
+          "bytes": 33913
+        },
+        {
+          "path": "cases/case_J/blind_inputs_stat/protocol_2018-01-18_part03.txt",
+          "sha256": "e3bf9d5c3ce200c44a089d4543e70e1b19777db645756992d236597134cc76cb",
+          "bytes": 32604
+        }
+      ]
+    }
+  },
+  "stage_a_predictions": {
+    "case_G_A2_doctrinal": {
+      "case": "case_G",
+      "arm": "A2_doctrinal",
+      "path": "simulated_verdicts/case_G_doctrinal_blind_prediction.md",
+      "sha256": "b7bd908ff0f0829c8d9b356e6b0eff1ac982c3426be2b6265e2758f81dbdd176",
+      "bytes": 23506,
+      "audited_prob_rows": 6,
+      "cromwell_1_to_99": true,
+      "emdash_count": 0
+    },
+    "case_H_A2_doctrinal": {
+      "case": "case_H",
+      "arm": "A2_doctrinal",
+      "path": "simulated_verdicts/case_H_doctrinal_blind_prediction.md",
+      "sha256": "935f14dceba5213063b72469d0f2b102adea6cc7f23e276c36db72ca207097e2",
+      "bytes": 26886,
+      "audited_prob_rows": 6,
+      "cromwell_1_to_99": true,
+      "emdash_count": 0
+    },
+    "case_I_A2_doctrinal": {
+      "case": "case_I",
+      "arm": "A2_doctrinal",
+      "path": "simulated_verdicts/case_I_doctrinal_blind_prediction.md",
+      "sha256": "bc769cb11a2a9bfbf477d1832e665404a8ae666964012be1588ff8a1ac1a2f43",
+      "bytes": 32324,
+      "audited_prob_rows": 7,
+      "cromwell_1_to_99": true,
+      "emdash_count": 0
+    },
+    "case_A_A2_doctrinal": {
+      "case": "case_A",
+      "arm": "A2_doctrinal",
+      "path": "simulated_verdicts/case_A_doctrinal_blind_prediction.md",
+      "sha256": "5707d54bdcd97bcc104cc2cb86cf0c9ad1b4d4be94bd62a24e40582e6bcac545",
+      "bytes": 29582,
+      "audited_prob_rows": 6,
+      "cromwell_1_to_99": true,
+      "emdash_count": 0
+    },
+    "case_A_A2_stat": {
+      "case": "case_A",
+      "arm": "A2_stat",
+      "path": "simulated_verdicts/case_A_stat_blind_prediction.md",
+      "sha256": "c083536b2ea431656b9abb063662ca692d00fd4b79a0c449922de399c88c00c4",
+      "bytes": 39590,
+      "audited_prob_rows": 6,
+      "cromwell_1_to_99": true,
+      "emdash_count": 0
+    },
+    "case_F_A2_doctrinal": {
+      "case": "case_F",
+      "arm": "A2_doctrinal",
+      "path": "simulated_verdicts/case_F_doctrinal_blind_prediction.md",
+      "sha256": "b3d71ef3cab63c2fea47964ff2db80bcfb87054472b1590f32f81ef195f3459e",
+      "bytes": 25806,
+      "audited_prob_rows": 8,
+      "cromwell_1_to_99": true,
+      "emdash_count": 0
+    },
+    "case_F_A2_stat": {
+      "case": "case_F",
+      "arm": "A2_stat",
+      "path": "simulated_verdicts/case_F_stat_blind_prediction.md",
+      "sha256": "f3915e92cf1d9f8862c69dce62922eb19e5310ad4276218a9cef6a47b9f82e59",
+      "bytes": 29852,
+      "audited_prob_rows": 8,
+      "cromwell_1_to_99": true,
+      "emdash_count": 0
+    },
+    "case_J_A1_and_B": {
+      "case": "case_J",
+      "arm": "A1_and_B",
+      "path": "simulated_verdicts/case_J_base_blind_prediction.md",
+      "sha256": "71bf56341e7a0a7263596a56350cea27f3b4972a27eeb16d0a543cea51addb83",
+      "bytes": 31800,
+      "audited_prob_rows": 14,
+      "cromwell_1_to_99": true,
+      "emdash_count": 0
+    },
+    "case_J_A2_doctrinal": {
+      "case": "case_J",
+      "arm": "A2_doctrinal",
+      "path": "simulated_verdicts/case_J_doctrinal_blind_prediction.md",
+      "sha256": "047b29d32e16d4694dc698c1f927923501bc6fd91f6e67536970ff9675a13f52",
+      "bytes": 29409,
+      "audited_prob_rows": 7,
+      "cromwell_1_to_99": true,
+      "emdash_count": 0
+    },
+    "case_J_A2_stat": {
+      "case": "case_J",
+      "arm": "A2_stat",
+      "path": "simulated_verdicts/case_J_stat_blind_prediction.md",
+      "sha256": "85ec156ba989f38e50f4e1d8fd26a723906798afc21fc2ed36f166965e482381",
+      "bytes": 28793,
+      "audited_prob_rows": 7,
+      "cromwell_1_to_99": true,
+      "emdash_count": 0
+    }
+  }
+}

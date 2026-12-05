@@ -1,0 +1,299 @@
+{
+  "batch": "3_pilot_judge_profile",
+  "locked_at_utc": "2026-12-05T10:44:54.149444+00:00",
+  "sealed_ground_truth_batch3_existed_at_lock": false,
+  "batch1_lock_verified": true,
+  "batch2_lock_verified": true,
+  "predictions": {
+    "case_G_base": {
+      "path": "d:\\netanyahu_trails\\internal_backtest\\simulated_verdicts\\case_G_base_blind_prediction.md",
+      "bytes": 45510,
+      "sha256": "5cf9531bf05c51f942a2ad489626b5e448e9459a22ec4fc70af99738bb8d7419"
+    },
+    "case_G_profile": {
+      "path": "d:\\netanyahu_trails\\internal_backtest\\simulated_verdicts\\case_G_profile_blind_prediction.md",
+      "bytes": 34742,
+      "sha256": "cd27ab161db16b2deb36ee3203f76bb4367d55916713bc140a94c364c087465e"
+    },
+    "case_H_base": {
+      "path": "d:\\netanyahu_trails\\internal_backtest\\simulated_verdicts\\case_H_base_blind_prediction.md",
+      "bytes": 40191,
+      "sha256": "cd7b8697c4ffce35105a2c1a85664983220b962ec26e8a4a9563ff775ea5380f"
+    },
+    "case_H_profile": {
+      "path": "d:\\netanyahu_trails\\internal_backtest\\simulated_verdicts\\case_H_profile_blind_prediction.md",
+      "bytes": 39319,
+      "sha256": "ade2323cb56aa59832bdb9d227cc6f744668a3f09824bba57de24b4dcae0e889"
+    },
+    "case_I_base": {
+      "path": "d:\\netanyahu_trails\\internal_backtest\\simulated_verdicts\\case_I_base_blind_prediction.md",
+      "bytes": 43281,
+      "sha256": "15c83bcf5a7a840c0d7e45428d569affa5b30e67cf01d63cff5cc10e99f96067"
+    },
+    "case_I_profile": {
+      "path": "d:\\netanyahu_trails\\internal_backtest\\simulated_verdicts\\case_I_profile_blind_prediction.md",
+      "bytes": 36760,
+      "sha256": "23186801c618a355e3a834fefff7b95a8aec5a9c0fc9a1f6831120b2cfb74f5a"
+    }
+  },
+  "blind_inputs_base": {
+    "case_G": {
+      "MANIFEST.md": {
+        "bytes": 2365,
+        "sha256": "e2015a375782b53c50bc0fdb06ec477807ead480778712ef8f1e86763d4c2e4a"
+      },
+      "evaluation_schema.md": {
+        "bytes": 2324,
+        "sha256": "39c6c98994e67f294c156ab04676a93e5b84a1d4b1d4014c6d7cf55aeb5cde3a"
+      },
+      "prior_precedents.md": {
+        "bytes": 5476,
+        "sha256": "16b64325ec3da2fc549e11627edc1ccf1fec418d307bab5c336d110d8fcf5be3"
+      },
+      "protocol_2023-03-22_part01.txt": {
+        "bytes": 34381,
+        "sha256": "16d4d3c1f99f4206c0a6aa0a20269bb4b26fc2e5eefc13503b26c2037f97078b"
+      },
+      "protocol_2023-03-22_part02.txt": {
+        "bytes": 34356,
+        "sha256": "d31432b027c57f96a19e930d60fed48d9cfb0bbdc4247721e23ab7b18a00a561"
+      },
+      "protocol_2023-03-22_part03.txt": {
+        "bytes": 34483,
+        "sha256": "0294b2d2744103a9ce3139edfb46924f20920f8757e0f80e55068aa0db28e0f4"
+      },
+      "protocol_2023-03-22_part04.txt": {
+        "bytes": 34403,
+        "sha256": "041772345e41e22960503d030e8c3e4fca4b757228e4e98dc0f2470bce1d8e31"
+      },
+      "protocol_2023-03-22_part05.txt": {
+        "bytes": 34418,
+        "sha256": "18bc79f843a5fcb8af00fab2bdcaec0bbdbe092041f93cf67c7ebb38a68412f2"
+      },
+      "protocol_2023-03-22_part06.txt": {
+        "bytes": 34396,
+        "sha256": "07fc3137f6904c0ae785c6542963316b767dd9c8d0fd9df2afc5eba795334393"
+      },
+      "protocol_2023-03-22_part07.txt": {
+        "bytes": 18163,
+        "sha256": "94d1aa4249f751a965ac863570ec4f7f97b87986ba49e3653bb60f197b2b2cf5"
+      }
+    },
+    "case_H": {
+      "MANIFEST.md": {
+        "bytes": 2014,
+        "sha256": "396c7ba7edbd5475e90ae21d5696b35c439e8e908a2d53dad45c50f1917a0cc9"
+      },
+      "decisions_pre_verdict.txt": {
+        "bytes": 340,
+        "sha256": "9e47e020fc66cfeaebd6e07d4d1591878226cb964a1bf3581cd16fc0e374c9e4"
+      },
+      "evaluation_schema.md": {
+        "bytes": 2562,
+        "sha256": "b3ba0447aa76e425ba24a4c2498ec5c4e403d0e1af25137245c97e0c158c8922"
+      },
+      "prior_precedents.md": {
+        "bytes": 4468,
+        "sha256": "001dbc5b968fff0bf82e13719b27328eeb723fa8dff024b6b9f4f9392db4a16f"
+      },
+      "protocol_2021-06-06_part01.txt": {
+        "bytes": 34011,
+        "sha256": "ca2ed9a8898abd22c4129dc16f59b164b35c908b088308f879ef19aead243958"
+      },
+      "protocol_2021-06-06_part02.txt": {
+        "bytes": 34295,
+        "sha256": "9ce4686676674c9cb530d1fd5c16cd0d4adda1ae80e7d3a273962937fb100f36"
+      },
+      "protocol_2021-06-06_part03.txt": {
+        "bytes": 1003,
+        "sha256": "cff96c4a4e866b0d6ee7fef31033c375a36af31e5d518070505596e342d92f72"
+      }
+    },
+    "case_I": {
+      "MANIFEST.md": {
+        "bytes": 2739,
+        "sha256": "6d67ee7d915090028a6b430b4ad30c412a2229f616b45fe94ee0786853f86d74"
+      },
+      "decisions_pre_verdict.txt": {
+        "bytes": 23991,
+        "sha256": "4d87e020ae9ff7ec60c0322e38ca1ad3d0b422e5b5710289b4ff7578245b9cf2"
+      },
+      "evaluation_schema.md": {
+        "bytes": 2840,
+        "sha256": "e617f4b14f983079382cc43a2396cb7f766eeafddf0f36ae92b99ea54dfc5307"
+      },
+      "prior_precedents.md": {
+        "bytes": 4985,
+        "sha256": "a51a085009bc90cd1470e1a9692ba94ed0c6a0cad9269150b33caec85d784018"
+      },
+      "protocol_2022-12-19_part01.txt": {
+        "bytes": 34279,
+        "sha256": "5530ac83c3b7533ce6c437569a47421382426b84c48e121d14e32717db5b5093"
+      },
+      "protocol_2022-12-19_part02.txt": {
+        "bytes": 34295,
+        "sha256": "b64997f1197124383a4c210673d799d7830044132feaff354ffb5dde13438fca"
+      },
+      "protocol_2022-12-19_part03.txt": {
+        "bytes": 34233,
+        "sha256": "3a27bc55fa8d017e5a164c6b82acccc7665a5a6a0fc78575fdd4af314f3d3c89"
+      },
+      "protocol_2022-12-19_part04.txt": {
+        "bytes": 34266,
+        "sha256": "8b6b46b594fa7da7ca08815ed84ec53795a5af8d180f93036e134308e85adc97"
+      },
+      "protocol_2022-12-19_part05.txt": {
+        "bytes": 34322,
+        "sha256": "03c2ba7e7448748f2a7a2e36b4a8498c2c0d7034686e26cc65296a93da64c195"
+      },
+      "protocol_2022-12-19_part06.txt": {
+        "bytes": 34285,
+        "sha256": "6c530ea3ca3ba5087d6e5c3db787d80481e808f11982d797163c6a0963bfa258"
+      },
+      "protocol_2022-12-19_part07.txt": {
+        "bytes": 34240,
+        "sha256": "15feabcb342f43ccc7040eb0ab67b7bf184f267db3d15a76a59717172fce82ca"
+      },
+      "protocol_2022-12-19_part08.txt": {
+        "bytes": 4371,
+        "sha256": "b3f8914d2c4b5fecd09d9ad06ec06e9f39318f4a9c956614f0428f297672332f"
+      }
+    }
+  },
+  "blind_inputs_profile": {
+    "case_G": {
+      "MANIFEST.md": {
+        "bytes": 2547,
+        "sha256": "387b3dc70a658cfa734f1c35012ec21116be41b891afc6bd513a84629ded7342"
+      },
+      "evaluation_schema.md": {
+        "bytes": 2324,
+        "sha256": "39c6c98994e67f294c156ab04676a93e5b84a1d4b1d4014c6d7cf55aeb5cde3a"
+      },
+      "judge_prior_profile.md": {
+        "bytes": 15634,
+        "sha256": "bc6edf5d495b92028aef47fde70922fc4f6d7ad5b7907faa5b4325d7b171510c"
+      },
+      "prior_precedents.md": {
+        "bytes": 5476,
+        "sha256": "16b64325ec3da2fc549e11627edc1ccf1fec418d307bab5c336d110d8fcf5be3"
+      },
+      "protocol_2023-03-22_part01.txt": {
+        "bytes": 34381,
+        "sha256": "16d4d3c1f99f4206c0a6aa0a20269bb4b26fc2e5eefc13503b26c2037f97078b"
+      },
+      "protocol_2023-03-22_part02.txt": {
+        "bytes": 34356,
+        "sha256": "d31432b027c57f96a19e930d60fed48d9cfb0bbdc4247721e23ab7b18a00a561"
+      },
+      "protocol_2023-03-22_part03.txt": {
+        "bytes": 34483,
+        "sha256": "0294b2d2744103a9ce3139edfb46924f20920f8757e0f80e55068aa0db28e0f4"
+      },
+      "protocol_2023-03-22_part04.txt": {
+        "bytes": 34403,
+        "sha256": "041772345e41e22960503d030e8c3e4fca4b757228e4e98dc0f2470bce1d8e31"
+      },
+      "protocol_2023-03-22_part05.txt": {
+        "bytes": 34418,
+        "sha256": "18bc79f843a5fcb8af00fab2bdcaec0bbdbe092041f93cf67c7ebb38a68412f2"
+      },
+      "protocol_2023-03-22_part06.txt": {
+        "bytes": 34396,
+        "sha256": "07fc3137f6904c0ae785c6542963316b767dd9c8d0fd9df2afc5eba795334393"
+      },
+      "protocol_2023-03-22_part07.txt": {
+        "bytes": 18163,
+        "sha256": "94d1aa4249f751a965ac863570ec4f7f97b87986ba49e3653bb60f197b2b2cf5"
+      }
+    },
+    "case_H": {
+      "MANIFEST.md": {
+        "bytes": 2196,
+        "sha256": "f9be451e7aae005f9cd29862a3619d9e2f41f8577097da89bf612c54c7187bd8"
+      },
+      "decisions_pre_verdict.txt": {
+        "bytes": 340,
+        "sha256": "9e47e020fc66cfeaebd6e07d4d1591878226cb964a1bf3581cd16fc0e374c9e4"
+      },
+      "evaluation_schema.md": {
+        "bytes": 2562,
+        "sha256": "b3ba0447aa76e425ba24a4c2498ec5c4e403d0e1af25137245c97e0c158c8922"
+      },
+      "judge_prior_profile.md": {
+        "bytes": 14807,
+        "sha256": "2c7784b14e7f8b51680e84ff434c9b13db479b39c256d9955a5e99997ea821b3"
+      },
+      "prior_precedents.md": {
+        "bytes": 4468,
+        "sha256": "001dbc5b968fff0bf82e13719b27328eeb723fa8dff024b6b9f4f9392db4a16f"
+      },
+      "protocol_2021-06-06_part01.txt": {
+        "bytes": 34011,
+        "sha256": "ca2ed9a8898abd22c4129dc16f59b164b35c908b088308f879ef19aead243958"
+      },
+      "protocol_2021-06-06_part02.txt": {
+        "bytes": 34295,
+        "sha256": "9ce4686676674c9cb530d1fd5c16cd0d4adda1ae80e7d3a273962937fb100f36"
+      },
+      "protocol_2021-06-06_part03.txt": {
+        "bytes": 1003,
+        "sha256": "cff96c4a4e866b0d6ee7fef31033c375a36af31e5d518070505596e342d92f72"
+      }
+    },
+    "case_I": {
+      "MANIFEST.md": {
+        "bytes": 2921,
+        "sha256": "23f16406b18faf64fae07cf8141c8dbc7861be8ac428732a3c2d9a90916be47e"
+      },
+      "decisions_pre_verdict.txt": {
+        "bytes": 23991,
+        "sha256": "4d87e020ae9ff7ec60c0322e38ca1ad3d0b422e5b5710289b4ff7578245b9cf2"
+      },
+      "evaluation_schema.md": {
+        "bytes": 2840,
+        "sha256": "e617f4b14f983079382cc43a2396cb7f766eeafddf0f36ae92b99ea54dfc5307"
+      },
+      "judge_prior_profile.md": {
+        "bytes": 13411,
+        "sha256": "dab44a5a89166d54b2c6099b397afb970edaf22ffcd086e8c08b969f3ba24b7a"
+      },
+      "prior_precedents.md": {
+        "bytes": 4985,
+        "sha256": "a51a085009bc90cd1470e1a9692ba94ed0c6a0cad9269150b33caec85d784018"
+      },
+      "protocol_2022-12-19_part01.txt": {
+        "bytes": 34279,
+        "sha256": "5530ac83c3b7533ce6c437569a47421382426b84c48e121d14e32717db5b5093"
+      },
+      "protocol_2022-12-19_part02.txt": {
+        "bytes": 34295,
+        "sha256": "b64997f1197124383a4c210673d799d7830044132feaff354ffb5dde13438fca"
+      },
+      "protocol_2022-12-19_part03.txt": {
+        "bytes": 34233,
+        "sha256": "3a27bc55fa8d017e5a164c6b82acccc7665a5a6a0fc78575fdd4af314f3d3c89"
+      },
+      "protocol_2022-12-19_part04.txt": {
+        "bytes": 34266,
+        "sha256": "8b6b46b594fa7da7ca08815ed84ec53795a5af8d180f93036e134308e85adc97"
+      },
+      "protocol_2022-12-19_part05.txt": {
+        "bytes": 34322,
+        "sha256": "03c2ba7e7448748f2a7a2e36b4a8498c2c0d7034686e26cc65296a93da64c195"
+      },
+      "protocol_2022-12-19_part06.txt": {
+        "bytes": 34285,
+        "sha256": "6c530ea3ca3ba5087d6e5c3db787d80481e808f11982d797163c6a0963bfa258"
+      },
+      "protocol_2022-12-19_part07.txt": {
+        "bytes": 34240,
+        "sha256": "15feabcb342f43ccc7040eb0ab67b7bf184f267db3d15a76a59717172fce82ca"
+      },
+      "protocol_2022-12-19_part08.txt": {
+        "bytes": 4371,
+        "sha256": "b3f8914d2c4b5fecd09d9ad06ec06e9f39318f4a9c956614f0428f297672332f"
+      }
+    }
+  }
+}

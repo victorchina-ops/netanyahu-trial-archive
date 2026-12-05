@@ -1,0 +1,393 @@
+{
+  "case_G": [
+    {
+      "id": "7NKwMy5V",
+      "date": "2023-03-22",
+      "judge": "יואב עטר",
+      "parties": "מדינת ישראל נ' אלבאז ואח'",
+      "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ח: תקיפה, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+      "chars": 124839,
+      "kind": "PROTOCOL",
+      "qa_lines": 2012,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_G_2023-03-22_7NKwMy5V.txt"
+    }
+  ],
+  "case_H": [
+    {
+      "id": "71zLY45V",
+      "date": "2021-06-06",
+      "judge": "דרור קלייטמן",
+      "parties": "מדינת ישראל נ' נוביק",
+      "matter": "חוק העונשין, התשל\"ז-1977סמים מסוכנים [נוסח חדש], התשל\"ג-1973 - פקודה",
+      "chars": 38623,
+      "kind": "PROTOCOL",
+      "qa_lines": 517,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_H_2021-06-06_71zLY45V.txt"
+    },
+    {
+      "id": "VDopxXD7",
+      "date": "2021-08-23",
+      "judge": "דרור קלייטמן",
+      "parties": "מדינת ישראל נ' נוביק",
+      "matter": "חוק העונשין, התשל\"ז-1977סמים מסוכנים [נוסח חדש], התשל\"ג-1973 - פקודה",
+      "chars": 181,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_H_2021-08-23_VDopxXD7.txt"
+    }
+  ],
+  "case_I": [
+    {
+      "id": "2byw6kBV",
+      "date": "2018-07-01",
+      "judge": "קרן כץ",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 547,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2018-07-01_2byw6kBV.txt"
+    },
+    {
+      "id": "Zzj6RkBZ",
+      "date": "2021-03-01",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 195,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-03-01_Zzj6RkBZ.txt"
+    },
+    {
+      "id": "2JgkyLNZ",
+      "date": "2021-03-01",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 403,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-03-01_2JgkyLNZ.txt"
+    },
+    {
+      "id": "VgANm9lZ",
+      "date": "2021-03-03",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 447,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-03-03_VgANm9lZ.txt"
+    },
+    {
+      "id": "2WkWezl2",
+      "date": "2021-04-25",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 225,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-04-25_2WkWezl2.txt"
+    },
+    {
+      "id": "VqDJp1W7",
+      "date": "2021-05-09",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 224,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-05-09_VqDJp1W7.txt"
+    },
+    {
+      "id": "VAgjeWDZ",
+      "date": "2021-05-10",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 3240,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-05-10_VAgjeWDZ.txt"
+    },
+    {
+      "id": "71NDzjPV",
+      "date": "2021-05-10",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 571,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-05-10_71NDzjPV.txt"
+    },
+    {
+      "id": "ZEbNALJ7",
+      "date": "2021-05-13",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 319,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-05-13_ZEbNALJ7.txt"
+    },
+    {
+      "id": "Z6xvGj9V",
+      "date": "2021-05-13",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 216,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-05-13_Z6xvGj9V.txt"
+    },
+    {
+      "id": "74kW4xgZ",
+      "date": "2021-07-03",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 379,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-07-03_74kW4xgZ.txt"
+    },
+    {
+      "id": "VlK0a6O7",
+      "date": "2021-08-01",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 242,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-08-01_VlK0a6O7.txt"
+    },
+    {
+      "id": "7N5OwoNZ",
+      "date": "2021-08-05",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 240,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-08-05_7N5OwoNZ.txt"
+    },
+    {
+      "id": "7apLAMRZ",
+      "date": "2021-08-12",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 264,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-08-12_7apLAMRZ.txt"
+    },
+    {
+      "id": "Z99GQbdZ",
+      "date": "2021-08-21",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 217,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-08-21_Z99GQbdZ.txt"
+    },
+    {
+      "id": "2YY1w632",
+      "date": "2021-08-21",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 236,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-08-21_2YY1w632.txt"
+    },
+    {
+      "id": "ZPa0Bj17",
+      "date": "2021-11-14",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 959,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2021-11-14_ZPa0Bj17.txt"
+    },
+    {
+      "id": "VRjypXBV",
+      "date": "2022-01-03",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 377,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-01-03_VRjypXBV.txt"
+    },
+    {
+      "id": "Z5qy14RZ",
+      "date": "2022-01-12",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 209,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-01-12_Z5qy14RZ.txt"
+    },
+    {
+      "id": "VqDONMn7",
+      "date": "2022-01-25",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 397,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-01-25_VqDONMn7.txt"
+    },
+    {
+      "id": "VlKdNMY7",
+      "date": "2022-03-27",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 217,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-03-27_VlKdNMY7.txt"
+    },
+    {
+      "id": "Vq5wOAAV",
+      "date": "2022-04-06",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 498,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-04-06_Vq5wOAAV.txt"
+    },
+    {
+      "id": "VRBEynwV",
+      "date": "2022-04-06",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 353,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-04-06_VRBEynwV.txt"
+    },
+    {
+      "id": "Vlg5dp17",
+      "date": "2022-04-28",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 243,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-04-28_Vlg5dp17.txt"
+    },
+    {
+      "id": "7N50pLJZ",
+      "date": "2022-08-22",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 281,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-08-22_7N50pLJZ.txt"
+    },
+    {
+      "id": "7Lzv4NR2",
+      "date": "2022-12-05",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 246,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-12-05_7Lzv4NR2.txt"
+    },
+    {
+      "id": "ZrQkJA32",
+      "date": "2022-12-15",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 242,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-12-15_ZrQkJA32.txt"
+    },
+    {
+      "id": "7apk9lbZ",
+      "date": "2022-12-19",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 126620,
+      "kind": "PROTOCOL",
+      "qa_lines": 754,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-12-19_7apk9lbZ.txt"
+    },
+    {
+      "id": "7apN1DMZ",
+      "date": "2022-12-26",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 453,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-12-26_7apN1DMZ.txt"
+    },
+    {
+      "id": "7LzexdB2",
+      "date": "2022-12-28",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 214,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2022-12-28_7LzexdB2.txt"
+    },
+    {
+      "id": "Vq5BJJLV",
+      "date": "2023-01-18",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 294,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2023-01-18_Vq5BJJLV.txt"
+    },
+    {
+      "id": "VlgB0037",
+      "date": "2023-05-07",
+      "judge": "עדי סומך",
+      "parties": "לביטוח בע\"מ ואח' נ' משרד התשתיות/מע\"צ - החברה הלאומית לדרכים בישראל בע\"מ ואח'",
+      "matter": null,
+      "chars": 236,
+      "kind": "DECISION",
+      "qa_lines": 0,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_I_2023-05-07_VlgB0037.txt"
+    }
+  ]
+}

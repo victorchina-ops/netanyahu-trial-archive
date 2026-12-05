@@ -1,0 +1,88 @@
+{
+  "case_G": [
+    {
+      "file": "case_G_appeal_or_other_primary_Z0nAD34V.txt",
+      "id": "Z0nAD34V",
+      "case_number": "6230-11-19",
+      "type": "verdict",
+      "date": "primary",
+      "judge": "",
+      "chars": 72452,
+      "path": "d:\\netanyahu_trails\\internal_backtest\\sealed_ground_truth\\case_G_appeal_or_other_primary_Z0nAD34V.txt"
+    }
+  ],
+  "case_H": [
+    {
+      "file": "case_H_appeal_or_other_primary_2d0QBXJ2.txt",
+      "id": "2d0QBXJ2",
+      "case_number": "61962-06-20",
+      "type": "verdict",
+      "date": "primary",
+      "judge": "",
+      "chars": 22917,
+      "path": "d:\\netanyahu_trails\\internal_backtest\\sealed_ground_truth\\case_H_appeal_or_other_primary_2d0QBXJ2.txt"
+    },
+    {
+      "file": "case_H_decision_2022-02-02_Z04D9baZ.txt",
+      "id": "Z04D9baZ",
+      "case_number": "61962-06-20",
+      "type": "החלטה",
+      "date": "2022-02-02",
+      "judge": "דרור קלייטמן",
+      "chars": 156,
+      "path": "d:\\netanyahu_trails\\internal_backtest\\sealed_ground_truth\\case_H_decision_2022-02-02_Z04D9baZ.txt"
+    }
+  ],
+  "case_I": [
+    {
+      "file": "case_I_decision_2023-09-11_7LK90eqZ.txt",
+      "id": "7LK90eqZ",
+      "case_number": "12259-02-18",
+      "type": "החלטה",
+      "date": "2023-09-11",
+      "judge": "עדי סומך",
+      "chars": 1630,
+      "path": "d:\\netanyahu_trails\\internal_backtest\\sealed_ground_truth\\case_I_decision_2023-09-11_7LK90eqZ.txt"
+    },
+    {
+      "file": "case_I_judgment_2023-09-07_VgdB1X12.txt",
+      "id": "VgdB1X12",
+      "case_number": "12259-02-18",
+      "type": "פסק דין",
+      "date": "2023-09-07",
+      "judge": "עדי סומך",
+      "chars": 329,
+      "path": "d:\\netanyahu_trails\\internal_backtest\\sealed_ground_truth\\case_I_judgment_2023-09-07_VgdB1X12.txt"
+    },
+    {
+      "file": "case_I_decision_2023-08-15_7abvLNYV.txt",
+      "id": "7abvLNYV",
+      "case_number": "12259-02-18",
+      "type": "החלטה",
+      "date": "2023-08-15",
+      "judge": "עדי סומך",
+      "chars": 337,
+      "path": "d:\\netanyahu_trails\\internal_backtest\\sealed_ground_truth\\case_I_decision_2023-08-15_7abvLNYV.txt"
+    },
+    {
+      "file": "case_I_decision_2023-06-06_7NK9OOmV.txt",
+      "id": "7NK9OOmV",
+      "case_number": "12259-02-18",
+      "type": "החלטה",
+      "date": "2023-06-06",
+      "judge": "עדי סומך",
+      "chars": 523,
+      "path": "d:\\netanyahu_trails\\internal_backtest\\sealed_ground_truth\\case_I_decision_2023-06-06_7NK9OOmV.txt"
+    },
+    {
+      "file": "case_I_judgment_2023-05-30_Zrj95vMZ.txt",
+      "id": "Zrj95vMZ",
+      "case_number": "12259-02-18",
+      "type": "פסק דין",
+      "date": "2023-05-30",
+      "judge": "עדי סומך",
+      "chars": 34668,
+      "path": "d:\\netanyahu_trails\\internal_backtest\\sealed_ground_truth\\case_I_judgment_2023-05-30_Zrj95vMZ.txt"
+    }
+  ]
+}

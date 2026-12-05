@@ -1,0 +1,39 @@
+{
+  "case_J": [
+    {
+      "id": "Zkmd1NGV",
+      "date": "2016-02-01",
+      "kind": "DECISION",
+      "chars": 912,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_J_DECISION_2016-02-01_Zkmd1NGV.txt"
+    },
+    {
+      "id": "2Wkwpyj2",
+      "date": "2017-03-29",
+      "kind": "DECISION",
+      "chars": 337,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_J_DECISION_2017-03-29_2Wkwpyj2.txt"
+    },
+    {
+      "id": "7xrJlM42",
+      "date": "2017-04-23",
+      "kind": "DECISION",
+      "chars": 714,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_J_DECISION_2017-04-23_7xrJlM42.txt"
+    },
+    {
+      "id": "ZvrKvMlZ",
+      "date": "2017-10-23",
+      "kind": "DECISION",
+      "chars": 1314,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_J_DECISION_2017-10-23_ZvrKvMlZ.txt"
+    },
+    {
+      "id": "ZzRM3OOZ",
+      "date": "2018-01-18",
+      "kind": "PROTOCOL",
+      "chars": 57134,
+      "cache_path": "d:\\netanyahu_trails\\internal_backtest\\.raw_pre_verdict_cache\\case_J_PROTOCOL_2018-01-18_ZzRM3OOZ.txt"
+    }
+  ]
+}

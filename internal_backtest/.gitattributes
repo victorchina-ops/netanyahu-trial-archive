@@ -1,0 +1,2 @@
+# Preserve exact raw bytes so cryptographic SHA-256 manifests verify on every OS
+* -text

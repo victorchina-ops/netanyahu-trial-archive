@@ -1,0 +1,713 @@
+{
+  "case_G": {
+    "judge": "יואב עטר",
+    "max_date": "2024-01-09",
+    "verdicts": [
+      {
+        "id": "v7jQPOkZ",
+        "case_number": "31636-02-21",
+        "date": "2023-12-19",
+        "judge": "דניאל בן-טולילה, טל לחיאני שהם, יואב עטר",
+        "court": "בית המשפט המחוזי - באר שבע",
+        "parties": "מדינת ישראל נ' מסעד(עציר)",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; א: גרימת מוות",
+        "chars": 76132,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_v7jQPOkZ_2023-12-19.txt"
+      },
+      {
+        "id": "VAegJQzV",
+        "case_number": "1111-07-18",
+        "date": "2023-07-06",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "מדינת ישראל נ' מויאל",
+        "matter": null,
+        "chars": 55824,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_VAegJQzV_2023-07-06.txt"
+      },
+      {
+        "id": "VK1NoevZ",
+        "case_number": "1126-07-18",
+        "date": "2023-07-06",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "מדינת ישראל נ' מויאל",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ד: סיכון החיים והבריאות",
+        "chars": 53772,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_VK1NoevZ_2023-07-06.txt"
+      },
+      {
+        "id": "VK19zxYZ",
+        "case_number": "31547-06-19",
+        "date": "2023-07-06",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "מדינת ישראל נ' גבריאלי",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י: פגיעות בגוף ; ח: תקיפה",
+        "chars": 82535,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_VK19zxYZ_2023-07-06.txt"
+      },
+      {
+        "id": "NVqwKoBZ",
+        "case_number": "35076-01-22",
+        "date": "2023-04-27",
+        "judge": "יואב עטר",
+        "court": "בית המשפט המחוזי - באר שבע",
+        "parties": "מדינת ישראל נ' שטה(עציר)",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ד: סיכון החיים והבריאות, ט: פגיעות בסדרי השלטון והמשפט ; א: שיבוש עשיית משפט",
+        "chars": 46771,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_NVqwKoBZ_2023-04-27.txt"
+      },
+      {
+        "id": "Z0JOWX4V",
+        "case_number": "30844-03-20",
+        "date": "2020-12-09",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "מדינת ישראל נ' מנגיסטו(עציר)",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י\"א: פגיעות ברכוש ; ט: היזק, י\"א: פגיעות ברכוש ; ג: שוד, י\"א: פגיעות ברכוש ; א: גניבה, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור",
+        "chars": 37574,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_Z0JOWX4V_2020-12-09.txt"
+      },
+      {
+        "id": "7x4zWkW7",
+        "case_number": "57383-12-14",
+        "date": "2019-03-25",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "מדינת ישראל נ' נוה",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, ט: פגיעות בסדרי השלטון והמשפט ; ד: עבירות בשירות הציבור וכלפיו",
+        "chars": 25479,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_7x4zWkW7_2019-03-25.txt"
+      },
+      {
+        "id": "7OzjErdZ",
+        "case_number": "46346-02-15",
+        "date": "2018-09-12",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "מדינת ישראל נ' נוה",
+        "matter": "חוק העונשין, התשל\"ז-1977 ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י\"א: פגיעות ברכוש ; ה1: עבירות בקשר לרכב",
+        "chars": 20705,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_7OzjErdZ_2018-09-12.txt"
+      },
+      {
+        "id": "71qgJXJ7",
+        "case_number": "56062-06-13 39936-11-13",
+        "date": "2017-09-06",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "מדינת ישראל נ' אבו אמדע'ם",
+        "matter": null,
+        "chars": 127027,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_71qgJXJ7_2017-09-06.txt"
+      },
+      {
+        "id": "Z6p5ojkV",
+        "case_number": "43125-09-11",
+        "date": "2013-11-07",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "מדינת ישראל - ועדה מחוזית לתכנון ובניה מחוז דרום נ' שמידט ואח'",
+        "matter": "תכנון ובניה, התשכ\"ה-1965 - חוק",
+        "chars": 34989,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_Z6p5ojkV_2013-11-07.txt"
+      },
+      {
+        "id": "ZEX9WGY2",
+        "case_number": "43185-09-11",
+        "date": "2013-11-07",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "מדינת ישראל - ועדה מחוזית לתכנון ובניה מחוז דרום נ' שמקה ואח'",
+        "matter": "תכנון ובניה, התשכ\"ה-1965 - חוק",
+        "chars": 35012,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_ZEX9WGY2_2013-11-07.txt"
+      },
+      {
+        "id": "Z3wqyMLZ",
+        "case_number": "59305-11-10",
+        "date": "2013-09-15",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "עיריית ערד נ' לוי",
+        "matter": "תכנון ובניה, התשכ\"ה-1965 - חוק",
+        "chars": 18988,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_Z3wqyMLZ_2013-09-15.txt"
+      },
+      {
+        "id": "V8Bdk8OZ",
+        "case_number": "6495-03-12",
+        "date": "2013-09-09",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "ועדה לתכנון ובנייה אבו בסמה נ' אבו עצא",
+        "matter": "תכנון ובניה, התשכ\"ה-1965 - חוק",
+        "chars": 15270,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_V8Bdk8OZ_2013-09-09.txt"
+      },
+      {
+        "id": "2XDQOLy2",
+        "case_number": "8406-11-12",
+        "date": "2013-09-08",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "מדינת ישראל - ועדה מחוזית לתכנון ובניה מחוז דרום נ' דאלזיאדנה",
+        "matter": "תכנון ובנייה (סדרי הדין בוועדות ערר בעררים לפי סעיף 14 לתוספת השלישית לחוק), התשע\"א-2010 - תקנותתכנון ובניה, התשכ\"ה-1965 - חוק",
+        "chars": 23610,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_2XDQOLy2_2013-09-08.txt"
+      },
+      {
+        "id": "Z94lXPx2",
+        "case_number": "46233-09-11",
+        "date": "2013-07-15",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "ועדה מקומית לתכנון ובנייה ערד נ' מדר",
+        "matter": "תכנון ובניה, התשכ\"ה-1965 - חוק",
+        "chars": 19233,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_Z94lXPx2_2013-07-15.txt"
+      },
+      {
+        "id": "2JDnNmX7",
+        "case_number": "30506-11-11",
+        "date": "2013-07-10",
+        "judge": "יואב עטר",
+        "court": "בית משפט השלום - באר שבע",
+        "parties": "מדינת ישראל - ועדה מחוזית לתכנון ובניה מחוז דרום נ' כראדי",
+        "matter": "תכנון ובניה, התשכ\"ה-1965 - חוק",
+        "chars": 32150,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_V_2JDnNmX7_2013-07-10.txt"
+      }
+    ],
+    "sentences": [
+      {
+        "id": "2dvvGx97",
+        "case_number": "5556/08",
+        "date": "2013-01-15",
+        "judge": "יואב עטר",
+        "parties": "מ.י. ו.מח.לתכנון ובניה מחוז דרום נ' אבו אלקיעאן",
+        "chars": 16224,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_S_2dvvGx97_2013-01-15.txt"
+      },
+      {
+        "id": "Vgmmwp9Z",
+        "case_number": "19/07",
+        "date": "2012-12-20",
+        "judge": "יואב עטר",
+        "parties": "עיריית נתיבות נ' טרבלסי",
+        "chars": 16029,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_S_Vgmmwp9Z_2012-12-20.txt"
+      },
+      {
+        "id": "2o6KRqDV",
+        "case_number": "35076-01-22",
+        "date": "2023-11-09",
+        "judge": "יואב עטר",
+        "parties": "מדינת ישראל נ' שטה(עציר)",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ד: סיכון החיים והבריאות, ט: פגיעות בסדרי השלטון והמשפט ; א: שיבוש עשיית משפט",
+        "chars": 17152,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_S_2o6KRqDV_2023-11-09.txt"
+      },
+      {
+        "id": "Z0n3kLdV",
+        "case_number": "46700-07-22",
+        "date": "2023-07-17",
+        "judge": "יואב עטר",
+        "parties": "מדינת ישראל נ' ט' 9182545(אסיר)",
+        "matter": "פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973 כניסה לישראל, התשי\"ב-1952 - חוק",
+        "chars": 9363,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_S_Z0n3kLdV_2023-07-17.txt"
+      },
+      {
+        "id": "2JD4vR87",
+        "case_number": "7109-02-21",
+        "date": "2023-07-06",
+        "judge": "יואב עטר",
+        "parties": "מדינת ישראל נ' שאולוב",
+        "matter": "צו הפיקוח על מצרכים ושירותים (איסור יצוא יבוא ומכירה של צעצתועים מסוכנים) התשמ\"ז - 1986פיקוח על מצרכים ושירותים (איסור ייצור, יבוא ומכירה של צעצועים מסוכנים), התשמ\"ז-1986איסור הלבנת הון, התש\"ס-2000 - חוקחוק העונשין, התשל\"ז-1977 י\"ד: עבירות הכנה וקשר, ח: פ",
+        "chars": 34076,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_S_2JD4vR87_2023-07-06.txt"
+      },
+      {
+        "id": "qZMvEYL7",
+        "case_number": "9270-02-21",
+        "date": "2023-07-06",
+        "judge": "יואב עטר",
+        "parties": "מדינת ישראל נ' אבו סולב",
+        "matter": "פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973",
+        "chars": 17782,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_S_qZMvEYL7_2023-07-06.txt"
+      },
+      {
+        "id": "ZEzrNnd7",
+        "case_number": "52796-09-22",
+        "date": "2023-06-11",
+        "judge": "יואב עטר",
+        "parties": "מדינת ישראל נ' יליזרוב ט9186415(עציר)",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ד: סיכון החיים והבריאות, י\"א: פגיעות ברכוש ; ד: פריצה והתפרצות, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י: פגיעות בגוף ; ד: סיכון החיים והבריאות, י: פגיעות בגוף ; ח: תקיפה, ח: פגיעות בסדרי המשטר ו",
+        "chars": 19758,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_S_ZEzrNnd7_2023-06-11.txt"
+      },
+      {
+        "id": "2b9Lq8gV",
+        "case_number": "37949-12-19 62680-01-20",
+        "date": "2021-02-25",
+        "judge": "יואב עטר",
+        "parties": "מדינת ישראל נ' אלקרינאוי",
+        "matter": null,
+        "chars": 23733,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_G_S_2b9Lq8gV_2021-02-25.txt"
+      }
+    ]
+  },
+  "case_H": {
+    "judge": "דרור קלייטמן",
+    "max_date": "2021-09-11",
+    "verdicts": [
+      {
+        "id": "7OWGXGm7",
+        "case_number": "692-05-19",
+        "date": "2021-09-09",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - פתח תקווה",
+        "parties": "מדינת ישראל נ' שמואל ואח'",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ד: סיכון החיים והבריאות",
+        "chars": 26900,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_7OWGXGm7_2021-09-09.txt"
+      },
+      {
+        "id": "7Nz4lqv7",
+        "case_number": "18073-11-15",
+        "date": "2021-07-20",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - פתח תקווה",
+        "parties": "אנגלנדר נ' לביא",
+        "matter": null,
+        "chars": 29519,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_7Nz4lqv7_2021-07-20.txt"
+      },
+      {
+        "id": "V8BJp54Z",
+        "case_number": "7678-01-20",
+        "date": "2021-04-12",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - פתח תקווה",
+        "parties": "מדינת ישראל נ' נתן",
+        "matter": "חוק העונשין, התשל\"ז-1977",
+        "chars": 29002,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_V8BJp54Z_2021-04-12.txt"
+      },
+      {
+        "id": "7pnMo9a2",
+        "case_number": "53058-11-18",
+        "date": "2020-12-20",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - פתח תקווה",
+        "parties": "מדינת ישראל נ' חניאישה",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ז: פגיעה בחירות",
+        "chars": 16336,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_7pnMo9a2_2020-12-20.txt"
+      },
+      {
+        "id": "2eoRddn7",
+        "case_number": "15374-06-18",
+        "date": "2020-07-28",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - פתח תקווה",
+        "parties": "מדינת ישראל נ' מהדב סקל",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ו: מרמה, סחיטה ועושק",
+        "chars": 28835,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_2eoRddn7_2020-07-28.txt"
+      },
+      {
+        "id": "Zr544zg2",
+        "case_number": "67761-07-18",
+        "date": "2020-05-04",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - פתח תקווה",
+        "parties": "מדינת ישראל נ' דעאס",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ט: היזק, י: פגיעות בגוף ; ד: סיכון החיים והבריאות, ט: פגיעות בסדרי השלטון והמשפט ; א: שיבוש עשיית משפט",
+        "chars": 34582,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_Zr544zg2_2020-05-04.txt"
+      },
+      {
+        "id": "2Yly55oV",
+        "case_number": "36231-11-18",
+        "date": "2020-01-22",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - פתח תקווה",
+        "parties": "מדינת ישראל נ' אור",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; א: גרימת מוות",
+        "chars": 38850,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_2Yly55oV_2020-01-22.txt"
+      },
+      {
+        "id": "Z0JOL8NV",
+        "case_number": "34550-03-19",
+        "date": "2020-01-21",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - פתח תקווה",
+        "parties": "מדינת ישראל נ' חטיב(עציר)",
+        "matter": "כניסה לישראל, התשי\"ב-1952 - חוקחוק העונשין, התשל\"ז-1977 ט: פגיעות בסדרי השלטון והמשפט ; ג: תקיפת שוטרים, י\"א: פגיעות ברכוש ; ד: פריצה והתפרצות, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י\"א: פגיעות ברכוש ; ט: היזק, י\"א: פגיעות ברכוש ; ד: פר",
+        "chars": 22206,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_Z0JOL8NV_2020-01-21.txt"
+      },
+      {
+        "id": "Zkmq5dWV",
+        "case_number": "13463-03-19",
+        "date": "2020-01-06",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - פתח תקווה",
+        "parties": "מדינת ישראל נ' מגרלישוילי(עציר)",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ד: פריצה והתפרצות, י\"א: פגיעות ברכוש ; א: גניבה",
+        "chars": 13618,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_Zkmq5dWV_2020-01-06.txt"
+      },
+      {
+        "id": "Z0JdwDDV",
+        "case_number": "59180-01-18",
+        "date": "2019-09-24",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - כפר סבא",
+        "parties": "ועדה מקומית לתכנון דרום השרון נ' מוהנד",
+        "matter": "תכנון ובניה, התשכ\"ה-1965 - חוק",
+        "chars": 22936,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_Z0JdwDDV_2019-09-24.txt"
+      },
+      {
+        "id": "7ajkmlMV",
+        "case_number": "48459-03-15",
+        "date": "2019-05-27",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - כפר סבא",
+        "parties": "מדינת ישראל נ' רז",
+        "matter": "חוק העונשין, התשל\"ז-1977 ט: פגיעות בסדרי השלטון והמשפט ; ד: עבירות בשירות הציבור וכלפיו",
+        "chars": 20087,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_7ajkmlMV_2019-05-27.txt"
+      },
+      {
+        "id": "Z6pb9YOV",
+        "case_number": "10885-10-16",
+        "date": "2019-04-08",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - כפר סבא",
+        "parties": "מדינת ישראל נ' ביבאס",
+        "matter": "חוק העונשין, התשל\"ז-1977 ט: פגיעות בסדרי השלטון והמשפט ; ד: עבירות בשירות הציבור וכלפיו, י: פגיעות בגוף ; ח: תקיפה, ט: פגיעות בסדרי השלטון והמשפט ; ג: תקיפת שוטרים",
+        "chars": 17273,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_Z6pb9YOV_2019-04-08.txt"
+      },
+      {
+        "id": "VgKkNmkV",
+        "case_number": "51171-07-17",
+        "date": "2019-01-10",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - כפר סבא",
+        "parties": "ועדה מקומית לתכנון דרום השרון נ' ירושלמי",
+        "matter": "תכנון ובניה, התשכ\"ה-1965 - חוק",
+        "chars": 18668,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_VgKkNmkV_2019-01-10.txt"
+      },
+      {
+        "id": "Z3wEPleZ",
+        "case_number": "50662-04-17",
+        "date": "2018-12-26",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - כפר סבא",
+        "parties": "ועדה מקומית לתכנון דרום השרון נ' גיעאן ואח'",
+        "matter": null,
+        "chars": 15281,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_Z3wEPleZ_2018-12-26.txt"
+      },
+      {
+        "id": "2WDwG4YZ",
+        "case_number": "7930-11-16",
+        "date": "2017-02-27",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - כפר סבא",
+        "parties": "מדינת ישראל נ' שמסיאן",
+        "matter": "פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973",
+        "chars": 10424,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_2WDwG4YZ_2017-02-27.txt"
+      },
+      {
+        "id": "2WDLB0QZ",
+        "case_number": "2730-11-15",
+        "date": "2017-02-06",
+        "judge": "דרור קלייטמן",
+        "court": "בית משפט השלום - כפר סבא",
+        "parties": "מדינת ישראל נ' ברגר",
+        "matter": "פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973",
+        "chars": 15032,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_V_2WDLB0QZ_2017-02-06.txt"
+      }
+    ],
+    "sentences": [
+      {
+        "id": "VK1nKWqZ",
+        "case_number": "39880-12-20",
+        "date": "2021-06-30",
+        "judge": "דרור קלייטמן",
+        "parties": "מדינת ישראל נ' סלמה(עציר)",
+        "matter": "פקודת התעבורה [נוסח חדש] פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973 חוק העונשין, התשל\"ז-1977 ט: פגיעות בסדרי השלטון והמשפט ; ד: עבירות בשירות הציבור וכלפיו, י\"ד: עבירות הכנה וקשר",
+        "chars": 10873,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_S_VK1nKWqZ_2021-06-30.txt"
+      },
+      {
+        "id": "2eow9N17",
+        "case_number": "35065-09-18",
+        "date": "2021-05-23",
+        "judge": "דרור קלייטמן",
+        "parties": "מדינת ישראל נ' סוסן ואח'",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; א: גניבה, ח: פגיעות בסדרי המשטר והחברה ; ט: בריונות ותקלות לציבור, י: פגיעות בגוף ; ח: תקיפה, י\"א: פגיעות ברכוש ; א: גניבה",
+        "chars": 17661,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_S_2eow9N17_2021-05-23.txt"
+      },
+      {
+        "id": "Z6pqQRkV",
+        "case_number": "10513-05-17",
+        "date": "2021-04-19",
+        "judge": "דרור קלייטמן",
+        "parties": "מדינת ישראל נ' אסעד",
+        "matter": "חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ד: פריצה והתפרצות",
+        "chars": 10794,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_S_Z6pqQRkV_2021-04-19.txt"
+      },
+      {
+        "id": "ZzlJDvBV",
+        "case_number": "42359-08-18",
+        "date": "2021-04-11",
+        "judge": "דרור קלייטמן",
+        "parties": "מדינת ישראל נ' קדוש",
+        "matter": "פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973",
+        "chars": 17136,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_S_ZzlJDvBV_2021-04-11.txt"
+      },
+      {
+        "id": "Zr5bJRj2",
+        "case_number": "40642-12-19",
+        "date": "2021-03-21",
+        "judge": "דרור קלייטמן",
+        "parties": "מדינת ישראל נ' עוזירי",
+        "matter": "פקודת הסמים מסוכנים [נוסח חדש], התשל\"ג-1973 חוק העונשין, התשל\"ז-1977 י\"א: פגיעות ברכוש ; ב: עבירות מעין גניבה",
+        "chars": 13253,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_S_Zr5bJRj2_2021-03-21.txt"
+      },
+      {
+        "id": "2nAkaeXV",
+        "case_number": "53058-11-18",
+        "date": "2021-03-14",
+        "judge": "דרור קלייטמן",
+        "parties": "מדינת ישראל נ' חניאישה",
+        "matter": "חוק העונשין, התשל\"ז-1977 י: פגיעות בגוף ; ז: פגיעה בחירות",
+        "chars": 9162,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_H_S_2nAkaeXV_2021-03-14.txt"
+      }
+    ]
+  },
+  "case_I": {
+    "judge": "עדי סומך",
+    "max_date": "2023-05-28",
+    "verdicts": [
+      {
+        "id": "Z31AyWMV",
+        "case_number": "20125-12-20",
+        "date": "2023-04-22",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - בת ים",
+        "parties": "חב' וזוב נכסים בע\"מ נ' הדדי",
+        "matter": null,
+        "chars": 17628,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_Z31AyWMV_2023-04-22.txt"
+      },
+      {
+        "id": "2Wm0NzY7",
+        "case_number": "34493-01-16",
+        "date": "2023-04-07",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - בת ים",
+        "parties": "אלופי ואח' נ' מוסל ואח'",
+        "matter": null,
+        "chars": 54433,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_2Wm0NzY7_2023-04-07.txt"
+      },
+      {
+        "id": "VR35JKL2",
+        "case_number": "51591-08-20",
+        "date": "2023-04-17",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - בת ים",
+        "parties": "חברה לביטוח ואח' נ' עיריית רמת גן",
+        "matter": null,
+        "chars": 8752,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_VR35JKL2_2023-04-17.txt"
+      },
+      {
+        "id": "J2XRz1R7",
+        "case_number": "23682-11-18",
+        "date": "2022-11-16",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - בת ים",
+        "parties": "כלל חברה לביטוח בע\"מ ואח' נ' גרר שי כהן בע\"מ ואח'",
+        "matter": null,
+        "chars": 19072,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_J2XRz1R7_2022-11-16.txt"
+      },
+      {
+        "id": "7adQyN0Z",
+        "case_number": "922-10-20",
+        "date": "2021-10-14",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - בת ים",
+        "parties": "סעדיה נ' החברה לפיתוח הרצליה בע\"מ ואח'",
+        "matter": null,
+        "chars": 20875,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_7adQyN0Z_2021-10-14.txt"
+      },
+      {
+        "id": "2XDon642",
+        "case_number": "13994-04-11",
+        "date": "2021-08-15",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - בת ים",
+        "parties": "הראל חברה לביטוח בע\"מבאמצעות עוה\"ד אסף זילברשלג ממשרד עוה\"ד תגר ואח נ' צדי ג ואח'",
+        "matter": "נזקי רכוש – שיבוב וביטוח",
+        "chars": 86455,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_2XDon642_2021-08-15.txt"
+      },
+      {
+        "id": "R7pmwkRV",
+        "case_number": "23638-07-20",
+        "date": "2021-08-08",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - בת ים",
+        "parties": "י ד ו בעמ ואח' נ' ישראל",
+        "matter": null,
+        "chars": 21089,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_R7pmwkRV_2021-08-08.txt"
+      },
+      {
+        "id": "P2Yanro2",
+        "case_number": "31340-09-15",
+        "date": "2021-07-28",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - בת ים",
+        "parties": "הפניקס חברה לביטוח בע\"מ נ' הראל חברה לביטוח בע\"מ",
+        "matter": null,
+        "chars": 32048,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_P2Yanro2_2021-07-28.txt"
+      },
+      {
+        "id": "02bbOAd2",
+        "case_number": "30250-11-18",
+        "date": "2021-01-21",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - בת ים",
+        "parties": "חורי נ' ישראל",
+        "matter": null,
+        "chars": 13702,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_02bbOAd2_2021-01-21.txt"
+      },
+      {
+        "id": "7ypBgX8Z",
+        "case_number": "50462-05-18",
+        "date": "2020-02-01",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - תל אביב",
+        "parties": "סעדון נ' מגדל חברה לביטוח בע\"מ",
+        "matter": null,
+        "chars": 35035,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_7ypBgX8Z_2020-02-01.txt"
+      },
+      {
+        "id": "VgKkXN9V",
+        "case_number": "44547-06-14",
+        "date": "2019-04-29",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - תל אביב",
+        "parties": "כלל חברה לביטוח בע\"מ ואח' נ' שניידרמן ואח'",
+        "matter": null,
+        "chars": 34975,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_VgKkXN9V_2019-04-29.txt"
+      },
+      {
+        "id": "7adXDK3Z",
+        "case_number": "25875-01-16",
+        "date": "2018-07-12",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - תל אביב",
+        "parties": "מדינת ישראל נ' אזברה ואח'",
+        "matter": null,
+        "chars": 8202,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_7adXDK3Z_2018-07-12.txt"
+      },
+      {
+        "id": "2QWy5Kw7",
+        "case_number": "29621-09-16 40534-04-16",
+        "date": "2021-05-05",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - בת ים",
+        "parties": "כלל חברה לביטוח בע\"מ נ' סויהיר מסרי ואח'",
+        "matter": null,
+        "chars": 24522,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_2QWy5Kw7_2021-05-05.txt"
+      },
+      {
+        "id": "0VAqaJmV",
+        "case_number": "9481-11-11",
+        "date": "2021-03-03",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - בת ים",
+        "parties": "שותפות חניון צמרת בחולון , עוסק מורשה ואח' נ' עיריית חולון ואח'",
+        "matter": null,
+        "chars": 167712,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_0VAqaJmV_2021-03-03.txt"
+      },
+      {
+        "id": "2oEQENj7",
+        "case_number": "967-01-15",
+        "date": "2020-03-31",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - תל אביב",
+        "parties": "6 מ ואח' נ' מדינת ישראל - משרד הבטחון",
+        "matter": "תביעה כספית אחרת",
+        "chars": 46830,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_2oEQENj7_2020-03-31.txt"
+      },
+      {
+        "id": "ZPWLPza2",
+        "case_number": "44687-03-14",
+        "date": "2017-11-09",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - תל אביב",
+        "parties": "ישיר איי.די.איי. אחזקות בע\"מ ואח' נ' עדרי",
+        "matter": null,
+        "chars": 14589,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_ZPWLPza2_2017-11-09.txt"
+      },
+      {
+        "id": "7NzJMjB7",
+        "case_number": "37578-05-15",
+        "date": "2017-04-29",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - תל אביב",
+        "parties": "מגדל חברה לביטוח בע\"מ נ' כהן ואח'",
+        "matter": null,
+        "chars": 16265,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_7NzJMjB7_2017-04-29.txt"
+      },
+      {
+        "id": "Vl1xjba2",
+        "case_number": "20153-12-10",
+        "date": "2017-01-21",
+        "judge": "עדי סומך",
+        "court": "בית משפט השלום - תל אביב",
+        "parties": "חברת החשמל לישראל בעמ ואח' נ' חן המקום בע\"מ ואח'",
+        "matter": null,
+        "chars": 22571,
+        "path": "d:\\netanyahu_trails\\internal_backtest\\.raw_judge_history_cache\\case_I_V_Vl1xjba2_2017-01-21.txt"
+      }
+    ],
+    "sentences": []
+  }
+}

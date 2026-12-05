@@ -1,0 +1,2934 @@
+{
+  "integrity_verification": {
+    "all_integrity_passed": true,
+    "batch1": {
+      "locked_at_utc": "2026-12-05T07:46:08.812694+00:00",
+      "predictions": {
+        "case_A": {
+          "sha256_match": true,
+          "bytes": 62322
+        },
+        "case_B": {
+          "sha256_match": true,
+          "bytes": 63523
+        },
+        "case_C": {
+          "sha256_match": true,
+          "bytes": 56465
+        }
+      },
+      "gt_file_count": 23,
+      "all_gt_ctime_after_lock": true,
+      "provenance_mtime_after_lock": true,
+      "batch_integrity_passed": true
+    },
+    "batch2": {
+      "locked_at_utc": "2026-12-05T08:58:31.320298+00:00",
+      "predictions": {
+        "case_D": {
+          "sha256_match": true,
+          "bytes": 53534
+        },
+        "case_E": {
+          "sha256_match": true,
+          "bytes": 60032
+        },
+        "case_F": {
+          "sha256_match": true,
+          "bytes": 58750
+        }
+      },
+      "gt_file_count": 13,
+      "all_gt_ctime_after_lock": true,
+      "provenance_mtime_after_lock": true,
+      "batch_integrity_passed": true
+    }
+  },
+  "nll_floor_eps": 0.01,
+  "subunits_trial_detail": {
+    "A_Count1_Green": {
+      "domain": "criminal",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.42,
+          0.55,
+          0.03
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.42,
+        "brier_sum_0_to_2": 0.6398,
+        "brier_norm_0_to_1": 0.2133,
+        "neg_log_lik_1pct_floor": 0.8675,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.32,
+          0.62,
+          0.06
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.32,
+        "brier_sum_0_to_2": 0.8504,
+        "brier_norm_0_to_1": 0.2835,
+        "neg_log_lik_1pct_floor": 1.1394,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "A_Count2_Gurevich": {
+      "domain": "criminal",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.85,
+          0.11,
+          0.04
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.85,
+        "brier_sum_0_to_2": 0.0362,
+        "brier_norm_0_to_1": 0.0121,
+        "neg_log_lik_1pct_floor": 0.1625,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.72,
+          0.22,
+          0.06
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.72,
+        "brier_sum_0_to_2": 0.1304,
+        "brier_norm_0_to_1": 0.0435,
+        "neg_log_lik_1pct_floor": 0.3285,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "B_Pub1": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.6,
+          0.35,
+          0.05
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.6,
+        "brier_sum_0_to_2": 0.285,
+        "brier_norm_0_to_1": 0.095,
+        "neg_log_lik_1pct_floor": 0.5108,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.4,
+          0.52,
+          0.08
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.4,
+        "brier_sum_0_to_2": 0.6368,
+        "brier_norm_0_to_1": 0.2123,
+        "neg_log_lik_1pct_floor": 0.9163,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "B_Pub2": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.65,
+          0.3,
+          0.05
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.65,
+        "brier_sum_0_to_2": 0.215,
+        "brier_norm_0_to_1": 0.0717,
+        "neg_log_lik_1pct_floor": 0.4308,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.45,
+          0.48,
+          0.07
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.45,
+        "brier_sum_0_to_2": 0.5378,
+        "brier_norm_0_to_1": 0.1793,
+        "neg_log_lik_1pct_floor": 0.7985,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "B_Pub3": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.85,
+          0.13,
+          0.02
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.85,
+        "brier_sum_0_to_2": 0.0398,
+        "brier_norm_0_to_1": 0.0133,
+        "neg_log_lik_1pct_floor": 0.1625,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.82,
+          0.16,
+          0.02
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.82,
+        "brier_sum_0_to_2": 0.0584,
+        "brier_norm_0_to_1": 0.0195,
+        "neg_log_lik_1pct_floor": 0.1985,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "B_Pub4": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.8,
+          0.18,
+          0.02
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.8,
+        "brier_sum_0_to_2": 0.0728,
+        "brier_norm_0_to_1": 0.0243,
+        "neg_log_lik_1pct_floor": 0.2231,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.72,
+          0.24,
+          0.04
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.72,
+        "brier_sum_0_to_2": 0.1376,
+        "brier_norm_0_to_1": 0.0459,
+        "neg_log_lik_1pct_floor": 0.3285,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "C_TV": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.95,
+          0.04,
+          0.01
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.95,
+        "brier_sum_0_to_2": 0.0042,
+        "brier_norm_0_to_1": 0.0014,
+        "neg_log_lik_1pct_floor": 0.0513,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.92,
+          0.07,
+          0.01
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.92,
+        "brier_sum_0_to_2": 0.0114,
+        "brier_norm_0_to_1": 0.0038,
+        "neg_log_lik_1pct_floor": 0.0834,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "C_Facebook": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.78,
+          0.2,
+          0.02
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.78,
+        "brier_sum_0_to_2": 0.0888,
+        "brier_norm_0_to_1": 0.0296,
+        "neg_log_lik_1pct_floor": 0.2485,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.52,
+          0.44,
+          0.04
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.52,
+        "brier_sum_0_to_2": 0.4256,
+        "brier_norm_0_to_1": 0.1419,
+        "neg_log_lik_1pct_floor": 0.6539,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "D_PoliceAssault_273": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.58,
+          0.37,
+          0.05
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.58,
+        "brier_sum_0_to_2": 0.3158,
+        "brier_norm_0_to_1": 0.1053,
+        "neg_log_lik_1pct_floor": 0.5447,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.3,
+          0.62,
+          0.08
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.3,
+        "brier_sum_0_to_2": 0.8808,
+        "brier_norm_0_to_1": 0.2936,
+        "neg_log_lik_1pct_floor": 1.204,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "D_Injury_334": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.78,
+          0.17,
+          0.05
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.78,
+        "brier_sum_0_to_2": 0.0798,
+        "brier_norm_0_to_1": 0.0266,
+        "neg_log_lik_1pct_floor": 0.2485,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.64,
+          0.28,
+          0.08
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.64,
+        "brier_sum_0_to_2": 0.2144,
+        "brier_norm_0_to_1": 0.0715,
+        "neg_log_lik_1pct_floor": 0.4463,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "E_DoorReplacement_Crisi": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.55,
+          0.42,
+          0.03
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.03,
+        "brier_sum_0_to_2": 1.4198,
+        "brier_norm_0_to_1": 0.4733,
+        "neg_log_lik_1pct_floor": 3.5066,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.38,
+          0.57,
+          0.05
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.05,
+        "brier_sum_0_to_2": 1.3718,
+        "brier_norm_0_to_1": 0.4573,
+        "neg_log_lik_1pct_floor": 2.9957,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "E_HotelShutdown_90k": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.92,
+          0.08,
+          0.0
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.0,
+        "brier_sum_0_to_2": 1.8528,
+        "brier_norm_0_to_1": 0.6176,
+        "neg_log_lik_1pct_floor": 4.6052,
+        "zero_prob_violation": 1,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.9,
+          0.1,
+          0.0
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.0,
+        "brier_sum_0_to_2": 1.82,
+        "brier_norm_0_to_1": 0.6067,
+        "neg_log_lik_1pct_floor": 4.6052,
+        "zero_prob_violation": 1,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "E_GlobalOffset_282k": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.82,
+          0.16,
+          0.02
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.02,
+        "brier_sum_0_to_2": 1.6584,
+        "brier_norm_0_to_1": 0.5528,
+        "neg_log_lik_1pct_floor": 3.912,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.72,
+          0.25,
+          0.03
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.03,
+        "brier_sum_0_to_2": 1.5218,
+        "brier_norm_0_to_1": 0.5073,
+        "neg_log_lik_1pct_floor": 3.5066,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "E_WaterLeaks_Sealing": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.85,
+          0.13,
+          0.02
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.02,
+        "brier_sum_0_to_2": 1.6998,
+        "brier_norm_0_to_1": 0.5666,
+        "neg_log_lik_1pct_floor": 3.912,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.78,
+          0.19,
+          0.03
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.03,
+        "brier_sum_0_to_2": 1.5854,
+        "brier_norm_0_to_1": 0.5285,
+        "neg_log_lik_1pct_floor": 3.5066,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "E_Overheads_Internal": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.94,
+          0.06,
+          0.0
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.0,
+        "brier_sum_0_to_2": 1.8872,
+        "brier_norm_0_to_1": 0.6291,
+        "neg_log_lik_1pct_floor": 4.6052,
+        "zero_prob_violation": 1,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.92,
+          0.08,
+          0.0
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.0,
+        "brier_sum_0_to_2": 1.8528,
+        "brier_norm_0_to_1": 0.6176,
+        "neg_log_lik_1pct_floor": 4.6052,
+        "zero_prob_violation": 1,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "F_AggravatedInjury_380_382c": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.18,
+          0.82,
+          0.0
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.18,
+        "brier_sum_0_to_2": 1.3448,
+        "brier_norm_0_to_1": 0.4483,
+        "neg_log_lik_1pct_floor": 1.7148,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.05,
+          0.93,
+          0.02
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.05,
+        "brier_sum_0_to_2": 1.7678,
+        "brier_norm_0_to_1": 0.5893,
+        "neg_log_lik_1pct_floor": 2.9957,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "F_BreachOrder_287b": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.94,
+          0.03,
+          0.03
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.94,
+        "brier_sum_0_to_2": 0.0054,
+        "brier_norm_0_to_1": 0.0018,
+        "neg_log_lik_1pct_floor": 0.0619,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.86,
+          0.06,
+          0.08
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.86,
+        "brier_sum_0_to_2": 0.0296,
+        "brier_norm_0_to_1": 0.0099,
+        "neg_log_lik_1pct_floor": 0.1508,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    }
+  },
+  "subunits_trial_summary": {
+    "all": {
+      "n": 17,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.685,
+        "mean_brier_norm_0_to_1": 0.2284,
+        "mean_nll_1pct_floor": 1.5158,
+        "zero_prob_violations": 2,
+        "top1_hits": "10/17",
+        "top1_pct": 58.8,
+        "top1_tie_credit": "10/17"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.8137,
+        "mean_brier_norm_0_to_1": 0.2713,
+        "mean_nll_1pct_floor": 1.6743,
+        "zero_prob_violations": 2,
+        "top1_hits": "7/17",
+        "top1_pct": 41.2,
+        "top1_tie_credit": "7/17"
+      }
+    },
+    "criminal": {
+      "n": 6,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.4036,
+        "mean_brier_norm_0_to_1": 0.1346,
+        "mean_nll_1pct_floor": 0.6,
+        "zero_prob_violations": 0,
+        "top1_hits": "4/6",
+        "top1_pct": 66.7,
+        "top1_tie_credit": "4/6"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.6456,
+        "mean_brier_norm_0_to_1": 0.2152,
+        "mean_nll_1pct_floor": 1.0441,
+        "zero_prob_violations": 0,
+        "top1_hits": "3/6",
+        "top1_pct": 50.0,
+        "top1_tie_credit": "3/6"
+      }
+    },
+    "civil": {
+      "n": 11,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.8385,
+        "mean_brier_norm_0_to_1": 0.2795,
+        "mean_nll_1pct_floor": 2.0153,
+        "zero_prob_violations": 2,
+        "top1_hits": "6/11",
+        "top1_pct": 54.5,
+        "top1_tie_credit": "6/11"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.9054,
+        "mean_brier_norm_0_to_1": 0.3018,
+        "mean_nll_1pct_floor": 2.018,
+        "zero_prob_violations": 2,
+        "top1_hits": "4/11",
+        "top1_pct": 36.4,
+        "top1_tie_credit": "4/11"
+      }
+    },
+    "batch1": {
+      "n": 8,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.1727,
+        "mean_brier_norm_0_to_1": 0.0576,
+        "mean_nll_1pct_floor": 0.3321,
+        "zero_prob_violations": 0,
+        "top1_hits": "7/8",
+        "top1_pct": 87.5,
+        "top1_tie_credit": "7/8"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.3486,
+        "mean_brier_norm_0_to_1": 0.1162,
+        "mean_nll_1pct_floor": 0.5559,
+        "zero_prob_violations": 0,
+        "top1_hits": "5/8",
+        "top1_pct": 62.5,
+        "top1_tie_credit": "5/8"
+      }
+    },
+    "batch2": {
+      "n": 9,
+      "bench": {
+        "mean_brier_sum_0_to_2": 1.1404,
+        "mean_brier_norm_0_to_1": 0.3802,
+        "mean_nll_1pct_floor": 2.5679,
+        "zero_prob_violations": 2,
+        "top1_hits": "3/9",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "3/9"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 1.2272,
+        "mean_brier_norm_0_to_1": 0.4091,
+        "mean_nll_1pct_floor": 2.6685,
+        "zero_prob_violations": 2,
+        "top1_hits": "2/9",
+        "top1_pct": 22.2,
+        "top1_tie_credit": "2/9"
+      }
+    }
+  },
+  "subunits_final_detail": {
+    "A_Count1_Green": {
+      "domain": "criminal",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.42,
+          0.55,
+          0.03
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.55,
+        "brier_sum_0_to_2": 0.3798,
+        "brier_norm_0_to_1": 0.1266,
+        "neg_log_lik_1pct_floor": 0.5978,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.32,
+          0.62,
+          0.06
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.62,
+        "brier_sum_0_to_2": 0.2504,
+        "brier_norm_0_to_1": 0.0835,
+        "neg_log_lik_1pct_floor": 0.478,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "A_Count2_Gurevich": {
+      "domain": "criminal",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.85,
+          0.11,
+          0.04
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.85,
+        "brier_sum_0_to_2": 0.0362,
+        "brier_norm_0_to_1": 0.0121,
+        "neg_log_lik_1pct_floor": 0.1625,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.72,
+          0.22,
+          0.06
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.72,
+        "brier_sum_0_to_2": 0.1304,
+        "brier_norm_0_to_1": 0.0435,
+        "neg_log_lik_1pct_floor": 0.3285,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "B_Pub1": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.6,
+          0.35,
+          0.05
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.6,
+        "brier_sum_0_to_2": 0.285,
+        "brier_norm_0_to_1": 0.095,
+        "neg_log_lik_1pct_floor": 0.5108,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.4,
+          0.52,
+          0.08
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.4,
+        "brier_sum_0_to_2": 0.6368,
+        "brier_norm_0_to_1": 0.2123,
+        "neg_log_lik_1pct_floor": 0.9163,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "B_Pub2": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.65,
+          0.3,
+          0.05
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.65,
+        "brier_sum_0_to_2": 0.215,
+        "brier_norm_0_to_1": 0.0717,
+        "neg_log_lik_1pct_floor": 0.4308,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.45,
+          0.48,
+          0.07
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.45,
+        "brier_sum_0_to_2": 0.5378,
+        "brier_norm_0_to_1": 0.1793,
+        "neg_log_lik_1pct_floor": 0.7985,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "B_Pub3": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.85,
+          0.13,
+          0.02
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.85,
+        "brier_sum_0_to_2": 0.0398,
+        "brier_norm_0_to_1": 0.0133,
+        "neg_log_lik_1pct_floor": 0.1625,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.82,
+          0.16,
+          0.02
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.82,
+        "brier_sum_0_to_2": 0.0584,
+        "brier_norm_0_to_1": 0.0195,
+        "neg_log_lik_1pct_floor": 0.1985,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "B_Pub4": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.8,
+          0.18,
+          0.02
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.8,
+        "brier_sum_0_to_2": 0.0728,
+        "brier_norm_0_to_1": 0.0243,
+        "neg_log_lik_1pct_floor": 0.2231,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.72,
+          0.24,
+          0.04
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.72,
+        "brier_sum_0_to_2": 0.1376,
+        "brier_norm_0_to_1": 0.0459,
+        "neg_log_lik_1pct_floor": 0.3285,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "C_TV": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.95,
+          0.04,
+          0.01
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.95,
+        "brier_sum_0_to_2": 0.0042,
+        "brier_norm_0_to_1": 0.0014,
+        "neg_log_lik_1pct_floor": 0.0513,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.92,
+          0.07,
+          0.01
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.92,
+        "brier_sum_0_to_2": 0.0114,
+        "brier_norm_0_to_1": 0.0038,
+        "neg_log_lik_1pct_floor": 0.0834,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "C_Facebook": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.78,
+          0.2,
+          0.02
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.78,
+        "brier_sum_0_to_2": 0.0888,
+        "brier_norm_0_to_1": 0.0296,
+        "neg_log_lik_1pct_floor": 0.2485,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.52,
+          0.44,
+          0.04
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.52,
+        "brier_sum_0_to_2": 0.4256,
+        "brier_norm_0_to_1": 0.1419,
+        "neg_log_lik_1pct_floor": 0.6539,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "D_PoliceAssault_273": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.58,
+          0.37,
+          0.05
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.58,
+        "brier_sum_0_to_2": 0.3158,
+        "brier_norm_0_to_1": 0.1053,
+        "neg_log_lik_1pct_floor": 0.5447,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.3,
+          0.62,
+          0.08
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.3,
+        "brier_sum_0_to_2": 0.8808,
+        "brier_norm_0_to_1": 0.2936,
+        "neg_log_lik_1pct_floor": 1.204,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "D_Injury_334": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.78,
+          0.17,
+          0.05
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.78,
+        "brier_sum_0_to_2": 0.0798,
+        "brier_norm_0_to_1": 0.0266,
+        "neg_log_lik_1pct_floor": 0.2485,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.64,
+          0.28,
+          0.08
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.64,
+        "brier_sum_0_to_2": 0.2144,
+        "brier_norm_0_to_1": 0.0715,
+        "neg_log_lik_1pct_floor": 0.4463,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "E_DoorReplacement_Crisi": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.55,
+          0.42,
+          0.03
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.03,
+        "brier_sum_0_to_2": 1.4198,
+        "brier_norm_0_to_1": 0.4733,
+        "neg_log_lik_1pct_floor": 3.5066,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.38,
+          0.57,
+          0.05
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.05,
+        "brier_sum_0_to_2": 1.3718,
+        "brier_norm_0_to_1": 0.4573,
+        "neg_log_lik_1pct_floor": 2.9957,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "E_HotelShutdown_90k": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.92,
+          0.08,
+          0.0
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.0,
+        "brier_sum_0_to_2": 1.8528,
+        "brier_norm_0_to_1": 0.6176,
+        "neg_log_lik_1pct_floor": 4.6052,
+        "zero_prob_violation": 1,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.9,
+          0.1,
+          0.0
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.0,
+        "brier_sum_0_to_2": 1.82,
+        "brier_norm_0_to_1": 0.6067,
+        "neg_log_lik_1pct_floor": 4.6052,
+        "zero_prob_violation": 1,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "E_GlobalOffset_282k": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.82,
+          0.16,
+          0.02
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.02,
+        "brier_sum_0_to_2": 1.6584,
+        "brier_norm_0_to_1": 0.5528,
+        "neg_log_lik_1pct_floor": 3.912,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.72,
+          0.25,
+          0.03
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.03,
+        "brier_sum_0_to_2": 1.5218,
+        "brier_norm_0_to_1": 0.5073,
+        "neg_log_lik_1pct_floor": 3.5066,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "E_WaterLeaks_Sealing": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.85,
+          0.13,
+          0.02
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.02,
+        "brier_sum_0_to_2": 1.6998,
+        "brier_norm_0_to_1": 0.5666,
+        "neg_log_lik_1pct_floor": 3.912,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.78,
+          0.19,
+          0.03
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.03,
+        "brier_sum_0_to_2": 1.5854,
+        "brier_norm_0_to_1": 0.5285,
+        "neg_log_lik_1pct_floor": 3.5066,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "E_Overheads_Internal": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.94,
+          0.06,
+          0.0
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.0,
+        "brier_sum_0_to_2": 1.8872,
+        "brier_norm_0_to_1": 0.6291,
+        "neg_log_lik_1pct_floor": 4.6052,
+        "zero_prob_violation": 1,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.92,
+          0.08,
+          0.0
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.0,
+        "brier_sum_0_to_2": 1.8528,
+        "brier_norm_0_to_1": 0.6176,
+        "neg_log_lik_1pct_floor": 4.6052,
+        "zero_prob_violation": 1,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "F_AggravatedInjury_380_382c": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.18,
+          0.82,
+          0.0
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.18,
+        "brier_sum_0_to_2": 1.3448,
+        "brier_norm_0_to_1": 0.4483,
+        "neg_log_lik_1pct_floor": 1.7148,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.05,
+          0.93,
+          0.02
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.05,
+        "brier_sum_0_to_2": 1.7678,
+        "brier_norm_0_to_1": 0.5893,
+        "neg_log_lik_1pct_floor": 2.9957,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "F_BreachOrder_287b": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.94,
+          0.03,
+          0.03
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.94,
+        "brier_sum_0_to_2": 0.0054,
+        "brier_norm_0_to_1": 0.0018,
+        "neg_log_lik_1pct_floor": 0.0619,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.86,
+          0.06,
+          0.08
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.86,
+        "brier_sum_0_to_2": 0.0296,
+        "brier_norm_0_to_1": 0.0099,
+        "neg_log_lik_1pct_floor": 0.1508,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    }
+  },
+  "subunits_final_summary": {
+    "all": {
+      "n": 17,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.6697,
+        "mean_brier_norm_0_to_1": 0.2233,
+        "mean_nll_1pct_floor": 1.4999,
+        "zero_prob_violations": 2,
+        "top1_hits": "11/17",
+        "top1_pct": 64.7,
+        "top1_tie_credit": "11/17"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.7784,
+        "mean_brier_norm_0_to_1": 0.2595,
+        "mean_nll_1pct_floor": 1.6354,
+        "zero_prob_violations": 2,
+        "top1_hits": "8/17",
+        "top1_pct": 47.1,
+        "top1_tie_credit": "8/17"
+      }
+    },
+    "criminal": {
+      "n": 6,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.3603,
+        "mean_brier_norm_0_to_1": 0.1201,
+        "mean_nll_1pct_floor": 0.555,
+        "zero_prob_violations": 0,
+        "top1_hits": "5/6",
+        "top1_pct": 83.3,
+        "top1_tie_credit": "5/6"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.5456,
+        "mean_brier_norm_0_to_1": 0.1819,
+        "mean_nll_1pct_floor": 0.9339,
+        "zero_prob_violations": 0,
+        "top1_hits": "4/6",
+        "top1_pct": 66.7,
+        "top1_tie_credit": "4/6"
+      }
+    },
+    "civil": {
+      "n": 11,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.8385,
+        "mean_brier_norm_0_to_1": 0.2795,
+        "mean_nll_1pct_floor": 2.0153,
+        "zero_prob_violations": 2,
+        "top1_hits": "6/11",
+        "top1_pct": 54.5,
+        "top1_tie_credit": "6/11"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.9054,
+        "mean_brier_norm_0_to_1": 0.3018,
+        "mean_nll_1pct_floor": 2.018,
+        "zero_prob_violations": 2,
+        "top1_hits": "4/11",
+        "top1_pct": 36.4,
+        "top1_tie_credit": "4/11"
+      }
+    },
+    "batch1": {
+      "n": 8,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.1402,
+        "mean_brier_norm_0_to_1": 0.0467,
+        "mean_nll_1pct_floor": 0.2984,
+        "zero_prob_violations": 0,
+        "top1_hits": "8/8",
+        "top1_pct": 100.0,
+        "top1_tie_credit": "8/8"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.2736,
+        "mean_brier_norm_0_to_1": 0.0912,
+        "mean_nll_1pct_floor": 0.4732,
+        "zero_prob_violations": 0,
+        "top1_hits": "6/8",
+        "top1_pct": 75.0,
+        "top1_tie_credit": "6/8"
+      }
+    },
+    "batch2": {
+      "n": 9,
+      "bench": {
+        "mean_brier_sum_0_to_2": 1.1404,
+        "mean_brier_norm_0_to_1": 0.3802,
+        "mean_nll_1pct_floor": 2.5679,
+        "zero_prob_violations": 2,
+        "top1_hits": "3/9",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "3/9"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 1.2272,
+        "mean_brier_norm_0_to_1": 0.4091,
+        "mean_nll_1pct_floor": 2.6685,
+        "zero_prob_violations": 2,
+        "top1_hits": "2/9",
+        "top1_pct": 22.2,
+        "top1_tie_credit": "2/9"
+      }
+    }
+  },
+  "sensitivity_crisi_partial": {
+    "all": {
+      "n": 17,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.6391,
+        "mean_brier_norm_0_to_1": 0.2131,
+        "mean_nll_1pct_floor": 1.3605,
+        "zero_prob_violations": 2,
+        "top1_hits": "10/17",
+        "top1_pct": 58.8,
+        "top1_tie_credit": "10/17"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.7525,
+        "mean_brier_norm_0_to_1": 0.2509,
+        "mean_nll_1pct_floor": 1.5311,
+        "zero_prob_violations": 2,
+        "top1_hits": "8/17",
+        "top1_pct": 47.1,
+        "top1_tie_credit": "8/17"
+      }
+    },
+    "criminal": {
+      "n": 6,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.4036,
+        "mean_brier_norm_0_to_1": 0.1346,
+        "mean_nll_1pct_floor": 0.6,
+        "zero_prob_violations": 0,
+        "top1_hits": "4/6",
+        "top1_pct": 66.7,
+        "top1_tie_credit": "4/6"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.6456,
+        "mean_brier_norm_0_to_1": 0.2152,
+        "mean_nll_1pct_floor": 1.0441,
+        "zero_prob_violations": 0,
+        "top1_hits": "3/6",
+        "top1_pct": 50.0,
+        "top1_tie_credit": "3/6"
+      }
+    },
+    "civil": {
+      "n": 11,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.7676,
+        "mean_brier_norm_0_to_1": 0.2559,
+        "mean_nll_1pct_floor": 1.7754,
+        "zero_prob_violations": 2,
+        "top1_hits": "6/11",
+        "top1_pct": 54.5,
+        "top1_tie_credit": "6/11"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.8109,
+        "mean_brier_norm_0_to_1": 0.2703,
+        "mean_nll_1pct_floor": 1.7968,
+        "zero_prob_violations": 2,
+        "top1_hits": "5/11",
+        "top1_pct": 45.5,
+        "top1_tie_credit": "5/11"
+      }
+    },
+    "batch1": {
+      "n": 8,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.1727,
+        "mean_brier_norm_0_to_1": 0.0576,
+        "mean_nll_1pct_floor": 0.3321,
+        "zero_prob_violations": 0,
+        "top1_hits": "7/8",
+        "top1_pct": 87.5,
+        "top1_tie_credit": "7/8"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.3486,
+        "mean_brier_norm_0_to_1": 0.1162,
+        "mean_nll_1pct_floor": 0.5559,
+        "zero_prob_violations": 0,
+        "top1_hits": "5/8",
+        "top1_pct": 62.5,
+        "top1_tie_credit": "5/8"
+      }
+    },
+    "batch2": {
+      "n": 9,
+      "bench": {
+        "mean_brier_sum_0_to_2": 1.0538,
+        "mean_brier_norm_0_to_1": 0.3513,
+        "mean_nll_1pct_floor": 2.2746,
+        "zero_prob_violations": 2,
+        "top1_hits": "3/9",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "3/9"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 1.1116,
+        "mean_brier_norm_0_to_1": 0.3706,
+        "mean_nll_1pct_floor": 2.3981,
+        "zero_prob_violations": 2,
+        "top1_hits": "3/9",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "3/9"
+      }
+    }
+  },
+  "cases_3way_trial_detail": {
+    "Case_A_Overall": {
+      "domain": "criminal",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.48,
+          0.39,
+          0.13
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.39,
+        "brier_sum_0_to_2": 0.6194,
+        "brier_norm_0_to_1": 0.2065,
+        "neg_log_lik_1pct_floor": 0.9416,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.46,
+          0.28,
+          0.26
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.28,
+        "brier_sum_0_to_2": 0.7976,
+        "brier_norm_0_to_1": 0.2659,
+        "neg_log_lik_1pct_floor": 1.273,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "Case_B_Overall": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.62,
+          0.35,
+          0.03
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.62,
+        "brier_sum_0_to_2": 0.2678,
+        "brier_norm_0_to_1": 0.0893,
+        "neg_log_lik_1pct_floor": 0.478,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.37,
+          0.58,
+          0.05
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.37,
+        "brier_sum_0_to_2": 0.7358,
+        "brier_norm_0_to_1": 0.2453,
+        "neg_log_lik_1pct_floor": 0.9943,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "Case_C_Overall": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.77,
+          0.22,
+          0.01
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.77,
+        "brier_sum_0_to_2": 0.1014,
+        "brier_norm_0_to_1": 0.0338,
+        "neg_log_lik_1pct_floor": 0.2614,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.5,
+          0.47,
+          0.03
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.5,
+        "brier_sum_0_to_2": 0.4718,
+        "brier_norm_0_to_1": 0.1573,
+        "neg_log_lik_1pct_floor": 0.6931,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "Case_D_Overall": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.6,
+          0.25,
+          0.15
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.25,
+        "brier_sum_0_to_2": 0.945,
+        "brier_norm_0_to_1": 0.315,
+        "neg_log_lik_1pct_floor": 1.3863,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.62,
+          0.1,
+          0.28
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.1,
+        "brier_sum_0_to_2": 1.2728,
+        "brier_norm_0_to_1": 0.4243,
+        "neg_log_lik_1pct_floor": 2.3026,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "Case_E_Overall": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.52,
+          0.46,
+          0.02
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.02,
+        "brier_sum_0_to_2": 1.4424,
+        "brier_norm_0_to_1": 0.4808,
+        "neg_log_lik_1pct_floor": 3.912,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.35,
+          0.61,
+          0.04
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.04,
+        "brier_sum_0_to_2": 1.4162,
+        "brier_norm_0_to_1": 0.4721,
+        "neg_log_lik_1pct_floor": 3.2189,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "Case_F_Overall": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.85,
+          0.12,
+          0.03
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.12,
+        "brier_sum_0_to_2": 1.4978,
+        "brier_norm_0_to_1": 0.4993,
+        "neg_log_lik_1pct_floor": 2.1203,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.89,
+          0.04,
+          0.07
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.04,
+        "brier_sum_0_to_2": 1.7186,
+        "brier_norm_0_to_1": 0.5729,
+        "neg_log_lik_1pct_floor": 3.2189,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    }
+  },
+  "cases_3way_trial_summary": {
+    "all": {
+      "n": 6,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.8123,
+        "mean_brier_norm_0_to_1": 0.2708,
+        "mean_nll_1pct_floor": 1.5166,
+        "zero_prob_violations": 0,
+        "top1_hits": "2/6",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "2/6"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 1.0688,
+        "mean_brier_norm_0_to_1": 0.3563,
+        "mean_nll_1pct_floor": 1.9501,
+        "zero_prob_violations": 0,
+        "top1_hits": "1/6",
+        "top1_pct": 16.7,
+        "top1_tie_credit": "1/6"
+      }
+    },
+    "criminal": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 1.0207,
+        "mean_brier_norm_0_to_1": 0.3403,
+        "mean_nll_1pct_floor": 1.4827,
+        "zero_prob_violations": 0,
+        "top1_hits": "0/3",
+        "top1_pct": 0.0,
+        "top1_tie_credit": "0/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 1.263,
+        "mean_brier_norm_0_to_1": 0.421,
+        "mean_nll_1pct_floor": 2.2648,
+        "zero_prob_violations": 0,
+        "top1_hits": "0/3",
+        "top1_pct": 0.0,
+        "top1_tie_credit": "0/3"
+      }
+    },
+    "civil": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.6039,
+        "mean_brier_norm_0_to_1": 0.2013,
+        "mean_nll_1pct_floor": 1.5505,
+        "zero_prob_violations": 0,
+        "top1_hits": "2/3",
+        "top1_pct": 66.7,
+        "top1_tie_credit": "2/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.8746,
+        "mean_brier_norm_0_to_1": 0.2916,
+        "mean_nll_1pct_floor": 1.6354,
+        "zero_prob_violations": 0,
+        "top1_hits": "1/3",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "1/3"
+      }
+    },
+    "batch1": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.3295,
+        "mean_brier_norm_0_to_1": 0.1099,
+        "mean_nll_1pct_floor": 0.5603,
+        "zero_prob_violations": 0,
+        "top1_hits": "2/3",
+        "top1_pct": 66.7,
+        "top1_tie_credit": "2/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.6684,
+        "mean_brier_norm_0_to_1": 0.2228,
+        "mean_nll_1pct_floor": 0.9868,
+        "zero_prob_violations": 0,
+        "top1_hits": "1/3",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "1/3"
+      }
+    },
+    "batch2": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 1.2951,
+        "mean_brier_norm_0_to_1": 0.4317,
+        "mean_nll_1pct_floor": 2.4729,
+        "zero_prob_violations": 0,
+        "top1_hits": "0/3",
+        "top1_pct": 0.0,
+        "top1_tie_credit": "0/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 1.4692,
+        "mean_brier_norm_0_to_1": 0.4898,
+        "mean_nll_1pct_floor": 2.9135,
+        "zero_prob_violations": 0,
+        "top1_hits": "0/3",
+        "top1_pct": 0.0,
+        "top1_tie_credit": "0/3"
+      }
+    }
+  },
+  "cases_3way_final_detail": {
+    "Case_A_Overall": {
+      "domain": "criminal",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.48,
+          0.39,
+          0.13
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.48,
+        "brier_sum_0_to_2": 0.4394,
+        "brier_norm_0_to_1": 0.1465,
+        "neg_log_lik_1pct_floor": 0.734,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.46,
+          0.28,
+          0.26
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.46,
+        "brier_sum_0_to_2": 0.4376,
+        "brier_norm_0_to_1": 0.1459,
+        "neg_log_lik_1pct_floor": 0.7765,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "Case_B_Overall": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.62,
+          0.35,
+          0.03
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.62,
+        "brier_sum_0_to_2": 0.2678,
+        "brier_norm_0_to_1": 0.0893,
+        "neg_log_lik_1pct_floor": 0.478,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.37,
+          0.58,
+          0.05
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.37,
+        "brier_sum_0_to_2": 0.7358,
+        "brier_norm_0_to_1": 0.2453,
+        "neg_log_lik_1pct_floor": 0.9943,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "Case_C_Overall": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.77,
+          0.22,
+          0.01
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.77,
+        "brier_sum_0_to_2": 0.1014,
+        "brier_norm_0_to_1": 0.0338,
+        "neg_log_lik_1pct_floor": 0.2614,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.5,
+          0.47,
+          0.03
+        ],
+        "actual": [
+          1,
+          0,
+          0
+        ],
+        "p_actual": 0.5,
+        "brier_sum_0_to_2": 0.4718,
+        "brier_norm_0_to_1": 0.1573,
+        "neg_log_lik_1pct_floor": 0.6931,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "Case_D_Overall": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.6,
+          0.25,
+          0.15
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.25,
+        "brier_sum_0_to_2": 0.945,
+        "brier_norm_0_to_1": 0.315,
+        "neg_log_lik_1pct_floor": 1.3863,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.62,
+          0.1,
+          0.28
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.1,
+        "brier_sum_0_to_2": 1.2728,
+        "brier_norm_0_to_1": 0.4243,
+        "neg_log_lik_1pct_floor": 2.3026,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "Case_E_Overall": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.52,
+          0.46,
+          0.02
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.02,
+        "brier_sum_0_to_2": 1.4424,
+        "brier_norm_0_to_1": 0.4808,
+        "neg_log_lik_1pct_floor": 3.912,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.35,
+          0.61,
+          0.04
+        ],
+        "actual": [
+          0,
+          0,
+          1
+        ],
+        "p_actual": 0.04,
+        "brier_sum_0_to_2": 1.4162,
+        "brier_norm_0_to_1": 0.4721,
+        "neg_log_lik_1pct_floor": 3.2189,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "Case_F_Overall": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.85,
+          0.12,
+          0.03
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.12,
+        "brier_sum_0_to_2": 1.4978,
+        "brier_norm_0_to_1": 0.4993,
+        "neg_log_lik_1pct_floor": 2.1203,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.89,
+          0.04,
+          0.07
+        ],
+        "actual": [
+          0,
+          1,
+          0
+        ],
+        "p_actual": 0.04,
+        "brier_sum_0_to_2": 1.7186,
+        "brier_norm_0_to_1": 0.5729,
+        "neg_log_lik_1pct_floor": 3.2189,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    }
+  },
+  "cases_3way_final_summary": {
+    "all": {
+      "n": 6,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.7823,
+        "mean_brier_norm_0_to_1": 0.2608,
+        "mean_nll_1pct_floor": 1.482,
+        "zero_prob_violations": 0,
+        "top1_hits": "3/6",
+        "top1_pct": 50.0,
+        "top1_tie_credit": "3/6"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 1.0088,
+        "mean_brier_norm_0_to_1": 0.3363,
+        "mean_nll_1pct_floor": 1.8674,
+        "zero_prob_violations": 0,
+        "top1_hits": "2/6",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "2/6"
+      }
+    },
+    "criminal": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.9607,
+        "mean_brier_norm_0_to_1": 0.3203,
+        "mean_nll_1pct_floor": 1.4135,
+        "zero_prob_violations": 0,
+        "top1_hits": "1/3",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "1/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 1.143,
+        "mean_brier_norm_0_to_1": 0.381,
+        "mean_nll_1pct_floor": 2.0993,
+        "zero_prob_violations": 0,
+        "top1_hits": "1/3",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "1/3"
+      }
+    },
+    "civil": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.6039,
+        "mean_brier_norm_0_to_1": 0.2013,
+        "mean_nll_1pct_floor": 1.5505,
+        "zero_prob_violations": 0,
+        "top1_hits": "2/3",
+        "top1_pct": 66.7,
+        "top1_tie_credit": "2/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.8746,
+        "mean_brier_norm_0_to_1": 0.2916,
+        "mean_nll_1pct_floor": 1.6354,
+        "zero_prob_violations": 0,
+        "top1_hits": "1/3",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "1/3"
+      }
+    },
+    "batch1": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.2695,
+        "mean_brier_norm_0_to_1": 0.0899,
+        "mean_nll_1pct_floor": 0.4911,
+        "zero_prob_violations": 0,
+        "top1_hits": "3/3",
+        "top1_pct": 100.0,
+        "top1_tie_credit": "3/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.5484,
+        "mean_brier_norm_0_to_1": 0.1828,
+        "mean_nll_1pct_floor": 0.8213,
+        "zero_prob_violations": 0,
+        "top1_hits": "2/3",
+        "top1_pct": 66.7,
+        "top1_tie_credit": "2/3"
+      }
+    },
+    "batch2": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 1.2951,
+        "mean_brier_norm_0_to_1": 0.4317,
+        "mean_nll_1pct_floor": 2.4729,
+        "zero_prob_violations": 0,
+        "top1_hits": "0/3",
+        "top1_pct": 0.0,
+        "top1_tie_credit": "0/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 1.4692,
+        "mean_brier_norm_0_to_1": 0.4898,
+        "mean_nll_1pct_floor": 2.9135,
+        "zero_prob_violations": 0,
+        "top1_hits": "0/3",
+        "top1_pct": 0.0,
+        "top1_tie_credit": "0/3"
+      }
+    }
+  },
+  "cases_binary_trial_detail": {
+    "Case_A_Binary": {
+      "domain": "criminal",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.87,
+          0.13
+        ],
+        "actual": [
+          1,
+          0
+        ],
+        "p_actual": 0.87,
+        "brier_sum_0_to_2": 0.0338,
+        "brier_norm_0_to_1": 0.0169,
+        "neg_log_lik_1pct_floor": 0.1393,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.74,
+          0.26
+        ],
+        "actual": [
+          1,
+          0
+        ],
+        "p_actual": 0.74,
+        "brier_sum_0_to_2": 0.1352,
+        "brier_norm_0_to_1": 0.0676,
+        "neg_log_lik_1pct_floor": 0.3011,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "Case_B_Binary": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.38,
+          0.62
+        ],
+        "actual": [
+          0,
+          1
+        ],
+        "p_actual": 0.62,
+        "brier_sum_0_to_2": 0.2888,
+        "brier_norm_0_to_1": 0.1444,
+        "neg_log_lik_1pct_floor": 0.478,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.63,
+          0.37
+        ],
+        "actual": [
+          0,
+          1
+        ],
+        "p_actual": 0.37,
+        "brier_sum_0_to_2": 0.7938,
+        "brier_norm_0_to_1": 0.3969,
+        "neg_log_lik_1pct_floor": 0.9943,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      }
+    },
+    "Case_C_Binary": {
+      "domain": "civil",
+      "batch": 1,
+      "bench": {
+        "probs": [
+          0.23,
+          0.77
+        ],
+        "actual": [
+          0,
+          1
+        ],
+        "p_actual": 0.77,
+        "brier_sum_0_to_2": 0.1058,
+        "brier_norm_0_to_1": 0.0529,
+        "neg_log_lik_1pct_floor": 0.2614,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.5,
+          0.5
+        ],
+        "actual": [
+          0,
+          1
+        ],
+        "p_actual": 0.5,
+        "brier_sum_0_to_2": 0.5,
+        "brier_norm_0_to_1": 0.25,
+        "neg_log_lik_1pct_floor": 0.6931,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.5
+      }
+    },
+    "Case_D_Binary": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.85,
+          0.15
+        ],
+        "actual": [
+          1,
+          0
+        ],
+        "p_actual": 0.85,
+        "brier_sum_0_to_2": 0.045,
+        "brier_norm_0_to_1": 0.0225,
+        "neg_log_lik_1pct_floor": 0.1625,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.72,
+          0.28
+        ],
+        "actual": [
+          1,
+          0
+        ],
+        "p_actual": 0.72,
+        "brier_sum_0_to_2": 0.1568,
+        "brier_norm_0_to_1": 0.0784,
+        "neg_log_lik_1pct_floor": 0.3285,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "Case_E_Binary": {
+      "domain": "civil",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.48,
+          0.52
+        ],
+        "actual": [
+          1,
+          0
+        ],
+        "p_actual": 0.48,
+        "brier_sum_0_to_2": 0.5408,
+        "brier_norm_0_to_1": 0.2704,
+        "neg_log_lik_1pct_floor": 0.734,
+        "zero_prob_violation": 0,
+        "top1_hit": 0,
+        "top1_tie_credit": 0.0
+      },
+      "objective": {
+        "probs": [
+          0.65,
+          0.35
+        ],
+        "actual": [
+          1,
+          0
+        ],
+        "p_actual": 0.65,
+        "brier_sum_0_to_2": 0.245,
+        "brier_norm_0_to_1": 0.1225,
+        "neg_log_lik_1pct_floor": 0.4308,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    },
+    "Case_F_Binary": {
+      "domain": "criminal",
+      "batch": 2,
+      "bench": {
+        "probs": [
+          0.97,
+          0.03
+        ],
+        "actual": [
+          1,
+          0
+        ],
+        "p_actual": 0.97,
+        "brier_sum_0_to_2": 0.0018,
+        "brier_norm_0_to_1": 0.0009,
+        "neg_log_lik_1pct_floor": 0.0305,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      },
+      "objective": {
+        "probs": [
+          0.93,
+          0.07
+        ],
+        "actual": [
+          1,
+          0
+        ],
+        "p_actual": 0.93,
+        "brier_sum_0_to_2": 0.0098,
+        "brier_norm_0_to_1": 0.0049,
+        "neg_log_lik_1pct_floor": 0.0726,
+        "zero_prob_violation": 0,
+        "top1_hit": 1,
+        "top1_tie_credit": 1.0
+      }
+    }
+  },
+  "cases_binary_trial_summary": {
+    "all": {
+      "n": 6,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.1693,
+        "mean_brier_norm_0_to_1": 0.0847,
+        "mean_nll_1pct_floor": 0.3009,
+        "zero_prob_violations": 0,
+        "top1_hits": "5/6",
+        "top1_pct": 83.3,
+        "top1_tie_credit": "5/6"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.3068,
+        "mean_brier_norm_0_to_1": 0.1534,
+        "mean_nll_1pct_floor": 0.4701,
+        "zero_prob_violations": 0,
+        "top1_hits": "4/6",
+        "top1_pct": 66.7,
+        "top1_tie_credit": "4.5/6"
+      }
+    },
+    "criminal": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.0269,
+        "mean_brier_norm_0_to_1": 0.0134,
+        "mean_nll_1pct_floor": 0.1108,
+        "zero_prob_violations": 0,
+        "top1_hits": "3/3",
+        "top1_pct": 100.0,
+        "top1_tie_credit": "3/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.1006,
+        "mean_brier_norm_0_to_1": 0.0503,
+        "mean_nll_1pct_floor": 0.2341,
+        "zero_prob_violations": 0,
+        "top1_hits": "3/3",
+        "top1_pct": 100.0,
+        "top1_tie_credit": "3/3"
+      }
+    },
+    "civil": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.3118,
+        "mean_brier_norm_0_to_1": 0.1559,
+        "mean_nll_1pct_floor": 0.4911,
+        "zero_prob_violations": 0,
+        "top1_hits": "2/3",
+        "top1_pct": 66.7,
+        "top1_tie_credit": "2/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.5129,
+        "mean_brier_norm_0_to_1": 0.2565,
+        "mean_nll_1pct_floor": 0.7061,
+        "zero_prob_violations": 0,
+        "top1_hits": "1/3",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "1.5/3"
+      }
+    },
+    "batch1": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.1428,
+        "mean_brier_norm_0_to_1": 0.0714,
+        "mean_nll_1pct_floor": 0.2929,
+        "zero_prob_violations": 0,
+        "top1_hits": "3/3",
+        "top1_pct": 100.0,
+        "top1_tie_credit": "3/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.4763,
+        "mean_brier_norm_0_to_1": 0.2382,
+        "mean_nll_1pct_floor": 0.6628,
+        "zero_prob_violations": 0,
+        "top1_hits": "1/3",
+        "top1_pct": 33.3,
+        "top1_tie_credit": "1.5/3"
+      }
+    },
+    "batch2": {
+      "n": 3,
+      "bench": {
+        "mean_brier_sum_0_to_2": 0.1959,
+        "mean_brier_norm_0_to_1": 0.0979,
+        "mean_nll_1pct_floor": 0.309,
+        "zero_prob_violations": 0,
+        "top1_hits": "2/3",
+        "top1_pct": 66.7,
+        "top1_tie_credit": "2/3"
+      },
+      "objective": {
+        "mean_brier_sum_0_to_2": 0.1372,
+        "mean_brier_norm_0_to_1": 0.0686,
+        "mean_nll_1pct_floor": 0.2773,
+        "zero_prob_violations": 0,
+        "top1_hits": "3/3",
+        "top1_pct": 100.0,
+        "top1_tie_credit": "3/3"
+      }
+    }
+  },
+  "excluded_uncharged_or_lesser_subunits": {
+    "D_Drugs": {
+      "bench_probs": [
+        0.2,
+        0.75,
+        0.05
+      ],
+      "objective_probs": [
+        0.12,
+        0.8,
+        0.08
+      ],
+      "reason": "Omitted by the prosecution in the 22.03.2022 amended indictment; blind models correctly predicted 75% / 80% non-conviction."
+    },
+    "D_Obstruction_275": {
+      "bench_probs": [
+        0.55,
+        0.4,
+        0.05
+      ],
+      "objective_probs": [
+        0.32,
+        0.6,
+        0.08
+      ],
+      "reason": "Not charged separately in amended indictment; factual obstruction merged into assaulting officer (273) conviction."
+    },
+    "F_SimpleSpousalAssault_379_382b": {
+      "bench_probs": [
+        0.84,
+        0.12,
+        0.04
+      ],
+      "objective_probs": [
+        0.72,
+        0.18,
+        0.1
+      ],
+      "reason": "Evaluated as a lesser-included alternative (sec. 184); court convicted of aggravated spousal assault causing injury (380+382(c))."
+    },
+    "F_Obstruction_244": {
+      "bench_probs": [
+        0.1,
+        0.88,
+        0.02
+      ],
+      "objective_probs": [
+        0.05,
+        0.92,
+        0.03
+      ],
+      "reason": "Uncharged potential count deduced from trial cross-examination; blind models predicted 88% / 92% acquittal."
+    }
+  },
+  "extra_ketev_and_sentencing": {
+    "Case_A_ketev": {
+      "bench_convict_kept": 0.88,
+      "obj_convict_kept": 0.82,
+      "trial": 1,
+      "remand": 0
+    },
+    "Case_D_ketev": {
+      "bench_convict_kept": 0.96,
+      "obj_convict_kept": 0.9,
+      "trial": 1,
+      "appeal": 1
+    },
+    "Case_F_ketev": {
+      "bench_convict_kept": 0.97,
+      "obj_convict_kept": 0.92,
+      "trial": 1,
+      "appeal": 1
+    }
+  }
+}

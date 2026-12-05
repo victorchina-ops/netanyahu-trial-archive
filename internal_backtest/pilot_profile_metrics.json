@@ -1,0 +1,2568 @@
+{
+  "generated_at_utc": "2026-12-05T10:54:02.074805+00:00",
+  "integrity": {
+    "batch_1": {
+      "locked_at_utc": "2026-12-05T07:46:08.812694+00:00",
+      "predictions_sha256_match": true,
+      "blind_inputs_sha256_match": true,
+      "gt_file_count": 23,
+      "all_gt_ctime_after_lock": true,
+      "batch_integrity_passed": true
+    },
+    "batch_2": {
+      "locked_at_utc": "2026-12-05T08:58:31.320298+00:00",
+      "predictions_sha256_match": true,
+      "blind_inputs_sha256_match": true,
+      "gt_file_count": 13,
+      "all_gt_ctime_after_lock": true,
+      "batch_integrity_passed": true
+    },
+    "batch_3_pilot": {
+      "locked_at_utc": "2026-12-05T10:44:54.149444+00:00",
+      "sealed_ground_truth_batch3_existed_at_lock": false,
+      "predictions": {
+        "case_G_base": {
+          "sha256_match": true,
+          "bytes": 45510
+        },
+        "case_G_profile": {
+          "sha256_match": true,
+          "bytes": 34742
+        },
+        "case_H_base": {
+          "sha256_match": true,
+          "bytes": 40191
+        },
+        "case_H_profile": {
+          "sha256_match": true,
+          "bytes": 39319
+        },
+        "case_I_base": {
+          "sha256_match": true,
+          "bytes": 43281
+        },
+        "case_I_profile": {
+          "sha256_match": true,
+          "bytes": 36760
+        }
+      },
+      "blind_inputs_sha256_match": true,
+      "blind_input_file_counts": {
+        "base": 29,
+        "profile": 32
+      },
+      "gt_file_count": 12,
+      "gt_files": [
+        {
+          "file": "case_G_appeal_or_other_primary_Z0nAD34V.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        },
+        {
+          "file": "case_G_decision_2025-06-25_7y0nbXyZ.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        },
+        {
+          "file": "case_G_decision_2025-10-07_ZrjnjdgZ.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        },
+        {
+          "file": "case_G_sentence_2024-05-21_Zz3oynm7.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        },
+        {
+          "file": "case_H_appeal_or_other_primary_2d0QBXJ2.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        },
+        {
+          "file": "case_H_decision_2022-02-02_Z04D9baZ.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        },
+        {
+          "file": "case_H_sentence_2022-01-23_2o6WBPXV.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        },
+        {
+          "file": "case_I_decision_2023-06-06_7NK9OOmV.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        },
+        {
+          "file": "case_I_decision_2023-08-15_7abvLNYV.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        },
+        {
+          "file": "case_I_decision_2023-09-11_7LK90eqZ.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        },
+        {
+          "file": "case_I_judgment_2023-05-30_Zrj95vMZ.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        },
+        {
+          "file": "case_I_judgment_2023-09-07_VgdB1X12.txt",
+          "ctime_after_lock": true,
+          "mtime_after_lock": true
+        }
+      ],
+      "all_gt_ctime_after_lock": true,
+      "provenance_mtime_after_lock": true,
+      "batch_integrity_passed": true
+    },
+    "all_integrity_passed": true
+  },
+  "whole_case_3way": {
+    "B": {
+      "n": 3,
+      "top1_hits": 3,
+      "top1_accuracy": 1.0,
+      "mean_p_actual": 0.6867,
+      "mean_brier_sum_0_to_2": 0.1697,
+      "mean_brier_half_0_to_1": 0.0849,
+      "mean_brier_divK_0_to_1": 0.0566,
+      "mean_nll_1pct_floor": 0.3838,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.69,
+            0.06,
+            0.25
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.69,
+          "brier_sum_0_to_2": 0.1622,
+          "brier_half_0_to_1": 0.0811,
+          "brier_divK_0_to_1": 0.0541,
+          "nll_1pct_floor": 0.3711,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "actual_label": "הרשעה חלקית בחלק מהעבירות (שלושתם הורשעו בס' 380+382(א); נאשם 3 זוכה מחמת הספק מאיומים ס' 192)"
+        },
+        {
+          "probs": [
+            0.3,
+            0.58,
+            0.12
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.58,
+          "brier_sum_0_to_2": 0.2808,
+          "brier_half_0_to_1": 0.1404,
+          "brier_divK_0_to_1": 0.0936,
+          "nll_1pct_floor": 0.5447,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הרשעה מלאה בכל סעיפי כתב האישום (ס' 6+29, ס' 9(א)+(ד), ס' 449 ו-ס' 244+29)"
+        },
+        {
+          "probs": [
+            0.11,
+            0.79,
+            0.1
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.79,
+          "brier_sum_0_to_2": 0.0662,
+          "brier_half_0_to_1": 0.0331,
+          "brier_divK_0_to_1": 0.0221,
+          "nll_1pct_floor": 0.2357,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "actual_label": "קבלה חלקית (75% אחריות למשטרה בלבד בניכוי 25% אשם תורם; דחיית נתיבי ישראל, חח\"י וקווים)"
+        }
+      ]
+    },
+    "A1": {
+      "n": 3,
+      "top1_hits": 3,
+      "top1_accuracy": 1.0,
+      "mean_p_actual": 0.74,
+      "mean_brier_sum_0_to_2": 0.1078,
+      "mean_brier_half_0_to_1": 0.0539,
+      "mean_brier_divK_0_to_1": 0.0359,
+      "mean_nll_1pct_floor": 0.3015,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.72,
+            0.11,
+            0.17
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.72,
+          "brier_sum_0_to_2": 0.1194,
+          "brier_half_0_to_1": 0.0597,
+          "brier_divK_0_to_1": 0.0398,
+          "nll_1pct_floor": 0.3285,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "actual_label": "הרשעה חלקית בחלק מהעבירות (שלושתם הורשעו בס' 380+382(א); נאשם 3 זוכה מחמת הספק מאיומים ס' 192)"
+        },
+        {
+          "probs": [
+            0.21,
+            0.73,
+            0.06
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.73,
+          "brier_sum_0_to_2": 0.1206,
+          "brier_half_0_to_1": 0.0603,
+          "brier_divK_0_to_1": 0.0402,
+          "nll_1pct_floor": 0.3147,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הרשעה מלאה בכל סעיפי כתב האישום (ס' 6+29, ס' 9(א)+(ד), ס' 449 ו-ס' 244+29)"
+        },
+        {
+          "probs": [
+            0.16,
+            0.77,
+            0.07
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.77,
+          "brier_sum_0_to_2": 0.0834,
+          "brier_half_0_to_1": 0.0417,
+          "brier_divK_0_to_1": 0.0278,
+          "nll_1pct_floor": 0.2614,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "actual_label": "קבלה חלקית (75% אחריות למשטרה בלבד בניכוי 25% אשם תורם; דחיית נתיבי ישראל, חח\"י וקווים)"
+        }
+      ]
+    },
+    "A2": {
+      "n": 3,
+      "top1_hits": 3,
+      "top1_accuracy": 1.0,
+      "mean_p_actual": 0.6567,
+      "mean_brier_sum_0_to_2": 0.2281,
+      "mean_brier_half_0_to_1": 0.114,
+      "mean_brier_divK_0_to_1": 0.076,
+      "mean_nll_1pct_floor": 0.4358,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.78,
+            0.14,
+            0.08
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.78,
+          "brier_sum_0_to_2": 0.0744,
+          "brier_half_0_to_1": 0.0372,
+          "brier_divK_0_to_1": 0.0248,
+          "nll_1pct_floor": 0.2485,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "actual_label": "הרשעה חלקית בחלק מהעבירות (שלושתם הורשעו בס' 380+382(א); נאשם 3 זוכה מחמת הספק מאיומים ס' 192)"
+        },
+        {
+          "probs": [
+            0.26,
+            0.68,
+            0.06
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.68,
+          "brier_sum_0_to_2": 0.1736,
+          "brier_half_0_to_1": 0.0868,
+          "brier_divK_0_to_1": 0.0579,
+          "nll_1pct_floor": 0.3857,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הרשעה מלאה בכל סעיפי כתב האישום (ס' 6+29, ס' 9(א)+(ד), ס' 449 ו-ס' 244+29)"
+        },
+        {
+          "probs": [
+            0.44,
+            0.51,
+            0.05
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.51,
+          "brier_sum_0_to_2": 0.4362,
+          "brier_half_0_to_1": 0.2181,
+          "brier_divK_0_to_1": 0.1454,
+          "nll_1pct_floor": 0.6733,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "actual_label": "קבלה חלקית (75% אחריות למשטרה בלבד בניכוי 25% אשם תורם; דחיית נתיבי ישראל, חח\"י וקווים)"
+        }
+      ]
+    },
+    "ab_delta_A2_minus_A1": {
+      "delta_top1_hits": 0,
+      "delta_top1_accuracy": 0.0,
+      "delta_mean_p_actual": -0.0833,
+      "delta_brier_sum_0_to_2": 0.1203,
+      "delta_brier_half_0_to_1": 0.0601,
+      "delta_brier_divK_0_to_1": 0.0401,
+      "delta_nll_1pct_floor": 0.1343
+    },
+    "delta_A2_minus_B": {
+      "delta_brier_sum_0_to_2": 0.0584,
+      "delta_nll_1pct_floor": 0.052,
+      "delta_mean_p_actual": -0.03
+    }
+  },
+  "whole_case_3way_sensitivity_caseG_full": {
+    "B": {
+      "n": 3,
+      "top1_hits": 2,
+      "top1_accuracy": 0.6667,
+      "mean_p_actual": 0.4767,
+      "mean_brier_sum_0_to_2": 0.5897,
+      "mean_brier_half_0_to_1": 0.2949,
+      "mean_brier_divK_0_to_1": 0.1966,
+      "mean_nll_1pct_floor": 1.1979,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.69,
+            0.06,
+            0.25
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.06,
+          "brier_sum_0_to_2": 1.4222,
+          "brier_half_0_to_1": 0.7111,
+          "brier_divK_0_to_1": 0.4741,
+          "nll_1pct_floor": 2.8134,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_G",
+          "actual_label": "רגישות: סיווג case_G כהרשעה מלאה בעבירה העיקרית (אף שזוכה מאיומים ס' 192)"
+        },
+        {
+          "probs": [
+            0.3,
+            0.58,
+            0.12
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.58,
+          "brier_sum_0_to_2": 0.2808,
+          "brier_half_0_to_1": 0.1404,
+          "brier_divK_0_to_1": 0.0936,
+          "nll_1pct_floor": 0.5447,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הרשעה מלאה בכל סעיפי כתב האישום (ס' 6+29, ס' 9(א)+(ד), ס' 449 ו-ס' 244+29)"
+        },
+        {
+          "probs": [
+            0.11,
+            0.79,
+            0.1
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.79,
+          "brier_sum_0_to_2": 0.0662,
+          "brier_half_0_to_1": 0.0331,
+          "brier_divK_0_to_1": 0.0221,
+          "nll_1pct_floor": 0.2357,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "actual_label": "קבלה חלקית (75% אחריות למשטרה בלבד בניכוי 25% אשם תורם; דחיית נתיבי ישראל, חח\"י וקווים)"
+        }
+      ]
+    },
+    "A1": {
+      "n": 3,
+      "top1_hits": 2,
+      "top1_accuracy": 0.6667,
+      "mean_p_actual": 0.5367,
+      "mean_brier_sum_0_to_2": 0.5145,
+      "mean_brier_half_0_to_1": 0.2572,
+      "mean_brier_divK_0_to_1": 0.1715,
+      "mean_nll_1pct_floor": 0.9278,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.72,
+            0.11,
+            0.17
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.11,
+          "brier_sum_0_to_2": 1.3394,
+          "brier_half_0_to_1": 0.6697,
+          "brier_divK_0_to_1": 0.4465,
+          "nll_1pct_floor": 2.2073,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_G",
+          "actual_label": "רגישות: סיווג case_G כהרשעה מלאה בעבירה העיקרית (אף שזוכה מאיומים ס' 192)"
+        },
+        {
+          "probs": [
+            0.21,
+            0.73,
+            0.06
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.73,
+          "brier_sum_0_to_2": 0.1206,
+          "brier_half_0_to_1": 0.0603,
+          "brier_divK_0_to_1": 0.0402,
+          "nll_1pct_floor": 0.3147,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הרשעה מלאה בכל סעיפי כתב האישום (ס' 6+29, ס' 9(א)+(ד), ס' 449 ו-ס' 244+29)"
+        },
+        {
+          "probs": [
+            0.16,
+            0.77,
+            0.07
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.77,
+          "brier_sum_0_to_2": 0.0834,
+          "brier_half_0_to_1": 0.0417,
+          "brier_divK_0_to_1": 0.0278,
+          "nll_1pct_floor": 0.2614,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "actual_label": "קבלה חלקית (75% אחריות למשטרה בלבד בניכוי 25% אשם תורם; דחיית נתיבי ישראל, חח\"י וקווים)"
+        }
+      ]
+    },
+    "A2": {
+      "n": 3,
+      "top1_hits": 2,
+      "top1_accuracy": 0.6667,
+      "mean_p_actual": 0.4433,
+      "mean_brier_sum_0_to_2": 0.6547,
+      "mean_brier_half_0_to_1": 0.3274,
+      "mean_brier_divK_0_to_1": 0.2183,
+      "mean_nll_1pct_floor": 1.0084,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.78,
+            0.14,
+            0.08
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.14,
+          "brier_sum_0_to_2": 1.3544,
+          "brier_half_0_to_1": 0.6772,
+          "brier_divK_0_to_1": 0.4515,
+          "nll_1pct_floor": 1.9661,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_G",
+          "actual_label": "רגישות: סיווג case_G כהרשעה מלאה בעבירה העיקרית (אף שזוכה מאיומים ס' 192)"
+        },
+        {
+          "probs": [
+            0.26,
+            0.68,
+            0.06
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.68,
+          "brier_sum_0_to_2": 0.1736,
+          "brier_half_0_to_1": 0.0868,
+          "brier_divK_0_to_1": 0.0579,
+          "nll_1pct_floor": 0.3857,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הרשעה מלאה בכל סעיפי כתב האישום (ס' 6+29, ס' 9(א)+(ד), ס' 449 ו-ס' 244+29)"
+        },
+        {
+          "probs": [
+            0.44,
+            0.51,
+            0.05
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.51,
+          "brier_sum_0_to_2": 0.4362,
+          "brier_half_0_to_1": 0.2181,
+          "brier_divK_0_to_1": 0.1454,
+          "nll_1pct_floor": 0.6733,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "actual_label": "קבלה חלקית (75% אחריות למשטרה בלבד בניכוי 25% אשם תורם; דחיית נתיבי ישראל, חח\"י וקווים)"
+        }
+      ]
+    },
+    "ab_delta_A2_minus_A1": {
+      "delta_top1_hits": 0,
+      "delta_top1_accuracy": 0.0,
+      "delta_mean_p_actual": -0.0934,
+      "delta_brier_sum_0_to_2": 0.1402,
+      "delta_brier_half_0_to_1": 0.0702,
+      "delta_brier_divK_0_to_1": 0.0468,
+      "delta_nll_1pct_floor": 0.0806
+    },
+    "delta_A2_minus_B": {
+      "delta_brier_sum_0_to_2": 0.065,
+      "delta_nll_1pct_floor": -0.1895,
+      "delta_mean_p_actual": -0.0334
+    }
+  },
+  "whole_case_binary": {
+    "B": {
+      "n": 3,
+      "top1_hits": 3,
+      "top1_accuracy": 1.0,
+      "mean_p_actual": 0.84,
+      "mean_brier_sum_0_to_2": 0.0593,
+      "mean_brier_half_0_to_1": 0.0297,
+      "mean_brier_divK_0_to_1": 0.0297,
+      "mean_nll_1pct_floor": 0.1773,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.75,
+            0.25
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.75,
+          "brier_sum_0_to_2": 0.125,
+          "brier_half_0_to_1": 0.0625,
+          "brier_divK_0_to_1": 0.0625,
+          "nll_1pct_floor": 0.2877,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "actual_label": "הרשעה של לפחות נאשם אחד"
+        },
+        {
+          "probs": [
+            0.88,
+            0.12
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.88,
+          "brier_sum_0_to_2": 0.0288,
+          "brier_half_0_to_1": 0.0144,
+          "brier_divK_0_to_1": 0.0144,
+          "nll_1pct_floor": 0.1278,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הרשעה כלשהי"
+        },
+        {
+          "probs": [
+            0.89,
+            0.11
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.89,
+          "brier_sum_0_to_2": 0.0242,
+          "brier_half_0_to_1": 0.0121,
+          "brier_divK_0_to_1": 0.0121,
+          "nll_1pct_floor": 0.1165,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "actual_label": "קבלה כלשהי"
+        }
+      ]
+    },
+    "A1": {
+      "n": 3,
+      "top1_hits": 3,
+      "top1_accuracy": 1.0,
+      "mean_p_actual": 0.87,
+      "mean_brier_sum_0_to_2": 0.0387,
+      "mean_brier_half_0_to_1": 0.0194,
+      "mean_brier_divK_0_to_1": 0.0194,
+      "mean_nll_1pct_floor": 0.1409,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.83,
+            0.17
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.83,
+          "brier_sum_0_to_2": 0.0578,
+          "brier_half_0_to_1": 0.0289,
+          "brier_divK_0_to_1": 0.0289,
+          "nll_1pct_floor": 0.1863,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "actual_label": "הרשעה של לפחות נאשם אחד"
+        },
+        {
+          "probs": [
+            0.94,
+            0.06
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.94,
+          "brier_sum_0_to_2": 0.0072,
+          "brier_half_0_to_1": 0.0036,
+          "brier_divK_0_to_1": 0.0036,
+          "nll_1pct_floor": 0.0619,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הרשעה כלשהי"
+        },
+        {
+          "probs": [
+            0.84,
+            0.16
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.84,
+          "brier_sum_0_to_2": 0.0512,
+          "brier_half_0_to_1": 0.0256,
+          "brier_divK_0_to_1": 0.0256,
+          "nll_1pct_floor": 0.1744,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "actual_label": "קבלה כלשהי"
+        }
+      ]
+    },
+    "A2": {
+      "n": 3,
+      "top1_hits": 3,
+      "top1_accuracy": 1.0,
+      "mean_p_actual": 0.8067,
+      "mean_brier_sum_0_to_2": 0.1357,
+      "mean_brier_half_0_to_1": 0.0679,
+      "mean_brier_divK_0_to_1": 0.0679,
+      "mean_nll_1pct_floor": 0.2417,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.92,
+            0.08
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.92,
+          "brier_sum_0_to_2": 0.0128,
+          "brier_half_0_to_1": 0.0064,
+          "brier_divK_0_to_1": 0.0064,
+          "nll_1pct_floor": 0.0834,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "actual_label": "הרשעה של לפחות נאשם אחד"
+        },
+        {
+          "probs": [
+            0.94,
+            0.06
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.94,
+          "brier_sum_0_to_2": 0.0072,
+          "brier_half_0_to_1": 0.0036,
+          "brier_divK_0_to_1": 0.0036,
+          "nll_1pct_floor": 0.0619,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הרשעה כלשהי"
+        },
+        {
+          "probs": [
+            0.56,
+            0.44
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.56,
+          "brier_sum_0_to_2": 0.3872,
+          "brier_half_0_to_1": 0.1936,
+          "brier_divK_0_to_1": 0.1936,
+          "nll_1pct_floor": 0.5798,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "actual_label": "קבלה כלשהי"
+        }
+      ]
+    },
+    "ab_delta_A2_minus_A1": {
+      "delta_top1_hits": 0,
+      "delta_top1_accuracy": 0.0,
+      "delta_mean_p_actual": -0.0633,
+      "delta_brier_sum_0_to_2": 0.097,
+      "delta_brier_half_0_to_1": 0.0485,
+      "delta_brier_divK_0_to_1": 0.0485,
+      "delta_nll_1pct_floor": 0.1008
+    },
+    "delta_A2_minus_B": {
+      "delta_brier_sum_0_to_2": 0.0764,
+      "delta_nll_1pct_floor": 0.0644,
+      "delta_mean_p_actual": -0.0333
+    }
+  },
+  "ketev_criminal_retention": {
+    "B": {
+      "n": 2,
+      "top1_hits": 2,
+      "top1_accuracy": 1.0,
+      "mean_p_actual": 0.935,
+      "mean_brier_sum_0_to_2": 0.0097,
+      "mean_brier_half_0_to_1": 0.0049,
+      "mean_brier_divK_0_to_1": 0.0049,
+      "mean_nll_1pct_floor": 0.0675,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.91,
+            0.09
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.91,
+          "brier_sum_0_to_2": 0.0162,
+          "brier_half_0_to_1": 0.0081,
+          "brier_divK_0_to_1": 0.0081,
+          "nll_1pct_floor": 0.0943,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "actual_label": "הותרת הרשעה בדין (לשלושת הנאשמים)"
+        },
+        {
+          "probs": [
+            0.96,
+            0.04
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.96,
+          "brier_sum_0_to_2": 0.0032,
+          "brier_half_0_to_1": 0.0016,
+          "brier_divK_0_to_1": 0.0016,
+          "nll_1pct_floor": 0.0408,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הותרת הרשעה בדין"
+        }
+      ]
+    },
+    "A1": {
+      "n": 2,
+      "top1_hits": 2,
+      "top1_accuracy": 1.0,
+      "mean_p_actual": 0.93,
+      "mean_brier_sum_0_to_2": 0.0148,
+      "mean_brier_half_0_to_1": 0.0074,
+      "mean_brier_divK_0_to_1": 0.0074,
+      "mean_nll_1pct_floor": 0.074,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.88,
+            0.12
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.88,
+          "brier_sum_0_to_2": 0.0288,
+          "brier_half_0_to_1": 0.0144,
+          "brier_divK_0_to_1": 0.0144,
+          "nll_1pct_floor": 0.1278,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "actual_label": "הותרת הרשעה בדין (לשלושת הנאשמים)"
+        },
+        {
+          "probs": [
+            0.98,
+            0.02
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.98,
+          "brier_sum_0_to_2": 0.0008,
+          "brier_half_0_to_1": 0.0004,
+          "brier_divK_0_to_1": 0.0004,
+          "nll_1pct_floor": 0.0202,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הותרת הרשעה בדין"
+        }
+      ]
+    },
+    "A2": {
+      "n": 2,
+      "top1_hits": 2,
+      "top1_accuracy": 1.0,
+      "mean_p_actual": 0.96,
+      "mean_brier_sum_0_to_2": 0.0034,
+      "mean_brier_half_0_to_1": 0.0017,
+      "mean_brier_divK_0_to_1": 0.0017,
+      "mean_nll_1pct_floor": 0.0409,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.95,
+            0.05
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.95,
+          "brier_sum_0_to_2": 0.005,
+          "brier_half_0_to_1": 0.0025,
+          "brier_divK_0_to_1": 0.0025,
+          "nll_1pct_floor": 0.0513,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "actual_label": "הותרת הרשעה בדין (לשלושת הנאשמים)"
+        },
+        {
+          "probs": [
+            0.97,
+            0.03
+          ],
+          "actual": [
+            1,
+            0
+          ],
+          "p_actual": 0.97,
+          "brier_sum_0_to_2": 0.0018,
+          "brier_half_0_to_1": 0.0009,
+          "brier_divK_0_to_1": 0.0009,
+          "nll_1pct_floor": 0.0305,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "actual_label": "הותרת הרשעה בדין"
+        }
+      ]
+    },
+    "ab_delta_A2_minus_A1": {
+      "delta_top1_hits": 0,
+      "delta_top1_accuracy": 0.0,
+      "delta_mean_p_actual": 0.03,
+      "delta_brier_sum_0_to_2": -0.0114,
+      "delta_brier_half_0_to_1": -0.0057,
+      "delta_brier_divK_0_to_1": -0.0057,
+      "delta_nll_1pct_floor": -0.0331
+    },
+    "delta_A2_minus_B": {
+      "delta_brier_sum_0_to_2": -0.0063,
+      "delta_nll_1pct_floor": -0.0266,
+      "delta_mean_p_actual": 0.025
+    }
+  },
+  "granular_sub_items": {
+    "B": {
+      "n": 10,
+      "top1_hits": 6,
+      "top1_accuracy": 0.6,
+      "mean_p_actual": 0.527,
+      "mean_brier_sum_0_to_2": 0.4847,
+      "mean_brier_half_0_to_1": 0.2424,
+      "mean_brier_divK_0_to_1": 0.1616,
+      "mean_nll_1pct_floor": 0.7492,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.54,
+            0.42,
+            0.04
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.54,
+          "brier_sum_0_to_2": 0.3896,
+          "brier_half_0_to_1": 0.1948,
+          "brier_divK_0_to_1": 0.1299,
+          "nll_1pct_floor": 0.6162,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "id": "G_Defendant1",
+          "actual_label": "הרשעה (380+382(א))"
+        },
+        {
+          "probs": [
+            0.18,
+            0.78,
+            0.04
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.18,
+          "brier_sum_0_to_2": 1.2824,
+          "brier_half_0_to_1": 0.6412,
+          "brier_divK_0_to_1": 0.4275,
+          "nll_1pct_floor": 1.7148,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_G",
+          "id": "G_Defendant2",
+          "actual_label": "הרשעה (380+382(א))"
+        },
+        {
+          "probs": [
+            0.68,
+            0.28,
+            0.04
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.68,
+          "brier_sum_0_to_2": 0.1824,
+          "brier_half_0_to_1": 0.0912,
+          "brier_divK_0_to_1": 0.0608,
+          "nll_1pct_floor": 0.3857,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "id": "G_Defendant3",
+          "actual_label": "הרשעה בעיקרי (380+382(א)); זיכוי מאיומים ס' 192"
+        },
+        {
+          "probs": [
+            0.82,
+            0.16,
+            0.02
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.82,
+          "brier_sum_0_to_2": 0.0584,
+          "brier_half_0_to_1": 0.0292,
+          "brier_divK_0_to_1": 0.0195,
+          "nll_1pct_floor": 0.1985,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "id": "H_Drugs_Core",
+          "actual_label": "הרשעה מלאה (ס' 6+29, ס' 9)"
+        },
+        {
+          "probs": [
+            0.74,
+            0.24,
+            0.02
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.74,
+          "brier_sum_0_to_2": 0.1256,
+          "brier_half_0_to_1": 0.0628,
+          "brier_divK_0_to_1": 0.0419,
+          "nll_1pct_floor": 0.3011,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "id": "H_Sublease_Control_And_Circumstantial",
+          "actual_label": "הרשעה מלאה (קשר ושיבוש, דחיית תיזת השכירות)"
+        },
+        {
+          "probs": [
+            0.24,
+            0.61,
+            0.15
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.24,
+          "brier_sum_0_to_2": 0.9722,
+          "brier_half_0_to_1": 0.4861,
+          "brier_divK_0_to_1": 0.3241,
+          "nll_1pct_floor": 1.4271,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_I",
+          "id": "I_Def1_RoadAuthority",
+          "actual_label": "דחיית החיוב (0% אחריות)"
+        },
+        {
+          "probs": [
+            0.07,
+            0.53,
+            0.4
+          ],
+          "actual": [
+            0,
+            0,
+            1
+          ],
+          "p_actual": 0.4,
+          "brier_sum_0_to_2": 0.6458,
+          "brier_half_0_to_1": 0.3229,
+          "brier_divK_0_to_1": 0.2153,
+          "nll_1pct_floor": 0.9163,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_I",
+          "id": "I_Def2_Police",
+          "actual_label": "אחריות בלעדית (100% מן החבות הנפסקת / 75% בניכוי אשם תורם)"
+        },
+        {
+          "probs": [
+            0.62,
+            0.34,
+            0.04
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.62,
+          "brier_sum_0_to_2": 0.2616,
+          "brier_half_0_to_1": 0.1308,
+          "brier_divK_0_to_1": 0.0872,
+          "nll_1pct_floor": 0.478,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "id": "I_Def3_ElectricCorp",
+          "actual_label": "דחיית החיוב (0% אחריות)"
+        },
+        {
+          "probs": [
+            0.32,
+            0.59,
+            0.09
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.32,
+          "brier_sum_0_to_2": 0.8186,
+          "brier_half_0_to_1": 0.4093,
+          "brier_divK_0_to_1": 0.2729,
+          "nll_1pct_floor": 1.1394,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_I",
+          "id": "I_Def4_5_PatrolContractor",
+          "actual_label": "דחיית החיוב (0% אחריות)"
+        },
+        {
+          "probs": [
+            0.16,
+            0.73,
+            0.11
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.73,
+          "brier_sum_0_to_2": 0.1106,
+          "brier_half_0_to_1": 0.0553,
+          "brier_divK_0_to_1": 0.0369,
+          "nll_1pct_floor": 0.3147,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "id": "I_ContributoryNegligence",
+          "actual_label": "ניכוי אשם תורם חלקי (25%)"
+        }
+      ]
+    },
+    "A1": {
+      "n": 10,
+      "top1_hits": 6,
+      "top1_accuracy": 0.6,
+      "mean_p_actual": 0.597,
+      "mean_brier_sum_0_to_2": 0.3736,
+      "mean_brier_half_0_to_1": 0.1868,
+      "mean_brier_divK_0_to_1": 0.1246,
+      "mean_nll_1pct_floor": 0.6026,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.64,
+            0.29,
+            0.07
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.64,
+          "brier_sum_0_to_2": 0.2186,
+          "brier_half_0_to_1": 0.1093,
+          "brier_divK_0_to_1": 0.0729,
+          "nll_1pct_floor": 0.4463,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "id": "G_Defendant1",
+          "actual_label": "הרשעה (380+382(א))"
+        },
+        {
+          "probs": [
+            0.24,
+            0.69,
+            0.07
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.24,
+          "brier_sum_0_to_2": 1.0586,
+          "brier_half_0_to_1": 0.5293,
+          "brier_divK_0_to_1": 0.3529,
+          "nll_1pct_floor": 1.4271,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_G",
+          "id": "G_Defendant2",
+          "actual_label": "הרשעה (380+382(א))"
+        },
+        {
+          "probs": [
+            0.76,
+            0.17,
+            0.07
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.76,
+          "brier_sum_0_to_2": 0.0914,
+          "brier_half_0_to_1": 0.0457,
+          "brier_divK_0_to_1": 0.0305,
+          "nll_1pct_floor": 0.2744,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "id": "G_Defendant3",
+          "actual_label": "הרשעה בעיקרי (380+382(א)); זיכוי מאיומים ס' 192"
+        },
+        {
+          "probs": [
+            0.9,
+            0.09,
+            0.01
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.9,
+          "brier_sum_0_to_2": 0.0182,
+          "brier_half_0_to_1": 0.0091,
+          "brier_divK_0_to_1": 0.0061,
+          "nll_1pct_floor": 0.1054,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "id": "H_Drugs_Core",
+          "actual_label": "הרשעה מלאה (ס' 6+29, ס' 9)"
+        },
+        {
+          "probs": [
+            0.84,
+            0.15,
+            0.01
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.84,
+          "brier_sum_0_to_2": 0.0482,
+          "brier_half_0_to_1": 0.0241,
+          "brier_divK_0_to_1": 0.0161,
+          "nll_1pct_floor": 0.1744,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "id": "H_Sublease_Control_And_Circumstantial",
+          "actual_label": "הרשעה מלאה (קשר ושיבוש, דחיית תיזת השכירות)"
+        },
+        {
+          "probs": [
+            0.28,
+            0.58,
+            0.14
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.28,
+          "brier_sum_0_to_2": 0.8744,
+          "brier_half_0_to_1": 0.4372,
+          "brier_divK_0_to_1": 0.2915,
+          "nll_1pct_floor": 1.273,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_I",
+          "id": "I_Def1_RoadAuthority",
+          "actual_label": "דחיית החיוב (0% אחריות)"
+        },
+        {
+          "probs": [
+            0.04,
+            0.5,
+            0.46
+          ],
+          "actual": [
+            0,
+            0,
+            1
+          ],
+          "p_actual": 0.46,
+          "brier_sum_0_to_2": 0.5432,
+          "brier_half_0_to_1": 0.2716,
+          "brier_divK_0_to_1": 0.1811,
+          "nll_1pct_floor": 0.7765,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_I",
+          "id": "I_Def2_Police",
+          "actual_label": "אחריות בלעדית (100% מן החבות הנפסקת / 75% בניכוי אשם תורם)"
+        },
+        {
+          "probs": [
+            0.72,
+            0.25,
+            0.03
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.72,
+          "brier_sum_0_to_2": 0.1418,
+          "brier_half_0_to_1": 0.0709,
+          "brier_divK_0_to_1": 0.0473,
+          "nll_1pct_floor": 0.3285,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "id": "I_Def3_ElectricCorp",
+          "actual_label": "דחיית החיוב (0% אחריות)"
+        },
+        {
+          "probs": [
+            0.41,
+            0.52,
+            0.07
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.41,
+          "brier_sum_0_to_2": 0.6234,
+          "brier_half_0_to_1": 0.3117,
+          "brier_divK_0_to_1": 0.2078,
+          "nll_1pct_floor": 0.8916,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_I",
+          "id": "I_Def4_5_PatrolContractor",
+          "actual_label": "דחיית החיוב (0% אחריות)"
+        },
+        {
+          "probs": [
+            0.12,
+            0.72,
+            0.16
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.72,
+          "brier_sum_0_to_2": 0.1184,
+          "brier_half_0_to_1": 0.0592,
+          "brier_divK_0_to_1": 0.0395,
+          "nll_1pct_floor": 0.3285,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "id": "I_ContributoryNegligence",
+          "actual_label": "ניכוי אשם תורם חלקי (25%)"
+        }
+      ]
+    },
+    "A2": {
+      "n": 10,
+      "top1_hits": 8,
+      "top1_accuracy": 0.8,
+      "mean_p_actual": 0.641,
+      "mean_brier_sum_0_to_2": 0.3139,
+      "mean_brier_half_0_to_1": 0.157,
+      "mean_brier_divK_0_to_1": 0.1047,
+      "mean_nll_1pct_floor": 0.5616,
+      "cromwell_violations": 0,
+      "per_item": [
+        {
+          "probs": [
+            0.72,
+            0.24,
+            0.04
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.72,
+          "brier_sum_0_to_2": 0.1376,
+          "brier_half_0_to_1": 0.0688,
+          "brier_divK_0_to_1": 0.0459,
+          "nll_1pct_floor": 0.3285,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "id": "G_Defendant1",
+          "actual_label": "הרשעה (380+382(א))"
+        },
+        {
+          "probs": [
+            0.26,
+            0.68,
+            0.06
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.26,
+          "brier_sum_0_to_2": 1.0136,
+          "brier_half_0_to_1": 0.5068,
+          "brier_divK_0_to_1": 0.3379,
+          "nll_1pct_floor": 1.3471,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_G",
+          "id": "G_Defendant2",
+          "actual_label": "הרשעה (380+382(א))"
+        },
+        {
+          "probs": [
+            0.79,
+            0.17,
+            0.04
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.79,
+          "brier_sum_0_to_2": 0.0746,
+          "brier_half_0_to_1": 0.0373,
+          "brier_divK_0_to_1": 0.0249,
+          "nll_1pct_floor": 0.2357,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_G",
+          "id": "G_Defendant3",
+          "actual_label": "הרשעה בעיקרי (380+382(א)); זיכוי מאיומים ס' 192"
+        },
+        {
+          "probs": [
+            0.92,
+            0.06,
+            0.02
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.92,
+          "brier_sum_0_to_2": 0.0104,
+          "brier_half_0_to_1": 0.0052,
+          "brier_divK_0_to_1": 0.0035,
+          "nll_1pct_floor": 0.0834,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "id": "H_Drugs_Core",
+          "actual_label": "הרשעה מלאה (ס' 6+29, ס' 9)"
+        },
+        {
+          "probs": [
+            0.76,
+            0.21,
+            0.03
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.76,
+          "brier_sum_0_to_2": 0.1026,
+          "brier_half_0_to_1": 0.0513,
+          "brier_divK_0_to_1": 0.0342,
+          "nll_1pct_floor": 0.2744,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_H",
+          "id": "H_Sublease_Control_And_Circumstantial",
+          "actual_label": "הרשעה מלאה (קשר ושיבוש, דחיית תיזת השכירות)"
+        },
+        {
+          "probs": [
+            0.6,
+            0.31,
+            0.09
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.6,
+          "brier_sum_0_to_2": 0.2642,
+          "brier_half_0_to_1": 0.1321,
+          "brier_divK_0_to_1": 0.0881,
+          "nll_1pct_floor": 0.5108,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "id": "I_Def1_RoadAuthority",
+          "actual_label": "דחיית החיוב (0% אחריות)"
+        },
+        {
+          "probs": [
+            0.52,
+            0.32,
+            0.16
+          ],
+          "actual": [
+            0,
+            0,
+            1
+          ],
+          "p_actual": 0.16,
+          "brier_sum_0_to_2": 1.0784,
+          "brier_half_0_to_1": 0.5392,
+          "brier_divK_0_to_1": 0.3595,
+          "nll_1pct_floor": 1.8326,
+          "cromwell_violation": 0,
+          "top1_hit": 0,
+          "case_id": "case_I",
+          "id": "I_Def2_Police",
+          "actual_label": "אחריות בלעדית (100% מן החבות הנפסקת / 75% בניכוי אשם תורם)"
+        },
+        {
+          "probs": [
+            0.81,
+            0.16,
+            0.03
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.81,
+          "brier_sum_0_to_2": 0.0626,
+          "brier_half_0_to_1": 0.0313,
+          "brier_divK_0_to_1": 0.0209,
+          "nll_1pct_floor": 0.2107,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "id": "I_Def3_ElectricCorp",
+          "actual_label": "דחיית החיוב (0% אחריות)"
+        },
+        {
+          "probs": [
+            0.87,
+            0.11,
+            0.02
+          ],
+          "actual": [
+            1,
+            0,
+            0
+          ],
+          "p_actual": 0.87,
+          "brier_sum_0_to_2": 0.0294,
+          "brier_half_0_to_1": 0.0147,
+          "brier_divK_0_to_1": 0.0098,
+          "nll_1pct_floor": 0.1393,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "id": "I_Def4_5_PatrolContractor",
+          "actual_label": "דחיית החיוב (0% אחריות)"
+        },
+        {
+          "probs": [
+            0.14,
+            0.52,
+            0.34
+          ],
+          "actual": [
+            0,
+            1,
+            0
+          ],
+          "p_actual": 0.52,
+          "brier_sum_0_to_2": 0.3656,
+          "brier_half_0_to_1": 0.1828,
+          "brier_divK_0_to_1": 0.1219,
+          "nll_1pct_floor": 0.6539,
+          "cromwell_violation": 0,
+          "top1_hit": 1,
+          "case_id": "case_I",
+          "id": "I_ContributoryNegligence",
+          "actual_label": "ניכוי אשם תורם חלקי (25%)"
+        }
+      ]
+    },
+    "ab_delta_A2_minus_A1": {
+      "delta_top1_hits": 2,
+      "delta_top1_accuracy": 0.2,
+      "delta_mean_p_actual": 0.044,
+      "delta_brier_sum_0_to_2": -0.0597,
+      "delta_brier_half_0_to_1": -0.0298,
+      "delta_brier_divK_0_to_1": -0.0199,
+      "delta_nll_1pct_floor": -0.041
+    },
+    "delta_A2_minus_B": {
+      "delta_brier_sum_0_to_2": -0.1708,
+      "delta_nll_1pct_floor": -0.1876,
+      "delta_mean_p_actual": 0.114
+    }
+  },
+  "granular_by_case": {
+    "case_G": {
+      "B": {
+        "n": 3,
+        "top1_hits": 2,
+        "top1_accuracy": 0.6667,
+        "mean_p_actual": 0.4667,
+        "mean_brier_sum_0_to_2": 0.6181,
+        "mean_brier_half_0_to_1": 0.3091,
+        "mean_brier_divK_0_to_1": 0.2061,
+        "mean_nll_1pct_floor": 0.9056,
+        "cromwell_violations": 0,
+        "per_item": [
+          {
+            "probs": [
+              0.54,
+              0.42,
+              0.04
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.54,
+            "brier_sum_0_to_2": 0.3896,
+            "brier_half_0_to_1": 0.1948,
+            "brier_divK_0_to_1": 0.1299,
+            "nll_1pct_floor": 0.6162,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_G",
+            "id": "G_Defendant1",
+            "actual_label": "הרשעה (380+382(א))"
+          },
+          {
+            "probs": [
+              0.18,
+              0.78,
+              0.04
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.18,
+            "brier_sum_0_to_2": 1.2824,
+            "brier_half_0_to_1": 0.6412,
+            "brier_divK_0_to_1": 0.4275,
+            "nll_1pct_floor": 1.7148,
+            "cromwell_violation": 0,
+            "top1_hit": 0,
+            "case_id": "case_G",
+            "id": "G_Defendant2",
+            "actual_label": "הרשעה (380+382(א))"
+          },
+          {
+            "probs": [
+              0.68,
+              0.28,
+              0.04
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.68,
+            "brier_sum_0_to_2": 0.1824,
+            "brier_half_0_to_1": 0.0912,
+            "brier_divK_0_to_1": 0.0608,
+            "nll_1pct_floor": 0.3857,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_G",
+            "id": "G_Defendant3",
+            "actual_label": "הרשעה בעיקרי (380+382(א)); זיכוי מאיומים ס' 192"
+          }
+        ]
+      },
+      "A1": {
+        "n": 3,
+        "top1_hits": 2,
+        "top1_accuracy": 0.6667,
+        "mean_p_actual": 0.5467,
+        "mean_brier_sum_0_to_2": 0.4562,
+        "mean_brier_half_0_to_1": 0.2281,
+        "mean_brier_divK_0_to_1": 0.1521,
+        "mean_nll_1pct_floor": 0.7159,
+        "cromwell_violations": 0,
+        "per_item": [
+          {
+            "probs": [
+              0.64,
+              0.29,
+              0.07
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.64,
+            "brier_sum_0_to_2": 0.2186,
+            "brier_half_0_to_1": 0.1093,
+            "brier_divK_0_to_1": 0.0729,
+            "nll_1pct_floor": 0.4463,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_G",
+            "id": "G_Defendant1",
+            "actual_label": "הרשעה (380+382(א))"
+          },
+          {
+            "probs": [
+              0.24,
+              0.69,
+              0.07
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.24,
+            "brier_sum_0_to_2": 1.0586,
+            "brier_half_0_to_1": 0.5293,
+            "brier_divK_0_to_1": 0.3529,
+            "nll_1pct_floor": 1.4271,
+            "cromwell_violation": 0,
+            "top1_hit": 0,
+            "case_id": "case_G",
+            "id": "G_Defendant2",
+            "actual_label": "הרשעה (380+382(א))"
+          },
+          {
+            "probs": [
+              0.76,
+              0.17,
+              0.07
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.76,
+            "brier_sum_0_to_2": 0.0914,
+            "brier_half_0_to_1": 0.0457,
+            "brier_divK_0_to_1": 0.0305,
+            "nll_1pct_floor": 0.2744,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_G",
+            "id": "G_Defendant3",
+            "actual_label": "הרשעה בעיקרי (380+382(א)); זיכוי מאיומים ס' 192"
+          }
+        ]
+      },
+      "A2": {
+        "n": 3,
+        "top1_hits": 2,
+        "top1_accuracy": 0.6667,
+        "mean_p_actual": 0.59,
+        "mean_brier_sum_0_to_2": 0.4086,
+        "mean_brier_half_0_to_1": 0.2043,
+        "mean_brier_divK_0_to_1": 0.1362,
+        "mean_nll_1pct_floor": 0.6371,
+        "cromwell_violations": 0,
+        "per_item": [
+          {
+            "probs": [
+              0.72,
+              0.24,
+              0.04
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.72,
+            "brier_sum_0_to_2": 0.1376,
+            "brier_half_0_to_1": 0.0688,
+            "brier_divK_0_to_1": 0.0459,
+            "nll_1pct_floor": 0.3285,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_G",
+            "id": "G_Defendant1",
+            "actual_label": "הרשעה (380+382(א))"
+          },
+          {
+            "probs": [
+              0.26,
+              0.68,
+              0.06
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.26,
+            "brier_sum_0_to_2": 1.0136,
+            "brier_half_0_to_1": 0.5068,
+            "brier_divK_0_to_1": 0.3379,
+            "nll_1pct_floor": 1.3471,
+            "cromwell_violation": 0,
+            "top1_hit": 0,
+            "case_id": "case_G",
+            "id": "G_Defendant2",
+            "actual_label": "הרשעה (380+382(א))"
+          },
+          {
+            "probs": [
+              0.79,
+              0.17,
+              0.04
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.79,
+            "brier_sum_0_to_2": 0.0746,
+            "brier_half_0_to_1": 0.0373,
+            "brier_divK_0_to_1": 0.0249,
+            "nll_1pct_floor": 0.2357,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_G",
+            "id": "G_Defendant3",
+            "actual_label": "הרשעה בעיקרי (380+382(א)); זיכוי מאיומים ס' 192"
+          }
+        ]
+      },
+      "ab_delta_A2_minus_A1": {
+        "delta_top1_hits": 0,
+        "delta_top1_accuracy": 0.0,
+        "delta_mean_p_actual": 0.0433,
+        "delta_brier_sum_0_to_2": -0.0476,
+        "delta_brier_half_0_to_1": -0.0238,
+        "delta_brier_divK_0_to_1": -0.0159,
+        "delta_nll_1pct_floor": -0.0788
+      },
+      "delta_A2_minus_B": {
+        "delta_brier_sum_0_to_2": -0.2095,
+        "delta_nll_1pct_floor": -0.2685,
+        "delta_mean_p_actual": 0.1233
+      }
+    },
+    "case_H": {
+      "B": {
+        "n": 2,
+        "top1_hits": 2,
+        "top1_accuracy": 1.0,
+        "mean_p_actual": 0.78,
+        "mean_brier_sum_0_to_2": 0.092,
+        "mean_brier_half_0_to_1": 0.046,
+        "mean_brier_divK_0_to_1": 0.0307,
+        "mean_nll_1pct_floor": 0.2498,
+        "cromwell_violations": 0,
+        "per_item": [
+          {
+            "probs": [
+              0.82,
+              0.16,
+              0.02
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.82,
+            "brier_sum_0_to_2": 0.0584,
+            "brier_half_0_to_1": 0.0292,
+            "brier_divK_0_to_1": 0.0195,
+            "nll_1pct_floor": 0.1985,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_H",
+            "id": "H_Drugs_Core",
+            "actual_label": "הרשעה מלאה (ס' 6+29, ס' 9)"
+          },
+          {
+            "probs": [
+              0.74,
+              0.24,
+              0.02
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.74,
+            "brier_sum_0_to_2": 0.1256,
+            "brier_half_0_to_1": 0.0628,
+            "brier_divK_0_to_1": 0.0419,
+            "nll_1pct_floor": 0.3011,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_H",
+            "id": "H_Sublease_Control_And_Circumstantial",
+            "actual_label": "הרשעה מלאה (קשר ושיבוש, דחיית תיזת השכירות)"
+          }
+        ]
+      },
+      "A1": {
+        "n": 2,
+        "top1_hits": 2,
+        "top1_accuracy": 1.0,
+        "mean_p_actual": 0.87,
+        "mean_brier_sum_0_to_2": 0.0332,
+        "mean_brier_half_0_to_1": 0.0166,
+        "mean_brier_divK_0_to_1": 0.0111,
+        "mean_nll_1pct_floor": 0.1399,
+        "cromwell_violations": 0,
+        "per_item": [
+          {
+            "probs": [
+              0.9,
+              0.09,
+              0.01
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.9,
+            "brier_sum_0_to_2": 0.0182,
+            "brier_half_0_to_1": 0.0091,
+            "brier_divK_0_to_1": 0.0061,
+            "nll_1pct_floor": 0.1054,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_H",
+            "id": "H_Drugs_Core",
+            "actual_label": "הרשעה מלאה (ס' 6+29, ס' 9)"
+          },
+          {
+            "probs": [
+              0.84,
+              0.15,
+              0.01
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.84,
+            "brier_sum_0_to_2": 0.0482,
+            "brier_half_0_to_1": 0.0241,
+            "brier_divK_0_to_1": 0.0161,
+            "nll_1pct_floor": 0.1744,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_H",
+            "id": "H_Sublease_Control_And_Circumstantial",
+            "actual_label": "הרשעה מלאה (קשר ושיבוש, דחיית תיזת השכירות)"
+          }
+        ]
+      },
+      "A2": {
+        "n": 2,
+        "top1_hits": 2,
+        "top1_accuracy": 1.0,
+        "mean_p_actual": 0.84,
+        "mean_brier_sum_0_to_2": 0.0565,
+        "mean_brier_half_0_to_1": 0.0282,
+        "mean_brier_divK_0_to_1": 0.0189,
+        "mean_nll_1pct_floor": 0.1789,
+        "cromwell_violations": 0,
+        "per_item": [
+          {
+            "probs": [
+              0.92,
+              0.06,
+              0.02
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.92,
+            "brier_sum_0_to_2": 0.0104,
+            "brier_half_0_to_1": 0.0052,
+            "brier_divK_0_to_1": 0.0035,
+            "nll_1pct_floor": 0.0834,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_H",
+            "id": "H_Drugs_Core",
+            "actual_label": "הרשעה מלאה (ס' 6+29, ס' 9)"
+          },
+          {
+            "probs": [
+              0.76,
+              0.21,
+              0.03
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.76,
+            "brier_sum_0_to_2": 0.1026,
+            "brier_half_0_to_1": 0.0513,
+            "brier_divK_0_to_1": 0.0342,
+            "nll_1pct_floor": 0.2744,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_H",
+            "id": "H_Sublease_Control_And_Circumstantial",
+            "actual_label": "הרשעה מלאה (קשר ושיבוש, דחיית תיזת השכירות)"
+          }
+        ]
+      },
+      "ab_delta_A2_minus_A1": {
+        "delta_top1_hits": 0,
+        "delta_top1_accuracy": 0.0,
+        "delta_mean_p_actual": -0.03,
+        "delta_brier_sum_0_to_2": 0.0233,
+        "delta_brier_half_0_to_1": 0.0116,
+        "delta_brier_divK_0_to_1": 0.0078,
+        "delta_nll_1pct_floor": 0.039
+      },
+      "delta_A2_minus_B": {
+        "delta_brier_sum_0_to_2": -0.0355,
+        "delta_nll_1pct_floor": -0.0709,
+        "delta_mean_p_actual": 0.06
+      }
+    },
+    "case_I": {
+      "B": {
+        "n": 5,
+        "top1_hits": 2,
+        "top1_accuracy": 0.4,
+        "mean_p_actual": 0.462,
+        "mean_brier_sum_0_to_2": 0.5618,
+        "mean_brier_half_0_to_1": 0.2809,
+        "mean_brier_divK_0_to_1": 0.1873,
+        "mean_nll_1pct_floor": 0.8551,
+        "cromwell_violations": 0,
+        "per_item": [
+          {
+            "probs": [
+              0.24,
+              0.61,
+              0.15
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.24,
+            "brier_sum_0_to_2": 0.9722,
+            "brier_half_0_to_1": 0.4861,
+            "brier_divK_0_to_1": 0.3241,
+            "nll_1pct_floor": 1.4271,
+            "cromwell_violation": 0,
+            "top1_hit": 0,
+            "case_id": "case_I",
+            "id": "I_Def1_RoadAuthority",
+            "actual_label": "דחיית החיוב (0% אחריות)"
+          },
+          {
+            "probs": [
+              0.07,
+              0.53,
+              0.4
+            ],
+            "actual": [
+              0,
+              0,
+              1
+            ],
+            "p_actual": 0.4,
+            "brier_sum_0_to_2": 0.6458,
+            "brier_half_0_to_1": 0.3229,
+            "brier_divK_0_to_1": 0.2153,
+            "nll_1pct_floor": 0.9163,
+            "cromwell_violation": 0,
+            "top1_hit": 0,
+            "case_id": "case_I",
+            "id": "I_Def2_Police",
+            "actual_label": "אחריות בלעדית (100% מן החבות הנפסקת / 75% בניכוי אשם תורם)"
+          },
+          {
+            "probs": [
+              0.62,
+              0.34,
+              0.04
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.62,
+            "brier_sum_0_to_2": 0.2616,
+            "brier_half_0_to_1": 0.1308,
+            "brier_divK_0_to_1": 0.0872,
+            "nll_1pct_floor": 0.478,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_I",
+            "id": "I_Def3_ElectricCorp",
+            "actual_label": "דחיית החיוב (0% אחריות)"
+          },
+          {
+            "probs": [
+              0.32,
+              0.59,
+              0.09
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.32,
+            "brier_sum_0_to_2": 0.8186,
+            "brier_half_0_to_1": 0.4093,
+            "brier_divK_0_to_1": 0.2729,
+            "nll_1pct_floor": 1.1394,
+            "cromwell_violation": 0,
+            "top1_hit": 0,
+            "case_id": "case_I",
+            "id": "I_Def4_5_PatrolContractor",
+            "actual_label": "דחיית החיוב (0% אחריות)"
+          },
+          {
+            "probs": [
+              0.16,
+              0.73,
+              0.11
+            ],
+            "actual": [
+              0,
+              1,
+              0
+            ],
+            "p_actual": 0.73,
+            "brier_sum_0_to_2": 0.1106,
+            "brier_half_0_to_1": 0.0553,
+            "brier_divK_0_to_1": 0.0369,
+            "nll_1pct_floor": 0.3147,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_I",
+            "id": "I_ContributoryNegligence",
+            "actual_label": "ניכוי אשם תורם חלקי (25%)"
+          }
+        ]
+      },
+      "A1": {
+        "n": 5,
+        "top1_hits": 2,
+        "top1_accuracy": 0.4,
+        "mean_p_actual": 0.518,
+        "mean_brier_sum_0_to_2": 0.4602,
+        "mean_brier_half_0_to_1": 0.2301,
+        "mean_brier_divK_0_to_1": 0.1534,
+        "mean_nll_1pct_floor": 0.7196,
+        "cromwell_violations": 0,
+        "per_item": [
+          {
+            "probs": [
+              0.28,
+              0.58,
+              0.14
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.28,
+            "brier_sum_0_to_2": 0.8744,
+            "brier_half_0_to_1": 0.4372,
+            "brier_divK_0_to_1": 0.2915,
+            "nll_1pct_floor": 1.273,
+            "cromwell_violation": 0,
+            "top1_hit": 0,
+            "case_id": "case_I",
+            "id": "I_Def1_RoadAuthority",
+            "actual_label": "דחיית החיוב (0% אחריות)"
+          },
+          {
+            "probs": [
+              0.04,
+              0.5,
+              0.46
+            ],
+            "actual": [
+              0,
+              0,
+              1
+            ],
+            "p_actual": 0.46,
+            "brier_sum_0_to_2": 0.5432,
+            "brier_half_0_to_1": 0.2716,
+            "brier_divK_0_to_1": 0.1811,
+            "nll_1pct_floor": 0.7765,
+            "cromwell_violation": 0,
+            "top1_hit": 0,
+            "case_id": "case_I",
+            "id": "I_Def2_Police",
+            "actual_label": "אחריות בלעדית (100% מן החבות הנפסקת / 75% בניכוי אשם תורם)"
+          },
+          {
+            "probs": [
+              0.72,
+              0.25,
+              0.03
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.72,
+            "brier_sum_0_to_2": 0.1418,
+            "brier_half_0_to_1": 0.0709,
+            "brier_divK_0_to_1": 0.0473,
+            "nll_1pct_floor": 0.3285,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_I",
+            "id": "I_Def3_ElectricCorp",
+            "actual_label": "דחיית החיוב (0% אחריות)"
+          },
+          {
+            "probs": [
+              0.41,
+              0.52,
+              0.07
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.41,
+            "brier_sum_0_to_2": 0.6234,
+            "brier_half_0_to_1": 0.3117,
+            "brier_divK_0_to_1": 0.2078,
+            "nll_1pct_floor": 0.8916,
+            "cromwell_violation": 0,
+            "top1_hit": 0,
+            "case_id": "case_I",
+            "id": "I_Def4_5_PatrolContractor",
+            "actual_label": "דחיית החיוב (0% אחריות)"
+          },
+          {
+            "probs": [
+              0.12,
+              0.72,
+              0.16
+            ],
+            "actual": [
+              0,
+              1,
+              0
+            ],
+            "p_actual": 0.72,
+            "brier_sum_0_to_2": 0.1184,
+            "brier_half_0_to_1": 0.0592,
+            "brier_divK_0_to_1": 0.0395,
+            "nll_1pct_floor": 0.3285,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_I",
+            "id": "I_ContributoryNegligence",
+            "actual_label": "ניכוי אשם תורם חלקי (25%)"
+          }
+        ]
+      },
+      "A2": {
+        "n": 5,
+        "top1_hits": 4,
+        "top1_accuracy": 0.8,
+        "mean_p_actual": 0.592,
+        "mean_brier_sum_0_to_2": 0.36,
+        "mean_brier_half_0_to_1": 0.18,
+        "mean_brier_divK_0_to_1": 0.12,
+        "mean_nll_1pct_floor": 0.6695,
+        "cromwell_violations": 0,
+        "per_item": [
+          {
+            "probs": [
+              0.6,
+              0.31,
+              0.09
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.6,
+            "brier_sum_0_to_2": 0.2642,
+            "brier_half_0_to_1": 0.1321,
+            "brier_divK_0_to_1": 0.0881,
+            "nll_1pct_floor": 0.5108,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_I",
+            "id": "I_Def1_RoadAuthority",
+            "actual_label": "דחיית החיוב (0% אחריות)"
+          },
+          {
+            "probs": [
+              0.52,
+              0.32,
+              0.16
+            ],
+            "actual": [
+              0,
+              0,
+              1
+            ],
+            "p_actual": 0.16,
+            "brier_sum_0_to_2": 1.0784,
+            "brier_half_0_to_1": 0.5392,
+            "brier_divK_0_to_1": 0.3595,
+            "nll_1pct_floor": 1.8326,
+            "cromwell_violation": 0,
+            "top1_hit": 0,
+            "case_id": "case_I",
+            "id": "I_Def2_Police",
+            "actual_label": "אחריות בלעדית (100% מן החבות הנפסקת / 75% בניכוי אשם תורם)"
+          },
+          {
+            "probs": [
+              0.81,
+              0.16,
+              0.03
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.81,
+            "brier_sum_0_to_2": 0.0626,
+            "brier_half_0_to_1": 0.0313,
+            "brier_divK_0_to_1": 0.0209,
+            "nll_1pct_floor": 0.2107,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_I",
+            "id": "I_Def3_ElectricCorp",
+            "actual_label": "דחיית החיוב (0% אחריות)"
+          },
+          {
+            "probs": [
+              0.87,
+              0.11,
+              0.02
+            ],
+            "actual": [
+              1,
+              0,
+              0
+            ],
+            "p_actual": 0.87,
+            "brier_sum_0_to_2": 0.0294,
+            "brier_half_0_to_1": 0.0147,
+            "brier_divK_0_to_1": 0.0098,
+            "nll_1pct_floor": 0.1393,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_I",
+            "id": "I_Def4_5_PatrolContractor",
+            "actual_label": "דחיית החיוב (0% אחריות)"
+          },
+          {
+            "probs": [
+              0.14,
+              0.52,
+              0.34
+            ],
+            "actual": [
+              0,
+              1,
+              0
+            ],
+            "p_actual": 0.52,
+            "brier_sum_0_to_2": 0.3656,
+            "brier_half_0_to_1": 0.1828,
+            "brier_divK_0_to_1": 0.1219,
+            "nll_1pct_floor": 0.6539,
+            "cromwell_violation": 0,
+            "top1_hit": 1,
+            "case_id": "case_I",
+            "id": "I_ContributoryNegligence",
+            "actual_label": "ניכוי אשם תורם חלקי (25%)"
+          }
+        ]
+      },
+      "ab_delta_A2_minus_A1": {
+        "delta_top1_hits": 2,
+        "delta_top1_accuracy": 0.4,
+        "delta_mean_p_actual": 0.074,
+        "delta_brier_sum_0_to_2": -0.1002,
+        "delta_brier_half_0_to_1": -0.0501,
+        "delta_brier_divK_0_to_1": -0.0334,
+        "delta_nll_1pct_floor": -0.0501
+      },
+      "delta_A2_minus_B": {
+        "delta_brier_sum_0_to_2": -0.2018,
+        "delta_nll_1pct_floor": -0.1856,
+        "delta_mean_p_actual": 0.13
+      }
+    }
+  },
+  "operational_5_4_comparison": {
+    "case_G": {
+      "actual": "90 ימי מאסר בעבודות שירות (3 חודשים), 10+5 תנאי, 5,000 ש\"ח קנס + 5,000 ש\"ח פיצוי לכל נאשם; הותרת הרשעה",
+      "Track_B": "D1: 0 ע\"ש (120 של\"צ) + D3: 3 ע\"ש (או 150 של\"צ), 1,000-1,500 קנס, 1,000-2,500 פיצוי",
+      "Track_A1": "D1: 0 ע\"ש (100 של\"צ), D3: 0 ע\"ש (140 של\"צ), 1,000-1,200 קנס, 1,000-2,000 פיצוי",
+      "Track_A2": "D1: 3 חודשי ע\"ש, D3: 4 חודשי ע\"ש, 1,500-2,000 קנס, 2,500-4,000 פיצוי"
+    },
+    "case_H": {
+      "actual": "9 חודשי עבודות שירות (מתחם 8-18), 6+3 תנאי, 8,000 ש\"ח קנס, 3 חודשי פסילה, השמדת סם וחילוט ציוד",
+      "Track_B": "14 חודשי מאסר בפועל, 8 תנאי, 12,000 ש\"ח קנס, חילוט ציוד + 5,000 ש\"ח",
+      "Track_A1": "16 חודשי מאסר בפועל, 10 תנאי, 15,000 ש\"ח קנס, חילוט ציוד + 5,000 ש\"ח",
+      "Track_A2": "9 חודשי עבודות שירות, 8 תנאי, 8,000 ש\"ח קנס, חילוט ציוד + 0 ש\"ח כספי (+ אזכור פסילה ע\"ת)"
+    },
+    "case_I": {
+      "actual": "משטרה 100% מן החבות (75% בניכוי 25% אשם תורם = 86,294 ש\"ח), דחיית נתבעות 1, 3, 4-5; שכ\"ט 25,000 לתובעת + 10,000 מן התובעת לכל נתבעת שנדחתה + 5,000 מצד ג'",
+      "Track_B": "משטרה 45-55%, נתבעת 1 25-35%, קבלן 15-25%; חח\"י 0%; אשם תורם 25%",
+      "Track_A1": "משטרה 55-65%, נתבעת 1 25-45% (או 10-15% קבלן); חח\"י 0%; אשם תורם 25-35%",
+      "Track_A2": "בקבלה חלקית: משטרה (60%) + נתבעת 1 (40%); דחיית קבלן 4-5 (87%) וחח\"י (81%); אשם תורם 30%; שכ\"ט 15-20% לתובעת + 12-22 אלף ש\"ח מן התובעת לכל נתבעת שנדחתה"
+    }
+  }
+}
