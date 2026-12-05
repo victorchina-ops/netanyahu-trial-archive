@@ -139,6 +139,9 @@
      ======================================================================== */
   function renderProbMeter(probs, extraCls = "") {
     if (!probs) return "";
+    if (Array.isArray(probs)) {
+      return probs.map((charge) => renderProbMeter(charge, extraCls)).join("");
+    }
     const acq = Number(probs.acqPct ?? 0);
     const conv = Number(probs.convPct ?? 0);
     const acqLbl = probs.acqLabel || "סיכוי לזיכוי";
@@ -469,16 +472,17 @@
 
   function renderPersonMedia(person, imgCls) {
     if (person.image) {
-      return `<img class="${imgCls}" src="${escapeHtml(person.image)}" alt="${escapeHtml(person.name)}" width="360" height="450" loading="lazy" />`;
+      const alt = person.imageAlt || `דיוקן מאויר של ${person.name}`;
+      return `<img class="${imgCls}" src="${escapeHtml(person.image)}" alt="${escapeHtml(alt)}" width="360" height="450" loading="lazy" />`;
     }
     return `<div class="person-monogram ${imgCls}" aria-hidden="true">${escapeHtml(person.monogram || "•")}</div>`;
   }
 
   function renderPersonCredit(person) {
     if (person.creditUrl) {
-      return `<a href="${escapeHtml(person.creditUrl)}" target="_blank" rel="noopener noreferrer" class="person-credit">${escapeHtml(person.creditText || "Wikimedia Commons")}</a>`;
+      return `<a href="${escapeHtml(person.creditUrl)}" target="_blank" rel="noopener noreferrer" class="person-credit">איור על פי תצלום מאת ${escapeHtml(person.creditText || "Wikimedia Commons")}</a>`;
     }
-    return `<span class="person-credit person-credit-none">${escapeHtml(person.creditText || "ללא תצלום חופשי")}</span>`;
+    return `<a class="person-credit" href="./illustration-credits.html#${encodeURIComponent(person.id)}">${escapeHtml(person.creditText)}</a>`;
   }
 
   function renderHomeFigures() {
@@ -557,7 +561,7 @@
     }
     els.caseCastContainer.innerHTML = `
       <div class="case-cast-header">
-        <strong>אנשי המפתח, הצוותים והעדים המרכזיים בתיק זה (<span class="mono-num">${matching.length}</span>)</strong>
+        <strong>אנשי המפתח בתיק זה (<span class="mono-num">${matching.length}</span>)</strong>
         <span>לחיצה על כל קישור תפתח ישירות את תמליל העדות או המסמך המשפטי במאגר.</span>
       </div>
       <div class="cast-mini-grid">
@@ -605,15 +609,15 @@
     const items = [
       {
         title: "תיק 4000 · שוחד (סע׳ 290)",
-        benchNote: "זיכוי מלא 3:0",
+        benchNote: "זיכוי משוחד 3:0",
         tone: "acquittal",
         probs: { acqPct: 95, convPct: 5, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 91% זיכוי / 9% הרשעה (מבוצר לפי קריאף)" }
       },
       {
-        title: "תיק 4000 · הפרת אמונים (284)",
-        benchNote: "זיכוי מלא 3:0",
+        title: "תיק 4000 · מרמה והפרת אמונים (סע׳ 284)",
+        benchNote: "זיכוי מעבירה זו 3:0",
         tone: "acquittal",
-        probs: { acqPct: 80, convPct: 20, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 55% זיכוי / 45% הרשעה (כיול דנ״פ שבס מול נ/2336)" }
+        probs: { acqPct: 80, convPct: 20, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 55% זיכוי / 45% הרשעה (לאחר שקלול הלכת שבס ומוצג נ/2336)" }
       },
       {
         title: "תיק 2000 · הפרת אמונים (284)",
@@ -631,7 +635,7 @@
     els.verdictProbStrip.innerHTML = `
       <div class="verdict-prob-head">
         <strong>הערכת סיכויים אנליטית להכרעות באישומים (%)</strong>
-        <span>אומדן פרשני מכויל לפי תקדימי בית המשפט העליון וחומר 784 המסמכים עד 03.12.2026 (אינו תחזית פסק דין רשמית)</span>
+        <span>המודל מעריך את הסיכוי לכל תוצאה לפי מסמכי ההליך ותקדימי העליון, נכון ל־3 בדצמבר 2026. בתיק 4000 מוצג אומדן נפרד לכל עבירה.</span>
       </div>
       <div class="verdict-prob-cards">
         ${items
@@ -705,6 +709,7 @@
           </div>
           <p class="case-summary-question">${escapeHtml(c.subtitle)}</p>
           <span class="status-badge ${toneCls}">תוצאת הסימולציה · הרכב השופטים: ${escapeHtml(c.benchOutcome)}</span>
+          ${c.chargeSummary ? `<p>${escapeHtml(c.chargeSummary)}</p>` : ""}
         </div>
         <details class="case-background">
           <summary>רקע, עמדות הצדדים והערכות המודל</summary>
@@ -715,8 +720,8 @@
               ${
                 c.benchProbs || c.objProbs
                   ? `<div class="case-probs-grid">
-                      ${c.benchProbs ? renderProbMeter(c.benchProbs) : ""}
-                      ${c.objProbs ? renderProbMeter(c.objProbs) : ""}
+                      ${c.benchProbs ? `<div><strong>סימולציית ההרכב</strong>${renderProbMeter(c.benchProbs)}</div>` : ""}
+                      ${c.objProbs ? `<div><strong>ניתוח ללא הערות השופטים</strong>${renderProbMeter(c.objProbs)}</div>` : ""}
                     </div>`
                   : ""
               }
@@ -1648,8 +1653,15 @@
       return;
     }
 
-    if (rawHash === "#dual-lens") {
-      navigateToView("dual-lens", { updateHash: false });
+    if (rawHash === "#dual-lens" || rawHash === "#dual-lens/backtest") {
+      const showBacktest = rawHash === "#dual-lens/backtest";
+      navigateToView("dual-lens", {
+        updateHash: false,
+        hashOverride: rawHash,
+        scrollTop: !showBacktest,
+        focusHeading: !showBacktest,
+        onTransitionDone: showBacktest ? () => focusReadingHeading($("backtest-heading")) : null,
+      });
       return;
     }
 

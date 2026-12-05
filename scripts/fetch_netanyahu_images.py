@@ -1,4 +1,4 @@
-"""Download and optimize freely licensed Wikimedia Commons photographs of Benjamin Netanyahu."""
+"""Prepare licensed photographic references for the illustrated Netanyahu portraits."""
 
 import os
 import sys
@@ -6,7 +6,7 @@ import urllib.request
 from PIL import Image, ImageOps
 
 SCRATCH_DIR = r"C:\Users\User\.gemini\antigravity\brain\521ce218-b9f7-4f2e-99cf-0f8243206b77\scratch"
-OUT_DIR = r"d:\netanyahu_trails\site\assets\images"
+OUT_DIR = os.path.join(SCRATCH_DIR, "netanyahu_photo_references")
 USER_AGENT = "NetanyahuTrialArchive/1.0 (https://github.com; educational legal archive) Python/3"
 
 SOURCES = [

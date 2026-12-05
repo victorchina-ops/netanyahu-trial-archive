@@ -1160,7 +1160,6 @@ a:hover {
 .scorecard-media {
   position: relative;
   aspect-ratio: 16 / 9;
-  max-height: 220px;
   overflow: hidden;
   background: var(--chamber-deep);
 }
@@ -1540,8 +1539,8 @@ a:hover {
 }
 
 .person-credit {
-  font-size: 0.66rem;
-  line-height: 1.25;
+  font-size: 0.72rem;
+  line-height: 1.35;
   text-align: center;
   color: var(--ink-muted);
   text-decoration: underline;
@@ -1552,11 +1551,6 @@ a:hover {
 .person-credit:hover,
 .person-credit:focus-visible {
   color: var(--docket-cobalt);
-}
-
-.person-credit-none {
-  text-decoration: none;
-  opacity: 0.82;
 }
 
 .person-body {

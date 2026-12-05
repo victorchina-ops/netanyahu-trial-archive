@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>מקורות האיורים וזכויות שימוש | ארכיון משפט נתניהו</title>
+  <meta name="description" content="קרדיטים לצלמים, רישיונות שימוש ומקורות ששימשו לזיהוי הדמויות באיורי ארכיון משפט נתניהו.">
+  <link rel="icon" href="./assets/images/icons/icon-scales-seal.webp" type="image/webp">
+  <link rel="stylesheet" href="./assets/fonts/fonts.css">
+  <script>
+    try {
+      const preference = localStorage.getItem("archive_theme");
+      if (preference === "light" || preference === "dark") document.documentElement.dataset.theme = preference;
+    } catch {}
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fcf9f2; --ink: #172c42; --secondary: #4b5864;
+      --link: #214c6b; --rule: #d5d1c8; --accent: #826235;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --paper: #16202b; --ink: #f4f1e9; --secondary: #c1bfb9;
+        --link: #b1d7f1; --rule: #45515b; --accent: #ddbd87;
+      }
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --paper: #16202b; --ink: #f4f1e9; --secondary: #c1bfb9;
+      --link: #b1d7f1; --rule: #45515b; --accent: #ddbd87;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 Heebo, Arial, sans-serif; }
+    .wrap { margin-inline: auto; width: min(100% - 2rem, 60rem); }
+    a { color: var(--link); text-underline-offset: .19em; }
+    a:hover { text-decoration-thickness: .15em; }
+    :focus-visible { outline: .16rem solid currentColor; outline-offset: .2rem; }
+    header { border-block-end: 1px solid var(--rule); }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; gap: .5rem 1.25rem; flex-wrap: wrap; padding-block: .6rem; }
+    .brand { display: inline-flex; align-items: center; gap: .5rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+    .brand img { width: 2rem; height: 2rem; }
+    .skip { position: absolute; inset-block-start: -6rem; background: var(--paper); padding: 1rem; }
+    .skip:focus { inset-block-start: 0; }
+    header a, nav a, footer a, .sources a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+    main { padding-block: clamp(2rem, 5vw, 3.8rem); }
+    h1, h2, h3 { line-height: 1.25; text-wrap: balance; }
+    h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); margin: 0 0 .5rem; }
+    h2 { font-size: clamp(1.45rem, 3vw, 2rem); margin: 0 0 .5rem; }
+    p { max-width: 65ch; margin: .4rem 0 .7rem; }
+    section { margin-block-start: 2.75rem; scroll-margin-block-start: 1rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .1rem 1.3rem; border-block-end: 1px solid var(--rule); padding-bottom: .5rem; }
+    ul { padding-inline-start: 1.4rem; }
+    .records { list-style: none; padding: 0; border-top: 1px solid var(--rule); margin: 1rem 0; }
+    .records > li { display: grid; grid-template-columns: minmax(10rem,.85fr) minmax(0,2fr); align-items: baseline; column-gap: 1.2rem; padding: .75rem 0; border-bottom: 1px solid var(--rule); }
+    .records h3 { font-size: 1.08rem; margin: 0; }
+    .records p { margin: 0; }
+    .records li:target { border-inline-start: .22rem solid var(--accent); padding-inline-start: .75rem; }
+    .record-meta { color: var(--secondary); }
+    .sources { display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: baseline; }
+    footer { padding-block: .75rem 2rem; border-top: 1px solid var(--rule); }
+    @media (max-width: 640px) {
+      .records > li { grid-template-columns: 1fr; display: grid; row-gap: .25rem; }
+      .wrap { width: calc(100% - 1.75rem); }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">דילוג לתוכן</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="./index.html#home"><img src="./assets/images/icons/icon-scales-seal.webp" width="32" height="32" alt="">ארכיון משפט נתניהו</a>
+      <a href="./index.html#figures">חזרה לאנשי המפתח</a>
+    </div>
+  </header>
+  <main class="wrap" id="content" tabindex="-1">
+    <h1>מקורות האיורים וזכויות שימוש</h1>
+    <p>כאן אפשר למצוא את הצלם והרישיון של כל תצלום שעובד לאיור, ולבדוק אילו מקורות סייעו בזיהוי האנשים בדיוקנאות המקוריים.</p>
+    <nav aria-label="חלקי עמוד הקרדיטים">
+      <a href="#adaptations">עיבודים לתצלומים</a>
+      <a href="#original-portraits">דיוקנאות מקוריים</a>
+      <a href="#scenes">איורי נושא וסמלים</a>
+    </nav>
+    <section id="adaptations" aria-labelledby="adaptations-title">
+      <h2 id="adaptations-title">עיבודים לתצלומים</h2>
+      <p>תצלום אולם המשפט ודיוקנאות אלה עובדו עבור הארכיון בסיוע בינה מלאכותית. העיבוד כולל חיתוך לפי הצורך והמרה לאיור בסגנון תחריט. כל עיבוד המבוסס על תצלום ברישיון <bdi lang="en">Creative Commons</bdi> מוצע באותו רישיון כמו תצלום המקור. הקישור ליד כל שם מוביל לתנאי הרישיון שלו.</p>
+      <p>בשני המקורות האמריקאיים המסומנים ״נחלת הכלל בארה״ב״, הסימון מתאר את מעמד התצלום המקורי בארצות הברית.</p>
+      <ul class="records">
+        <li id="netanyahu-courtroom">
+          <h3>בנימין נתניהו ועמית חדד באולם בית המשפט</h3>
+          <div>
+            <p class="record-meta">אורן פרסיקו, העין השביעית</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Binyamin_Netanyahu_in_court.jpg" aria-label="דף התצלום המקורי של בנימין נתניהו ועמית חדד באולם בית המשפט">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/4.0/"><bdi lang="en">CC BY-SA 4.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="netanyahu-portrait">
+          <h3>בנימין נתניהו</h3>
+          <div>
+            <p class="record-meta">אבי אוחיון, לשכת העיתונות הממשלתית</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023_(3x4_cropped).jpg" aria-label="דף התצלום המקורי של בנימין נתניהו">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/3.0/"><bdi lang="en">CC BY-SA 3.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="judge-friedman-feldman">
+          <h3>רבקה פרידמן־פלדמן</h3>
+          <div>
+            <p class="record-meta">דוברות הרשות השופטת בישראל</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:RIVKA_FRIEDMAN-FELDMAN.jpg" aria-label="דף התצלום המקורי של רבקה פרידמן־פלדמן">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/4.0/"><bdi lang="en">CC BY-SA 4.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="judge-bar-am">
+          <h3>משה בר־עם</h3>
+          <div>
+            <p class="record-meta">דוברות הרשות השופטת בישראל</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:MOSHE_BAR-AM.jpg" aria-label="דף התצלום המקורי של משה בר־עם">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/4.0/"><bdi lang="en">CC BY-SA 4.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="judge-shaham">
+          <h3>עודד שחם</h3>
+          <div>
+            <p class="record-meta">דוברות הרשות השופטת בישראל</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:ODED_SHAHAM.jpg" aria-label="דף התצלום המקורי של עודד שחם">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/4.0/"><bdi lang="en">CC BY-SA 4.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="defendant-mozes">
+          <h3>ארנון (נוני) מוזס</h3>
+          <div>
+            <p class="record-meta">אורן פרסיקו, העין השביעית</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Arnon_(Noni)_Mozes.jpg" aria-label="דף התצלום המקורי של ארנון (נוני) מוזס">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by/4.0/"><bdi lang="en">CC BY 4.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="counsel-amit-hadad">
+          <h3>עמית חדד</h3>
+          <div>
+            <p class="record-meta">אפרת אשל</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Amit_Hadad_(cropped).jpg" aria-label="דף התצלום המקורי של עמית חדד">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/4.0/"><bdi lang="en">CC BY-SA 4.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="ag-mandelblit">
+          <h3>אביחי מנדלבליט</h3>
+          <div>
+            <p class="record-meta">Prokurator11</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Avichai_Mandelblit.jpg" aria-label="דף התצלום המקורי של אביחי מנדלבליט">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/4.0/"><bdi lang="en">CC BY-SA 4.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="ag-baharav-miara">
+          <h3>גלי בהרב־מיארה</h3>
+          <div>
+            <p class="record-meta">תומר יעקובסון</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Gali_Baharav-Miara.jpg" aria-label="דף התצלום המקורי של גלי בהרב־מיארה">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/3.0/"><bdi lang="en">CC BY-SA 3.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="pros-shai-nitzan">
+          <h3>שי ניצן</h3>
+          <div>
+            <p class="record-meta">Ashkeloona</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:%D7%A2%D7%95%22%D7%93_%D7%A9%D7%99_%D7%A0%D7%99%D7%A6%D7%9F_(cropped).jpg" aria-label="דף התצלום המקורי של שי ניצן">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/3.0/"><bdi lang="en">CC BY-SA 3.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="pros-amit-aisman">
+          <h3>עמית איסמן</h3>
+          <div>
+            <p class="record-meta">דוברות אוניברסיטת חיפה</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:%D7%A2%D7%9E%D7%99%D7%AA_%D7%90%D7%99%D7%99%D7%A1%D7%9E%D7%9F.jpg" aria-label="דף התצלום המקורי של עמית איסמן">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/4.0/"><bdi lang="en">CC BY-SA 4.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="enf-roni-alsheich">
+          <h3>רוני אלשיך</h3>
+          <div>
+            <p class="record-meta">משטרת ישראל</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Israeli-Police-Facebook--Roni-Alsheikh-002.jpg" aria-label="דף התצלום המקורי של רוני אלשיך">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/3.0/"><bdi lang="en">CC BY-SA 3.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="wit-shlomo-filber">
+          <h3>שלמה פילבר</h3>
+          <div>
+            <p class="record-meta">שרון גבאי</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Shlomo_Filber.jpg" aria-label="דף התצלום המקורי של שלמה פילבר">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/4.0/"><bdi lang="en">CC BY-SA 4.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="wit-nir-hefetz">
+          <h3>ניר חפץ</h3>
+          <div>
+            <p class="record-meta">רמי זרנגר</p>
+            <div class="sources"><a href="https://he.wikipedia.org/wiki/%D7%A7%D7%95%D7%91%D7%A5:Nirhafetz.jpg" aria-label="דף התצלום המקורי של ניר חפץ">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/2.5/"><bdi lang="en">CC BY-SA 2.5</bdi></a></div>
+          </div>
+        </li>
+        <li id="wit-ari-harow">
+          <h3>ארי הרו</h3>
+          <div>
+            <p class="record-meta">שגרירות ארצות הברית בתל אביב</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Ari_Harow_(18756448163)_(cropped).jpg" aria-label="דף התצלום המקורי של ארי הרו">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/2.0/"><bdi lang="en">CC BY-SA 2.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="wit-arnon-milchan">
+          <h3>ארנון מילצ׳ן</h3>
+          <div>
+            <p class="record-meta">אילנה ברוך, סוכנות י.פ.פ.א. (I.P.P.A.), אוסף דן הדני, הספרייה הלאומית</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Arnon_Milchan_(990040376210205171).jpg" aria-label="דף התצלום המקורי של ארנון מילצ׳ן">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by/4.0/"><bdi lang="en">CC BY 4.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="wit-hadas-klein">
+          <h3>הדס קליין</h3>
+          <div>
+            <p class="record-meta">ידין גלעדי</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Hadas_Klein.jpg" aria-label="דף התצלום המקורי של הדס קליין">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/3.0/"><bdi lang="en">CC BY-SA 3.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="wit-yair-lapid">
+          <h3>יאיר לפיד</h3>
+          <div>
+            <p class="record-meta">אבי אוחיון, לשכת העיתונות הממשלתית</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Yair_Lapid_(D1237-011).jpg" aria-label="דף התצלום המקורי של יאיר לפיד">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/3.0/"><bdi lang="en">CC BY-SA 3.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="wit-yariv-levin">
+          <h3>יריב לוין</h3>
+          <div>
+            <p class="record-meta">אבי אוחיון, לשכת העיתונות הממשלתית</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Yariv_Levin_1_(cropped).jpg" aria-label="דף התצלום המקורי של יריב לוין">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/3.0/"><bdi lang="en">CC BY-SA 3.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="wit-gilad-erdan">
+          <h3>גלעד ארדן</h3>
+          <div>
+            <p class="record-meta">לשכת מנהל הסוכנות האמריקאית להגנת הסביבה (EPA)</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Michael_Regan_met_with_Gilad_Erdan_at_EPA_HQ_2021_(cropped).jpg" aria-label="דף התצלום המקורי של גלעד ארדן">דף התצלום המקורי</a> <a href="https://www.copyright.gov/title17/92chap1.html#105">נחלת הכלל בארה״ב</a></div>
+          </div>
+        </li>
+        <li id="wit-eitan-cabel">
+          <h3>איתן כבל</h3>
+          <div>
+            <p class="record-meta">צלם הכנסת, ארכיון הכנסת</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Eitan_Cabel_(00350077).jpg" aria-label="דף התצלום המקורי של איתן כבל">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/4.0/"><bdi lang="en">CC BY-SA 4.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="wit-yinon-magal">
+          <h3>ינון מגל</h3>
+          <div>
+            <p class="record-meta">תומר שלום, סטודיו תומאס</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Yinon_Magal_(cropped2).jpg" aria-label="דף התצלום המקורי של ינון מגל">דף התצלום המקורי</a> <a href="https://creativecommons.org/licenses/by-sa/3.0/"><bdi lang="en">CC BY-SA 3.0</bdi></a></div>
+          </div>
+        </li>
+        <li id="wit-dan-shapiro">
+          <h3>דן שפירו</h3>
+          <div>
+            <p class="record-meta">מחלקת המדינה של ארצות הברית</p>
+            <div class="sources"><a href="https://commons.wikimedia.org/wiki/File:Dan-Shapiro_2023.jpeg" aria-label="דף התצלום המקורי של דן שפירו">דף התצלום המקורי</a> <a href="https://www.copyright.gov/title17/92chap1.html#105">נחלת הכלל בארה״ב</a></div>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section id="original-portraits" aria-labelledby="originals-title">
+      <h2 id="originals-title">דיוקנאות אמנותיים מקוריים</h2>
+      <p>הדיוקנאות הבאים צוירו במיוחד לארכיון באמצעות <bdi lang="en">OpenAI ImageGen</bdi>, לפי תיאורים כתובים. התצלומים המזוהים והפרסומים המקושרים שימשו את העורכים לבדיקת זהות ומאפייני מראה. אלה פרשנויות אמנותיות, והקישורים מובילים למקורות העיון.</p>
+      <ul class="records">
+        <li id="defendant_shaul_elovitch">
+          <h3>שאול אלוביץ׳</h3>
+          <div class="sources"><a href="https://www.timesofisrael.com/court-slaps-travel-ban-on-bezeq-controlling-owner-amid-fraud-probe/" aria-label="שאול אלוביץ׳ — The Times of Israel"><bdi>The Times of Israel</bdi></a> <a href="https://www.the7eye.org.il/513297" aria-label="שאול אלוביץ׳ — העין השביעית"><bdi>העין השביעית</bdi></a></div>
+        </li>
+        <li id="defendant_iris_elovitch">
+          <h3>איריס אלוביץ׳</h3>
+          <div class="sources"><a href="https://www.the7eye.org.il/513297" aria-label="איריס אלוביץ׳ — העין השביעית"><bdi>העין השביעית</bdi></a> <a href="https://www.timesofisrael.com/defendants-in-netanyahu-graft-case-oppose-further-questioning-of-key-witness/" aria-label="איריס אלוביץ׳ — The Times of Israel"><bdi>The Times of Israel</bdi></a></div>
+        </li>
+        <li id="wit_ilan_yeshua">
+          <h3>אילן ישועה</h3>
+          <div class="sources"><a href="https://www.calcalist.co.il/articles/0,7340,L-3764046,00.html" aria-label="אילן ישועה — כלכליסט"><bdi>כלכליסט</bdi></a> <a href="https://www.timesofisrael.com/first-week-of-netanyahu-corruption-trial-paints-grim-picture-of-israeli-media/" aria-label="אילן ישועה — The Times of Israel"><bdi>The Times of Israel</bdi></a></div>
+        </li>
+        <li id="counsel_boaz_ben_zur">
+          <h3>בעז בן צור</h3>
+          <div class="sources"><a href="https://www.duns100.co.il/en/Ben_Zur_Corb_%26_Co_Law_Offices/Boaz_Ben_Zur" aria-label="בעז בן צור — Dun’s 100"><bdi>Dun’s 100</bdi></a> <a href="https://www.ynet.co.il/article/rJqLAjrbP" aria-label="בעז בן צור — ynet"><bdi>ynet</bdi></a></div>
+        </li>
+        <li id="counsel_jacques_chen">
+          <h3>ז׳ק חן</h3>
+          <div class="sources"><a href="https://cylaw.co.il/team/" aria-label="ז׳ק חן — משרד חן, יערי, ואקי ושות׳"><bdi>משרד חן, יערי, ואקי ושות׳</bdi></a> <a href="https://www.duns100.co.il/%D7%97%D7%9F_%D7%99%D7%A2%D7%A8%D7%99_%D7%95%D7%90%D7%A7%D7%99_%D7%95%D7%A9%D7%95%D7%AA/%D7%96%D7%A7_%D7%97%D7%9F" aria-label="ז׳ק חן — Dun’s 100"><bdi>Dun’s 100</bdi></a></div>
+        </li>
+        <li id="counsel_michal_rosen_ozer">
+          <h3>מיכל רוזן־עוזר</h3>
+          <div class="sources"><a href="https://en.globes.co.il/news/article.aspx?did=1001325917" aria-label="מיכל רוזן־עוזר — גלובס"><bdi>גלובס</bdi></a> <a href="https://www.ice.co.il/law/news/article/842086" aria-label="מיכל רוזן־עוזר — ice"><bdi>ice</bdi></a></div>
+        </li>
+        <li id="counsel_navit_negev">
+          <h3>נוית נגב</h3>
+          <div class="sources"><a href="https://www.snlawyers.co.il/navit-negev" aria-label="נוית נגב — פרופיל באתר המשרד"><bdi>פרופיל באתר המשרד</bdi></a> <a href="https://www.calcalist.co.il/local/articles/0,7340,L-3421161,00.html" aria-label="נוית נגב — כלכליסט"><bdi>כלכליסט</bdi></a></div>
+        </li>
+        <li id="counsel_iris_niv_sabag">
+          <h3>איריס ניב־סבאג</h3>
+          <div class="sources"><a href="https://www.snlawyers.co.il/iris-niv-sabag" aria-label="איריס ניב־סבאג — פרופיל באתר המשרד"><bdi>פרופיל באתר המשרד</bdi></a> <a href="https://www.calcalist.co.il/local/articles/0,7340,L-3421161,00.html" aria-label="איריס ניב־סבאג — כלכליסט"><bdi>כלכליסט</bdi></a></div>
+        </li>
+        <li id="pros_liat_ben_ari">
+          <h3>ליאת בן־ארי</h3>
+          <div class="sources"><a href="https://www.globes.co.il/news/article.aspx?did=1001366173" aria-label="ליאת בן־ארי — גלובס"><bdi>גלובס</bdi></a> <a href="https://www.timesofisrael.com/lead-prosecutor-in-indictment-of-netanyahu-retires-from-state-attorneys-office/" aria-label="ליאת בן־ארי — The Times of Israel"><bdi>The Times of Israel</bdi></a></div>
+        </li>
+        <li id="pros_yehudit_tirosh">
+          <h3>יהודית תירוש</h3>
+          <div class="sources"><a href="https://www.globes.co.il/news/article.aspx?did=1001366173" aria-label="יהודית תירוש — גלובס — צוות התביעה"><bdi>גלובס — צוות התביעה</bdi></a> <a href="https://www.globes.co.il/news/article.aspx?did=1001206189" aria-label="יהודית תירוש — גלובס — דיוקן אישי"><bdi>גלובס — דיוקן אישי</bdi></a> <a href="https://www.the7eye.org.il/597899" aria-label="יהודית תירוש — העין השביעית"><bdi>העין השביעית</bdi></a></div>
+        </li>
+        <li id="pros_alon_gildin">
+          <h3>אלון גילדין</h3>
+          <div class="sources"><a href="https://www.globes.co.il/news/article.aspx?did=1001366173" aria-label="אלון גילדין — גלובס"><bdi>גלובס</bdi></a> <a href="https://www.the7eye.org.il/594772" aria-label="אלון גילדין — העין השביעית"><bdi>העין השביעית</bdi></a></div>
+        </li>
+      </ul>
+    </section>
+    <section id="scenes" aria-labelledby="scenes-title">
+      <h2 id="scenes-title">איורי נושא וסמלי ממשק</h2>
+      <p>תשעה איורי המחשה נוצרו עבור הארכיון באמצעות <bdi lang="en">OpenAI ImageGen</bdi>. הם מציגים את הנושאים שלהלן.</p>
+      <ul>
+        <li>תיקי 1000, 2000 ו־4000 והסוגיות המקדמיות.</li>
+        <li>בית המשפט, ארכיון המסמכים וציר הזמן.</li>
+        <li>פסק הדין המדומה והשוואת נקודות המבט בסימולציה.</li>
+      </ul>
+      <p>גם האיורים שכבר ליוו את הממשק נוצרו עבורו באמצעות <bdi lang="en">ImageGen</bdi>. אלה כוללים את ארבעת האיורים בכרטיסי התיקים בדף הבית, ארבעה איורי כותרת למדורים ואת ששת הסמלים של המאזניים, התיקיות, התרשים, הפטיש, שעון החול והמנסרה.</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="./index.html#figures">חזרה לאנשי המפתח</a></div></footer>
+</body>
+</html>

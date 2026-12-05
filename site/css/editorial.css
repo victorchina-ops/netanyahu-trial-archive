@@ -328,3 +328,59 @@ button[aria-expanded="true"] .nav-chevron { transform: translateY(2px) rotate(13
   .editorial-actions { gap: .4rem; }
   .editorial-action { font-size: .9rem; padding-inline: .7rem; gap: .35rem; }
 }
+
+.backtest-results {
+  margin-block-end: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1rem, 3vw, 2rem);
+  background: var(--editorial-page);
+  color: var(--editorial-ink);
+  border-block: 1px solid var(--editorial-rule);
+}
+.backtest-results h2 {
+  margin: 0;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  font: 700 clamp(1.4rem, 2.5vw, 2rem)/1.35 var(--font-serif);
+  text-wrap: balance;
+  scroll-margin-block-start: 1rem;
+}
+.backtest-date { margin: .3rem 0 1rem; color: var(--editorial-secondary); font-size: .91rem; }
+.backtest-columns { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 clamp(1.5rem, 5vw, 4rem); }
+.backtest-columns p { margin: 0 0 .85rem; line-height: 1.7; max-width: 68ch; }
+.backtest-columns h3 { font: 700 1.15rem/1.4 var(--font-serif); margin: 0 0 .35rem; }
+.backtest-results table {
+  width: 100%;
+  max-width: 42rem;
+  border-collapse: collapse;
+  text-align: start;
+  margin-block: 1rem;
+  font-variant-numeric: tabular-nums;
+}
+.backtest-results :is(th, td) {
+  border-block-end: 1px solid var(--editorial-rule);
+  padding: .48rem .55rem;
+  vertical-align: middle;
+  text-align: start;
+}
+.backtest-results thead th { background: var(--editorial-paper); }
+.backtest-results tbody th { font-weight: 500; }
+.backtest-results td { white-space: nowrap; font-weight: 700; }
+.backtest-sources {
+  display: flex;
+  align-items: baseline;
+  gap: .25rem 1.1rem;
+  flex-wrap: wrap;
+  border-block-start: 1px solid var(--editorial-rule);
+  padding-block-start: .55rem;
+  font-size: .92rem;
+}
+.backtest-sources a, .backtest-method-link a { display: inline-flex; align-items: center; gap: .25rem; min-height: 44px; }
+.backtest-method-link { margin-block: 0 .8rem; }
+@media (max-width: 800px) {
+  .backtest-columns { grid-template-columns: minmax(0, 1fr); }
+  .backtest-sources { display: grid; gap: 0; }
+}
+@media (max-width: 450px) {
+  .backtest-results { padding-inline: .75rem; }
+  .backtest-results :is(th, td) { padding: .4rem .3rem; }
+}

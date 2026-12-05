@@ -1,4 +1,4 @@
-"""Download and optimize 21 freely-licensed Wikimedia portraits of key trial figures into 360x450 WebP."""
+"""Prepare licensed photographic references for the illustrated figures directory."""
 
 import os
 import sys
@@ -14,7 +14,7 @@ except ImportError:
 
 SCRATCH_RAW_DIR = r"C:\Users\User\.gemini\antigravity\brain\521ce218-b9f7-4f2e-99cf-0f8243206b77\scratch\people_raw"
 CONTACT_SHEET_PATH = r"C:\Users\User\.gemini\antigravity\brain\521ce218-b9f7-4f2e-99cf-0f8243206b77\scratch\people_contact_sheet.jpg"
-OUT_DIR = r"d:\netanyahu_trails\site\assets\images\people"
+OUT_DIR = os.path.join(SCRATCH_RAW_DIR, "references")
 USER_AGENT = "NetanyahuTrialArchive/1.0 (https://github.com; educational legal archive) Python/3"
 TARGET_SIZE = (360, 450)
 

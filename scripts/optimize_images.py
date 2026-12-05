@@ -1,11 +1,11 @@
-"""Optimize generated Nano Banana editorial illustrations into WebP assets for site/assets/images/."""
+"""Prepare WebP references from the original editorial scenes."""
 
 import os
 import sys
 from PIL import Image, ImageOps
 
 BRAIN_DIR = r"C:\Users\User\.gemini\antigravity\brain\521ce218-b9f7-4f2e-99cf-0f8243206b77"
-OUT_DIR = r"d:\netanyahu_trails\site\assets\images"
+OUT_DIR = os.path.join(BRAIN_DIR, "scratch", "scene_references")
 
 SPECS = [
     ("hero_courthouse_1796359868584.jpg", "hero-courthouse.webp", (1600, 900)),
