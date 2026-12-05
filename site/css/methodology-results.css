@@ -354,7 +354,7 @@ main.methodology-wrap {
     font-size: .95rem;
   }
 
-  .methodology-page :is(.methodology-table-scroll, .table-scroll) tr > :first-child {
+  .methodology-page :is(.methodology-table-scroll, .table-scroll) :is(thead tr:first-child, tbody tr) > :first-child {
     position: sticky;
     inset-inline-start: 0;
     width: 7rem;

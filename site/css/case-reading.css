@@ -203,6 +203,55 @@
   color: var(--ink-muted);
 }
 
+.current-forecast ul {
+  display: grid;
+  gap: .75rem;
+  margin: .6rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.forecast-overview ul {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+}
+
+.current-forecast li {
+  padding-inline-start: .75rem;
+  border-inline-start: 2px solid var(--rule-hairline);
+}
+
+.current-forecast p {
+  margin: .25rem 0;
+  max-inline-size: 76ch;
+}
+
+.current-forecast bdi {
+  color: var(--ink-chamber);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.current-forecast :is(.forecast-date, .forecast-method) {
+  color: var(--ink-muted);
+  font-size: .9rem;
+}
+
+.forecast-docs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+}
+
+.forecast-snapshot > summary {
+  padding-block: .65rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.forecast-snapshot[open] > :not(summary) {
+  margin-block-end: .65rem;
+}
+
 @media (max-width: 480px) {
   .case-summary-head {
     align-items: start;

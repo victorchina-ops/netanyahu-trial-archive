@@ -159,6 +159,31 @@
   /* ========================================================================
      HOME VIEW: Intro, 4 Executive Scorecards, Infographics, Timeline
      ======================================================================== */
+  function renderUpdatedForecast(caseId, includeEvidence = false) {
+    const axes = window.DUAL_LENS_AXES.filter(axis => axis.forecast && (!caseId || axis.forecast.caseId === caseId));
+    const items = axes.map(axis => {
+      const f = axis.forecast;
+      const endpoints = [axis.benchProbs[f.field], axis.objProbs[f.field]];
+      const low = Math.min(...endpoints);
+      const high = Math.max(...endpoints);
+      const gap = f.showGap ? ` פער של ${high - low} נקודות אחוז בין המסלולים.` : "";
+      const caseName = !caseId && f.caseId !== "case_preliminary" ? `תיק ${f.caseId.slice(5)} · ` : "";
+      const links = includeEvidence ? (f.documents || []).map(doc =>
+        `<a class="cite-chip" href="#doc/${escapeHtml(doc.doc_id)}" data-doc-id="${escapeHtml(doc.doc_id)}">${escapeHtml(doc.label)}</a>`
+      ).join(" ") : "";
+      return `<li>
+        <strong>${escapeHtml(caseName + f.label)} <bdi dir="ltr">${low}%-${high}%</bdi></strong>
+        <p>${escapeHtml(f.reading + gap)}${includeEvidence ? " " + escapeHtml(f.condition) : ""}</p>
+        ${links ? `<div class="forecast-docs">${links}</div>` : ""}
+      </li>`;
+    }).join("");
+    return `<div class="current-forecast${caseId ? "" : " forecast-overview"}">
+      <p class="forecast-date">ההערכה המעודכנת ל-<time datetime="2026-12-05">5.12.2026</time> · על סמך המסמכים עד <time datetime="2026-12-03">3.12.2026</time></p>
+      <ul>${items}</ul>
+      <p class="forecast-method">הטווח מציג את האומדנים עם הערות השופטים ובלעדיהן. הוא אינו רווח סמך סטטיסטי. <a href="./methodology-validation.html#forecast">כיצד גובשה ההערכה?</a></p>
+    </div>`;
+  }
+
   function renderProbMeter(probs, extraCls = "") {
     if (!probs) return "";
     if (Array.isArray(probs)) {
@@ -233,6 +258,9 @@
                 <h3 class="scorecard-title">${escapeHtml(sc.title)}</h3>
                 <p class="scorecard-indictment">${escapeHtml(sc.indictmentSummary)}</p>
               </div>
+              ${renderUpdatedForecast(sc.caseId)}
+              <details class="forecast-snapshot">
+                <summary>הסימולציה המקורית מ-3.12.2026</summary>
               <div class="outcome-banner ${bannerCls}">
                 <strong>${escapeHtml(sc.benchOutcome)}</strong>
                 <span class="vote-meter">${dots}<span>${escapeHtml(sc.benchVoteText)}</span></span>
@@ -242,6 +270,7 @@
                 <strong>בוחן אובייקטיבי (בניכוי השופטים):</strong> ${escapeHtml(objDisplay)}
               </div>
               <ul class="scorecard-bullets">${bullets}</ul>
+              </details>
               <div class="scorecard-foot">
                 <button type="button" class="btn btn-primary btn-sm" data-open-case="${escapeHtml(sc.caseId)}">לפירוק התיק ומרכיביו</button>
                 <button type="button" class="btn btn-quiet btn-sm" data-jump-verdict="${escapeHtml((sc.verdictTarget?.key || "verdict_hakraa") + "|" + (sc.verdictTarget?.sec || "sec-1"))}">${escapeHtml(sc.verdictBtnLabel || "לפרק בהכרעת הדין")}</button>
@@ -628,53 +657,7 @@
 
   function renderVerdictProbStrip() {
     if (!els.verdictProbStrip) return;
-    const items = [
-      {
-        title: "תיק 4000 · שוחד (סע׳ 290)",
-        benchNote: "זיכוי משוחד 3:0",
-        tone: "acquittal",
-        probs: { acqPct: 95, convPct: 5, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 91% זיכוי / 9% הרשעה (מבוצר לפי קריאף)" }
-      },
-      {
-        title: "תיק 4000 · מרמה והפרת אמונים (סע׳ 284)",
-        benchNote: "זיכוי מעבירה זו 3:0",
-        tone: "acquittal",
-        probs: { acqPct: 80, convPct: 20, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 55% זיכוי / 45% הרשעה (לאחר שקלול הלכת שבס ומוצג נ/2336)" }
-      },
-      {
-        title: "תיק 2000 · הפרת אמונים (284)",
-        benchNote: "זיכוי מלא 3:0",
-        tone: "acquittal",
-        probs: { acqPct: 88, convPct: 12, acqLabel: "זיכוי", convLabel: "הרשעה", subNote: "אובייקטיבי: 80% זיכוי / 20% הרשעה (עלה מכוח אסד וסע׳ 34כא)" }
-      },
-      {
-        title: "תיק 1000 · הפרת אמונים (284)",
-        benchNote: "הרשעה מצומצמת 2:1 (תלוי חיקור דין)",
-        tone: "split",
-        probs: { acqPct: 27, convPct: 73, acqLabel: "זיכוי מלא", convLabel: "הרשעה מצומצמת", subNote: "אובייקטיבי: 31% זיכוי / 69% הרשעה (עלה בשל תנובה/טגר וטלנסקי)" }
-      }
-    ];
-    els.verdictProbStrip.innerHTML = `
-      <div class="verdict-prob-head">
-        <strong>הערכת סיכויים אנליטית להכרעות באישומים (%)</strong>
-        <span>המודל מעריך את הסיכוי לכל תוצאה לפי מסמכי ההליך ותקדימי העליון, נכון ל-3 בדצמבר 2026. בתיק 4000 מוצג אומדן נפרד לכל עבירה.</span>
-      </div>
-      <div class="verdict-prob-cards">
-        ${items
-          .map(
-            (it) => `
-            <article class="verdict-prob-card is-${escapeHtml(it.tone)}">
-              <div class="verdict-prob-card-top">
-                <span class="verdict-prob-title">${escapeHtml(it.title)}</span>
-                <span class="verdict-prob-outcome">${escapeHtml(it.benchNote)}</span>
-              </div>
-              ${renderProbMeter(it.probs, "is-compact")}
-            </article>
-          `
-          )
-          .join("")}
-      </div>
-    `;
+    els.verdictProbStrip.innerHTML = renderUpdatedForecast();
   }
 
   /* ========================================================================
@@ -730,14 +713,15 @@
             <a class="btn btn-primary case-evidence-link" href="#cases/${escapeHtml(state.activeCaseId)}/evidence">לראיות בתיק <span aria-hidden="true">↓</span></a>
           </div>
           <p class="case-summary-question">${escapeHtml(c.subtitle)}</p>
-          <span class="status-badge ${toneCls}">תוצאת הסימולציה · הרכב השופטים: ${escapeHtml(c.benchOutcome)}</span>
-          ${c.chargeSummary ? `<p>${escapeHtml(c.chargeSummary)}</p>` : ""}
+          ${renderUpdatedForecast(c.id, true)}
+          ${c.proceduralAssessment ? `<p>${escapeHtml(c.proceduralAssessment)}</p>` : ""}
         </div>
         <details class="case-background">
-          <summary>רקע, עמדות הצדדים והערכות המודל</summary>
+          <summary>הסימולציה מ-3.12.2026, עמדות הצדדים והרקע לתיק</summary>
           <div class="case-hero-panel">
             <div>
-              <span class="status-badge badge-split">תוצאת הסימולציה · הבוחן הפלילי: ${escapeHtml(c.objectiveOutcome)}</span>
+              <span class="status-badge ${toneCls}">תוצאת הסימולציה המקורית · הרכב השופטים: ${escapeHtml(c.benchOutcome)}</span>
+              <span class="status-badge badge-split">הניתוח המקורי ללא הערות השופטים: ${escapeHtml(c.objectiveOutcome)}</span>
               ${c.tabProbText ? `<p>הערכת המודל: ${escapeHtml(c.tabProbText)}</p>` : ""}
               ${
                 c.benchProbs || c.objProbs
@@ -813,7 +797,7 @@
                 <span class="comp-num">${escapeHtml(comp.num)}</span>
                 <h3 class="comp-title">${escapeHtml(comp.title)}</h3>
               </div>
-              <span class="status-badge ${badgeCls}">הערכת המודל: ${escapeHtml(comp.statusLabel)}</span>
+              <span class="status-badge ${badgeCls}">בסימולציה מ-3.12.2026: ${escapeHtml(comp.statusLabel)}</span>
             </div>
 
             <p class="comp-tldr">${escapeHtml(comp.tldr)}</p>
@@ -911,7 +895,7 @@
 
         const benchPane = showBench
           ? `<div class="lens-pane">
-               <div class="lens-pane-label">סימולציית מותב שלושת השופטים</div>
+               <div class="lens-pane-label">סימולציית ההרכב מ-3.12.2026</div>
                <span class="status-badge ${item.benchBadgeClass}">${escapeHtml(item.benchOutcome)}</span>
                ${renderProbMeter(item.benchProbs, "is-compact")}
                <p class="lens-pane-summary">${escapeHtml(item.benchSummary)}</p>
@@ -920,7 +904,7 @@
 
         const objPane = showObj
           ? `<div class="lens-pane is-objective">
-               <div class="lens-pane-label">בוחן פלילי אובייקטיבי (בניכוי הערות השופטים)</div>
+               <div class="lens-pane-label">ניתוח מ-3.12.2026 ללא הערות השופטים</div>
                <span class="status-badge ${item.objectiveBadgeClass}">${escapeHtml(item.objectiveOutcome)}</span>
                ${renderProbMeter(item.objProbs, "is-compact")}
                <p class="lens-pane-summary">${escapeHtml(item.objectiveSummary)}</p>
